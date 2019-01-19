@@ -1,5 +1,10 @@
-package view.umbrella;
+package utils.constants;
 
+/**
+ * 
+ * @author Samuele Medici, samuele.medici2@studio.unibo.it ( Mat. 0000718877 )
+ *
+ */
 public final class UmbrellaConstants {
 	
 	// Sizes
