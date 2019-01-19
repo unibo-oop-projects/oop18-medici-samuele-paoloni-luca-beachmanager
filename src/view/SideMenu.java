@@ -22,6 +22,7 @@ public class SideMenu extends JMenu {
 	 */
 	public SideMenu() {
 		// Aggiungo una barra al menù
+		super();
 		this.add(new JMenuBar());
 
 		// aggiungo gli item che servono alla barra

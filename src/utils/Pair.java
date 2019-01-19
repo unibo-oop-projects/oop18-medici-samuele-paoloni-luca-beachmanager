@@ -11,12 +11,20 @@ public class Pair<T1, T2> {
 	
 	private T1 first;
 	private T2 second;
-	
+	/**
+	 * Costruttore per la classe Pair
+	 * 
+	 * @param first
+	 * @param second
+	 */
 	public Pair(T1 first, T2 second) {
 		this.first = first;
 		this.second = second;
 	}
 	
+	/**
+	 * @return first
+	 */
 	public T1 getFirst() {
 		return first;
 	}
