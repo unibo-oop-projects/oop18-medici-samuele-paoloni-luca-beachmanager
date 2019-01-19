@@ -18,6 +18,17 @@ public class UmbrellaButton extends JButton implements UmbrellaInterface {
 	// Rappresenta l'identificativo univoco dell'ombrello
 	private final int umbrellaID; 
 	
+	public Pair<Integer, Integer> getPosition() {
+		return position;
+	}
+
+	
+	// Getter getter per id dell'ombrello
+	public int getUmbrellaID() {
+		return new Integer(umbrellaID);
+	}
+
+
 	public UmbrellaButton(int umbrellaID) {
 		super();
 		this.umbrellaID = umbrellaID;
