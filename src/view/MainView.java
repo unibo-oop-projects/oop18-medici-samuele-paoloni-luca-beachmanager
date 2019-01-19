@@ -8,17 +8,24 @@ import java.util.*;
 
 import view.SideMenu;
 
+/**
+ * 
+ * @author Samuele Medici, samuele.medici2@studio.unibo.it ( Mat. 0000718877 )
+ *
+ *
+ */
+
 public class MainView {
 	
 	
 	// Data che rappresenta il giorno corrente
-	Date date = new Date(System.currentTimeMillis());
-	JLabel label =  new JLabel("Today: " + date.getTime());
+	private Date date = new Date(System.currentTimeMillis());
+	private JLabel label =  new JLabel("Today: " + date.getTime());
 	
-	Dimension dimension = Toolkit.getDefaultToolkit().getScreenSize();
+	private Dimension dimension = Toolkit.getDefaultToolkit().getScreenSize();
 	
-	int width = dimension.width * 2 / 3;
-	int height = dimension.width / 2;
+	private final int width = dimension.width * 2 / 3;
+	private final int height = dimension.width / 2;
 	
 	// JFrame principale
 	
