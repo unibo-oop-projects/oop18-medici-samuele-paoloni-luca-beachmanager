@@ -47,10 +47,13 @@ public class MainView {
 		// Centro il mainFrame con le dimensioni appena settate
 		this.mainFrame.setLocation(dimension.width / 2 - this.mainFrame.getSize().width / 2, 
 				dimension.height / 2 - this.mainFrame.getSize().height / 2 );
-
-		// Rendo visibile il frame
-		this.mainFrame.setVisible(true);
 		
+	}
+	/**
+	 * Metodo che rende visibile il frame
+	 */
+	public void show() {
+		this.mainFrame.setVisible(true);
 	}
 
 }
