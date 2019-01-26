@@ -28,9 +28,35 @@ public class Position {
 	}
 	
 	/**
+	 * 
+	 * Costruttore utilizzato per ritornare una copia dell'oggetto 
+	 * @param position
+	 */
+	public Position(Position position) {
+		this.row = position.getRow();
+		this.number = position.getNumber();
+	}
+	
+	/**
 	 * @return Copia dell'ogetto posizione con i relativi valori
 	 */
 	public Position getCoordinates() {
 		return new Position(this.row, this.number);
+	}
+	
+	/**
+	 * 
+	 * @return valore della fila
+	 */
+	public int getRow() {
+		return new Integer(this.row);
+	}
+	
+	/**
+	 * 
+	 * @return numero rispetto alla fila
+	 */
+	public int getNumber() {
+		return new Integer(this.number);
 	}
 }

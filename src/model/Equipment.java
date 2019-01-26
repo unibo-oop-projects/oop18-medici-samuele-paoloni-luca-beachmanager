@@ -27,4 +27,9 @@ public interface Equipment {
 	 */
 	void rent();
 	
+	/**
+	 * Metodo per restituire
+	 */
+	void giveBack();
+	
 }
