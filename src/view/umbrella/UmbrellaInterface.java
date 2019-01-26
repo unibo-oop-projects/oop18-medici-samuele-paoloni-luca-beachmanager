@@ -1,5 +1,7 @@
 package view.umbrella;
 
+import utils.Position;
+
 /**
  * 
  * @author Samuele Medici, samuele.medici2@studio.unibo.it ( Mat. 0000718877 )
@@ -8,8 +10,10 @@ package view.umbrella;
  */
 public interface UmbrellaInterface {
 
-	// Controlla le informazioni legate all'Ombrello aprendo una Dialog
-	void checkAvailability();
+	/**
+	 * Apre il pannello per la gestione delle prenotazioni 
+	 */
+	void openBookingPanel();
 	
 	
 }

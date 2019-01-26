@@ -3,6 +3,7 @@ package view.umbrella;
 import javax.swing.ImageIcon;
 import javax.swing.JButton;
 
+import utils.Position;
 import utils.constants.UmbrellaConstants;
 
 /**
@@ -16,28 +17,24 @@ public class UmbrellaButton extends JButton implements UmbrellaInterface {
 	
 	private ImageIcon image = new ImageIcon(this.getClass().getResource(UmbrellaConstants.UMBRELLA_ICON));
 	
-	// Rappresenta l'identificativo univoco dell'ombrello
-	private final int umbrellaID; 
+	// Rappresenta la posizione dell'ombrello ( univoca ) 
+	private Position position;
 
-	
-	// Getter getter per id dell'ombrello
-	public int getUmbrellaID() {
-		return new Integer(umbrellaID);
-	}
-
-
-	public UmbrellaButton(int umbrellaID) {
+	public UmbrellaButton(int row, int column) {
 		super();
+		
 		this.setIcon(this.image);
-		this.umbrellaID = umbrellaID;
+		
+		this.position = new Position(row, column);
+		
 		
 	}
 
 	@Override
-	public void checkAvailability() {
-		
+	public void openBookingPanel() {
+		// 
 		
 	}
-	
+
 
 }

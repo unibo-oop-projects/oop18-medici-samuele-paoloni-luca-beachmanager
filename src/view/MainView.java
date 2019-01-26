@@ -19,8 +19,9 @@ public class MainView {
 	
 	
 	// Data che rappresenta il giorno corrente
-	private Date date = new Date(System.currentTimeMillis());
-	private JLabel label =  new JLabel("Today: " + date.getTime());
+	// private Date date = new Date(System.currentTimeMillis());
+
+	//private JLabel label =  new JLabel("Today: " + date.getTime());
 	
 	private Dimension dimension = Toolkit.getDefaultToolkit().getScreenSize();
 	
@@ -38,11 +39,13 @@ public class MainView {
 		// Pannello menù 
 		JPanel menuPanel = new JPanel();
 		
+		/*
 		// Menu laterale
 		SideMenu sideMenu = new SideMenu();
 		
 		menuPanel.add(sideMenu);
 		menuPanel.setBounds(30, 30, 50, 50);
+		*/
 		
 		mainPanel.add(menuPanel);
 
