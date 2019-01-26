@@ -1,7 +1,9 @@
 package view.umbrella;
 
+import javax.swing.ImageIcon;
 import javax.swing.JButton;
-import utils.Pair;
+
+import utils.constants.UmbrellaConstants;
 
 /**
  * 
@@ -12,15 +14,10 @@ public class UmbrellaButton extends JButton implements UmbrellaInterface {
 	
 	private static final long serialVersionUID = -1201812958333291839L;
 	
-	// Rappresenta la posizione dell'ombrello
-	private Pair<Integer, Integer> position;
+	private ImageIcon image = new ImageIcon(this.getClass().getResource(UmbrellaConstants.UMBRELLA_ICON));
 	
 	// Rappresenta l'identificativo univoco dell'ombrello
 	private final int umbrellaID; 
-	
-	public Pair<Integer, Integer> getPosition() {
-		return position;
-	}
 
 	
 	// Getter getter per id dell'ombrello
@@ -31,7 +28,9 @@ public class UmbrellaButton extends JButton implements UmbrellaInterface {
 
 	public UmbrellaButton(int umbrellaID) {
 		super();
+		this.setIcon(this.image);
 		this.umbrellaID = umbrellaID;
+		
 	}
 
 	@Override
