@@ -1,12 +1,12 @@
 package view;
 
-import javax.swing.*;
-
-import view.menus.SideMenu;
-
 import java.awt.Dimension;
 import java.awt.Toolkit;
-import java.util.*;
+
+import javax.swing.JFrame;
+import javax.swing.JPanel;
+
+import view.umbrella.UmbrellaPanel;
 
 /**
  * 
@@ -46,8 +46,9 @@ public class MainView {
 		menuPanel.add(sideMenu);
 		menuPanel.setBounds(30, 30, 50, 50);
 		*/
+		UmbrellaPanel umbrellaPanel = new UmbrellaPanel();
 		
-		mainPanel.add(menuPanel);
+		mainPanel.add(umbrellaPanel);
 
 		// Aggiungo il pannello principale al frame setto le dimensioni
 		this.mainFrame.getContentPane().add(mainPanel);

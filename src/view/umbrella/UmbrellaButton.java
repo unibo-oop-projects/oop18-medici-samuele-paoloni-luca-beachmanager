@@ -1,5 +1,7 @@
 package view.umbrella;
 
+import java.awt.Image;
+
 import javax.swing.ImageIcon;
 import javax.swing.JButton;
 
@@ -15,15 +17,23 @@ public class UmbrellaButton extends JButton implements UmbrellaInterface {
 	
 	private static final long serialVersionUID = -1201812958333291839L;
 	
-	private ImageIcon image = new ImageIcon(this.getClass().getResource(UmbrellaConstants.UMBRELLA_ICON));
+	private ImageIcon imageIcon = new ImageIcon(this.getClass().getResource(UmbrellaConstants.UMBRELLA_ICON));
 	
 	// Rappresenta la posizione dell'ombrello ( univoca ) 
 	private Position position;
 
 	public UmbrellaButton(int row, int column) {
 		super();
+
 		
-		this.setIcon(this.image);
+		// Processo che permette il resize dell'immagine troppo grande
+		Image img = this.imageIcon.getImage();
+		
+		// TODO: trovare dimensione massima
+		Image newImage = img.getScaledInstance(120, 120, java.awt.Image.SCALE_SMOOTH);
+		this.imageIcon = new ImageIcon(newImage);
+		
+		this.setIcon(this.imageIcon);
 		
 		this.position = new Position(row, column);
 		
