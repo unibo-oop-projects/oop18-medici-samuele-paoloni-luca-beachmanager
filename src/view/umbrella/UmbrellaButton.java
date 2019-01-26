@@ -22,7 +22,13 @@ public class UmbrellaButton extends JButton implements UmbrellaInterface {
 	// Rappresenta la posizione dell'ombrello ( univoca ) 
 	private Position position;
 
-	public UmbrellaButton(int row, int column) {
+	/**
+	 * Costruttore per il bottone
+	 * @param row: fila a cui appartiene
+	 * @param column: colonna a cui appartiene
+	 * @param size: dimensione del ottone
+	 */
+	public UmbrellaButton(int row, int column, int size) {
 		super();
 
 		
@@ -30,7 +36,7 @@ public class UmbrellaButton extends JButton implements UmbrellaInterface {
 		Image img = this.imageIcon.getImage();
 		
 		// TODO: trovare dimensione massima
-		Image newImage = img.getScaledInstance(120, 120, java.awt.Image.SCALE_SMOOTH);
+		Image newImage = img.getScaledInstance(size, size, java.awt.Image.SCALE_SMOOTH);
 		this.imageIcon = new ImageIcon(newImage);
 		
 		this.setIcon(this.imageIcon);

@@ -1,6 +1,8 @@
 package view;
 
 import java.awt.Dimension;
+import java.awt.GridBagConstraints;
+import java.awt.GridBagLayout;
 import java.awt.Toolkit;
 
 import javax.swing.JFrame;
@@ -37,7 +39,8 @@ public class MainView {
 		JPanel mainPanel = new JPanel();
 
 		// Pannello menù 
-		JPanel menuPanel = new JPanel();
+		
+		// JPanel menuPanel = new JPanel();
 		
 		/*
 		// Menu laterale
@@ -46,9 +49,13 @@ public class MainView {
 		menuPanel.add(sideMenu);
 		menuPanel.setBounds(30, 30, 50, 50);
 		*/
-		UmbrellaPanel umbrellaPanel = new UmbrellaPanel();
 		
-		mainPanel.add(umbrellaPanel);
+		mainPanel.setLayout(new GridBagLayout());
+		
+		UmbrellaPanel umbrellaPanel = new UmbrellaPanel(this.width, this.height);
+		
+		// Utilizzo GridBagConstrainst per centrare il pannello
+		mainPanel.add(umbrellaPanel, new GridBagConstraints());
 
 		// Aggiungo il pannello principale al frame setto le dimensioni
 		this.mainFrame.getContentPane().add(mainPanel);
