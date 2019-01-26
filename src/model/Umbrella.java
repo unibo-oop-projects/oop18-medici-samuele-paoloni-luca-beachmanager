@@ -13,12 +13,18 @@ public class Umbrella implements Equipment {
 	private double cost; 
 	private boolean isOccupied; 
 	
+	/**
+	 * 
+	 * @param position
+	 * @param cost
+	 */
 	public Umbrella(Position position, double cost) {
 		this.position = position;
 		this.cost = cost;
 		this.isOccupied = false;
 	}
 	
+
 	@Override
 	public double getCost() {
 		return new Double(this.cost);
