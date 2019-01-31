@@ -43,13 +43,15 @@ public class UmbrellaButton extends JButton implements UmbrellaInterface {
 		
 		this.position = new Position(row, column);
 		
+		this.addActionListener(e -> {
+			openBookingPanel();
+		});
+		
 		
 	}
 
 	@Override
-	public void openBookingPanel() {
-		// 
-		
+	public void openBookingPanel() {		
 	}
 
 
