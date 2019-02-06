@@ -4,6 +4,8 @@ import java.awt.Image;
 
 import javax.swing.ImageIcon;
 import javax.swing.JButton;
+import javax.swing.JFrame;
+import javax.swing.SwingUtilities;
 
 import utils.Position;
 import utils.constants.UmbrellaConstants;
@@ -30,8 +32,6 @@ public class UmbrellaButton extends JButton implements UmbrellaInterface {
 	 */
 	public UmbrellaButton(int row, int column, int size) {
 		super();
-
-		
 		// Processo che permette il resize dell'immagine troppo grande
 		Image img = this.imageIcon.getImage();
 		

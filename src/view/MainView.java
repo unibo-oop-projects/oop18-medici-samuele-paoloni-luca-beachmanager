@@ -6,8 +6,10 @@ import java.awt.GridBagLayout;
 import java.awt.Toolkit;
 
 import javax.swing.JFrame;
+import javax.swing.JMenuBar;
 import javax.swing.JPanel;
 
+import view.menus.SideMenu;
 import view.umbrella.UmbrellaPanel;
 
 /**
@@ -34,6 +36,8 @@ public class MainView {
 	
 	JFrame mainFrame = new JFrame("Beach Manager");
 	
+	JMenuBar menuBar = new JMenuBar();
+	
 	public MainView() {
 		// Pannello principale
 		JPanel mainPanel = new JPanel();
@@ -42,13 +46,8 @@ public class MainView {
 		
 		// JPanel menuPanel = new JPanel();
 		
-		/*
-		// Menu laterale
-		SideMenu sideMenu = new SideMenu();
 		
-		menuPanel.add(sideMenu);
-		menuPanel.setBounds(30, 30, 50, 50);
-		*/
+
 		
 		mainPanel.setLayout(new GridBagLayout());
 		
@@ -56,6 +55,13 @@ public class MainView {
 		
 		// Utilizzo GridBagConstrainst per centrare il pannello
 		mainPanel.add(umbrellaPanel, new GridBagConstraints());
+		
+		// Barra del menù
+		SideMenu sideMenu = new SideMenu();
+		
+		this.menuBar.add(sideMenu);
+		
+		this.mainFrame.setJMenuBar(this.menuBar);
 
 		// Aggiungo il pannello principale al frame setto le dimensioni
 		this.mainFrame.getContentPane().add(mainPanel);

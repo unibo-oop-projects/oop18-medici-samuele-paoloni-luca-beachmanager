@@ -17,24 +17,32 @@ public class SideMenu extends JMenu {
 	private static final String MANAGE_EMPLOYEE = "Management Employee";
 	private static final String PAYMENT = "Payment";
 	
+	private static final String MENU_TITLE = "Operazioni";
+	
 	/**
 	 * Construttore per la classe SideMenu
 	 */
 	public SideMenu() {
 		// Aggiungo una barra al menù
-		super();
-		this.add(new JMenuBar());
+		super(SideMenu.MENU_TITLE);		
 
 		// aggiungo gli item che servono alla barra
-		JMenuItem booking = new JMenuItem(BOOKING);
-		JMenuItem workDay = new JMenuItem(WORK_DAY);
-		JMenuItem manageEmployee = new JMenuItem(MANAGE_EMPLOYEE);
-		JMenuItem payment = new JMenuItem(PAYMENT);
+		JMenuItem booking = new JMenuItem(SideMenu.BOOKING);
+		JMenuItem workDay = new JMenuItem(SideMenu.WORK_DAY);
+		JMenuItem manageEmployee = new JMenuItem(SideMenu.MANAGE_EMPLOYEE);
+		JMenuItem payment = new JMenuItem(SideMenu.PAYMENT);
 		
 		this.add(booking);
+		this.addSeparator();
+		
 		this.add(workDay);
+		this.addSeparator();
+		
 		this.add(manageEmployee);
+		this.addSeparator();
+		
 		this.add(payment);
+
 		
 	}
 
