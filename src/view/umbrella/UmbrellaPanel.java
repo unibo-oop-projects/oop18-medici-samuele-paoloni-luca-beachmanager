@@ -9,6 +9,10 @@ import javax.swing.JPanel;
 public class UmbrellaPanel extends JPanel {
 	
 	/**
+	 * 
+	 */
+	private static final long serialVersionUID = 218957526674846088L;
+	/**
 	 * Rappresentano i numeri di file e di colonne del pannello
 	 */
 	private static final int ROWS = 6; 
@@ -29,7 +33,6 @@ public class UmbrellaPanel extends JPanel {
 		super();
 		
 		this.setLayout(new GridLayout(UmbrellaPanel.ROWS, UmbrellaPanel.COLUMNS));
-		this.setBackground(Color.YELLOW);
 		
 		// Dimensioni per i bottoni calcolati in base alla grandezza dello schermo e del numero di bottoni
 		

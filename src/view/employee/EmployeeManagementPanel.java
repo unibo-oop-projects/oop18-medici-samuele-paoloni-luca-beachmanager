@@ -42,8 +42,8 @@ public class EmployeeManagementPanel extends JPanel {
 	/**
 	 * Set this JPanel to visibile
 	 */
-	public void show() {
-		this.show();
+	public void setVisibility(boolean visibility) {
+		this.setVisibility(visibility);
 	}
 
 }

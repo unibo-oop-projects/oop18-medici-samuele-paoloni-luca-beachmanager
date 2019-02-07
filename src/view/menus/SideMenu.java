@@ -2,6 +2,7 @@ package view.menus;
 import javax.swing.JMenu;
 import javax.swing.JMenuItem;
 
+import view.MainView;
 import view.employee.EmployeeManagementPanel;
 
 /**
@@ -25,12 +26,13 @@ public class SideMenu extends JMenu {
 	/**
 	 * Construttore per la classe SideMenu
 	 */
-	public SideMenu() {
+	public SideMenu(MainView parent) {
 		// Aggiungo una barra al menù
 		super(SideMenu.MENU_TITLE);		
 
 		// aggiungo gli item che servono alla barra
 		JMenuItem booking = new JMenuItem(SideMenu.BOOKING);
+		
 		booking.addActionListener(e -> {
 			EmployeeManagementPanel emp = new EmployeeManagementPanel();
 			emp.show();
@@ -50,7 +52,6 @@ public class SideMenu extends JMenu {
 		this.addSeparator();
 		
 		this.add(payment);
-
 		
 	}
 

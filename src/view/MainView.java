@@ -1,5 +1,6 @@
 package view;
 
+import java.awt.CardLayout;
 import java.awt.Dimension;
 import java.awt.GridBagConstraints;
 import java.awt.GridBagLayout;
@@ -9,6 +10,7 @@ import javax.swing.JFrame;
 import javax.swing.JMenuBar;
 import javax.swing.JPanel;
 
+import view.employee.EmployeeManagementPanel;
 import view.menus.SideMenu;
 import view.umbrella.UmbrellaPanel;
 
@@ -32,6 +34,10 @@ public class MainView {
 	private final int width = dimension.width * 2 / 3;
 	private final int height = dimension.width / 2;
 	
+	// Pannelli
+	UmbrellaPanel umbrellaPanel;
+	EmployeeManagementPanel emPanel;
+	
 	// JFrame principale
 	
 	JFrame mainFrame = new JFrame("Beach Manager");
@@ -47,17 +53,18 @@ public class MainView {
 		// JPanel menuPanel = new JPanel();
 		
 		
-
-		
 		mainPanel.setLayout(new GridBagLayout());
 		
-		UmbrellaPanel umbrellaPanel = new UmbrellaPanel(this.width, this.height);
+		this.umbrellaPanel = new UmbrellaPanel(this.width, this.height);
+		this.emPanel = new EmployeeManagementPanel();
+		this.emPanel.setVisible(false);
 		
 		// Utilizzo GridBagConstrainst per centrare il pannello
-		mainPanel.add(umbrellaPanel, new GridBagConstraints());
+		mainPanel.add(this.umbrellaPanel, new GridBagConstraints());
+		mainPanel.add(this.emPanel, new GridBagConstraints());
 		
 		// Barra del menù
-		SideMenu sideMenu = new SideMenu();
+		SideMenu sideMenu = new SideMenu(this);
 		
 		this.menuBar.add(sideMenu);
 		
@@ -65,6 +72,7 @@ public class MainView {
 
 		// Aggiungo il pannello principale al frame setto le dimensioni
 		this.mainFrame.getContentPane().add(mainPanel);
+		this.mainFrame.setLayout(new CardLayout());
 		this.mainFrame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		this.mainFrame.setSize(width, height);
 
@@ -78,6 +86,12 @@ public class MainView {
 	 */
 	public void show() {
 		this.mainFrame.setVisible(true);
+	}
+	
+	// Metodi per cambiare il pannello visualizzato
+	
+	public void showUmbrellaPanel() {
+		
 	}
 
 }
