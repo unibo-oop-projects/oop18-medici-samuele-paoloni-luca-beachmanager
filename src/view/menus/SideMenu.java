@@ -1,5 +1,8 @@
 package view.menus;
-import javax.swing.*;
+import javax.swing.JMenu;
+import javax.swing.JMenuItem;
+
+import view.employee.EmployeeManagementPanel;
 
 /**
  * 
@@ -28,6 +31,11 @@ public class SideMenu extends JMenu {
 
 		// aggiungo gli item che servono alla barra
 		JMenuItem booking = new JMenuItem(SideMenu.BOOKING);
+		booking.addActionListener(e -> {
+			EmployeeManagementPanel emp = new EmployeeManagementPanel();
+			emp.show();
+		});
+		
 		JMenuItem workDay = new JMenuItem(SideMenu.WORK_DAY);
 		JMenuItem manageEmployee = new JMenuItem(SideMenu.MANAGE_EMPLOYEE);
 		JMenuItem payment = new JMenuItem(SideMenu.PAYMENT);

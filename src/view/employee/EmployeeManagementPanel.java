@@ -26,6 +26,15 @@ public class EmployeeManagementPanel extends JPanel {
 		this.setBackground(Color.CYAN);
 		
 		// Ottenere tutta la lista degli employee
+		
+		
+	}
+	
+	/**
+	 * Set this JPanel to visibile
+	 */
+	public void show() {
+		this.show();
 	}
 
 }

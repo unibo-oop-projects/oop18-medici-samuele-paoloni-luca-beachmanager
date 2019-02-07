@@ -1,6 +1,8 @@
 package view.umbrella;
 
+import java.awt.Component;
 import java.awt.Image;
+import java.awt.event.ActionEvent;
 
 import javax.swing.ImageIcon;
 import javax.swing.JButton;
@@ -15,7 +17,7 @@ import utils.constants.UmbrellaConstants;
  * @author Samuele Medici, samuele.medici2@studio.unibo.it ( Mat. 0000718877 ) 
  *
  */
-public class UmbrellaButton extends JButton implements UmbrellaInterface {
+public class UmbrellaButton extends JButton {
 	
 	private static final long serialVersionUID = -1201812958333291839L;
 	
@@ -44,14 +46,24 @@ public class UmbrellaButton extends JButton implements UmbrellaInterface {
 		this.position = new Position(row, column);
 		
 		this.addActionListener(e -> {
-			openBookingPanel();
+			Component component = (Component) e.getSource();
+	        JFrame frame = (JFrame) SwingUtilities.getRoot(component);
+	        
+			UmbrellaInfoDialog uid = new UmbrellaInfoDialog(frame, 1);
+			
+			uid.setVisible(true);
+			
 		});
 		
 		
 	}
 
-	@Override
-	public void openBookingPanel() {		
+	public void openBookingPanel(ActionEvent e) {	
+		Component component = (Component) e.getSource();
+        JFrame frame = (JFrame) SwingUtilities.getRoot(component);
+        
+		UmbrellaInfoDialog uid = new UmbrellaInfoDialog(frame, 1);
+		uid.setVisible(true);
 	}
 
 
