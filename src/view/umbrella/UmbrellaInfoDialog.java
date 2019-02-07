@@ -89,6 +89,7 @@ public class UmbrellaInfoDialog extends JDialog {
 	    
 	    InputMap inputMap = rootPane.getInputMap(JComponent.WHEN_IN_FOCUSED_WINDOW);
 	    inputMap.put(stroke, "ESCAPE");
+
 	    rootPane.getActionMap().put("ESCAPE", new AbstractAction() {
 	    	public void actionPerformed(ActionEvent actionEvent) {
 	    		setVisibility(false);
