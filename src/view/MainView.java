@@ -3,7 +3,6 @@ package view;
 import java.awt.CardLayout;
 import java.awt.Dimension;
 import java.awt.GridBagConstraints;
-import java.awt.GridBagLayout;
 import java.awt.Toolkit;
 
 import javax.swing.JFrame;
@@ -35,47 +34,46 @@ public class MainView {
 	private final int height = dimension.width / 2;
 	
 	// Pannelli
-	UmbrellaPanel umbrellaPanel;
-	EmployeeManagementPanel emPanel;
+	private UmbrellaPanel umbrellaPanel;
+	private final String umbrellaPanelID = "UmbrellaPanel";
+	
+	private EmployeeManagementPanel emPanel;
+	private final String emPanelID = "EmployeeManagementPanel";
 	
 	// JFrame principale
-	
 	JFrame mainFrame = new JFrame("Beach Manager");
+	
+	// JPanel principale
+	JPanel mainPanel = new JPanel();
+	CardLayout cardLayout = new CardLayout();
 	
 	JMenuBar menuBar = new JMenuBar();
 	
 	public MainView() {
-		// Pannello principale
-		JPanel mainPanel = new JPanel();
-
-		// Pannello menù 
-		
-		// JPanel menuPanel = new JPanel();
-		
-		
-		mainPanel.setLayout(new GridBagLayout());
+		// Setto un CardLayout nel Pannello Principale
+		this.mainPanel.setLayout(this.cardLayout);
 		
 		this.umbrellaPanel = new UmbrellaPanel(this.width, this.height);
 		this.emPanel = new EmployeeManagementPanel();
 		this.emPanel.setVisible(false);
 		
 		// Utilizzo GridBagConstrainst per centrare il pannello
-		mainPanel.add(this.umbrellaPanel, new GridBagConstraints());
-		mainPanel.add(this.emPanel, new GridBagConstraints());
+		this.mainPanel.add(this.umbrellaPanelID, this.umbrellaPanel);
+		this.mainPanel.add(this.emPanelID, this.emPanel);
 		
 		// Barra del menù
 		SideMenu sideMenu = new SideMenu(this);
-		
 		this.menuBar.add(sideMenu);
 		
 		this.mainFrame.setJMenuBar(this.menuBar);
 
 		// Aggiungo il pannello principale al frame setto le dimensioni
-		this.mainFrame.getContentPane().add(mainPanel);
-		this.mainFrame.setLayout(new CardLayout());
+		this.mainFrame.getContentPane().add(this.mainPanel);
+		
 		this.mainFrame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+		
+		// setto le dimensioni del mainFrame
 		this.mainFrame.setSize(width, height);
-
 		// Centro il mainFrame con le dimensioni appena settate
 		this.mainFrame.setLocation(dimension.width / 2 - this.mainFrame.getSize().width / 2, 
 				dimension.height / 2 - this.mainFrame.getSize().height / 2 );
@@ -90,8 +88,22 @@ public class MainView {
 	
 	// Metodi per cambiare il pannello visualizzato
 	
+	/**
+	 * Apro il pannello per la visualizzazione ombrelli
+	 */
 	public void showUmbrellaPanel() {
-		
+		if (!this.umbrellaPanel.isVisible()) {
+			this.cardLayout.show(this.mainPanel, this.umbrellaPanelID);
+		}
+	}
+	
+	/**
+	 * Apro pannello gestione dipendenti
+	 */
+	public void showEmployeeManagementPanel() {
+		if (!this.emPanel.isVisible()) {
+			this.cardLayout.show(this.mainPanel, this.emPanelID);
+		}
 	}
 
 }

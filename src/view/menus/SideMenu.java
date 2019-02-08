@@ -32,14 +32,15 @@ public class SideMenu extends JMenu {
 
 		// aggiungo gli item che servono alla barra
 		JMenuItem booking = new JMenuItem(SideMenu.BOOKING);
-		
 		booking.addActionListener(e -> {
-			EmployeeManagementPanel emp = new EmployeeManagementPanel();
-			emp.show();
+			parent.showUmbrellaPanel();
 		});
 		
 		JMenuItem workDay = new JMenuItem(SideMenu.WORK_DAY);
 		JMenuItem manageEmployee = new JMenuItem(SideMenu.MANAGE_EMPLOYEE);
+		manageEmployee.addActionListener(e -> {
+			parent.showEmployeeManagementPanel();
+		});
 		JMenuItem payment = new JMenuItem(SideMenu.PAYMENT);
 		
 		this.add(booking);
