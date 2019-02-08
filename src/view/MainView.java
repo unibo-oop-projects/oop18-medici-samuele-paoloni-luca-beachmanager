@@ -2,7 +2,6 @@ package view;
 
 import java.awt.CardLayout;
 import java.awt.Dimension;
-import java.awt.GridBagConstraints;
 import java.awt.Toolkit;
 
 import javax.swing.JFrame;
@@ -10,6 +9,7 @@ import javax.swing.JMenuBar;
 import javax.swing.JPanel;
 
 import view.employee.EmployeeManagementPanel;
+import view.employee.WorkDayPanel;
 import view.menus.SideMenu;
 import view.umbrella.UmbrellaPanel;
 
@@ -40,6 +40,9 @@ public class MainView {
 	private EmployeeManagementPanel emPanel;
 	private final String emPanelID = "EmployeeManagementPanel";
 	
+	private WorkDayPanel workDayPanel;
+	private final String workDayPanelID = "WorkDayPanel";
+	
 	// JFrame principale
 	JFrame mainFrame = new JFrame("Beach Manager");
 	
@@ -55,11 +58,13 @@ public class MainView {
 		
 		this.umbrellaPanel = new UmbrellaPanel(this.width, this.height);
 		this.emPanel = new EmployeeManagementPanel();
-		this.emPanel.setVisible(false);
+		this.workDayPanel = new WorkDayPanel();
 		
-		// Utilizzo GridBagConstrainst per centrare il pannello
+		
+		// Aggiungo i pannelli a quello principale
 		this.mainPanel.add(this.umbrellaPanelID, this.umbrellaPanel);
 		this.mainPanel.add(this.emPanelID, this.emPanel);
+		this.mainPanel.add(this.workDayPanelID, this.workDayPanel);
 		
 		// Barra del menù
 		SideMenu sideMenu = new SideMenu(this);
@@ -105,5 +110,15 @@ public class MainView {
 			this.cardLayout.show(this.mainPanel, this.emPanelID);
 		}
 	}
+	
+	/**
+	 * Apro pannello visualizzazione orario
+	 */
+	public void showWorkDayPanel() {
+		if (!this.workDayPanel.isVisible()) {
+			this.cardLayout.show(this.mainPanel, this.workDayPanelID);
+		}
+	}
+
 
 }

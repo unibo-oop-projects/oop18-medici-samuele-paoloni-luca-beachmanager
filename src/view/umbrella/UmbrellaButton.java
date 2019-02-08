@@ -46,13 +46,7 @@ public class UmbrellaButton extends JButton {
 		this.position = new Position(row, column);
 		
 		this.addActionListener(e -> {
-			Component component = (Component) e.getSource();
-	        JFrame frame = (JFrame) SwingUtilities.getRoot(component);
-	        
-			UmbrellaInfoDialog uid = new UmbrellaInfoDialog(frame, 1);
-			
-			uid.setVisible(true);
-			
+			this.openBookingPanel(e);
 		});
 		
 		
@@ -62,7 +56,8 @@ public class UmbrellaButton extends JButton {
 		Component component = (Component) e.getSource();
         JFrame frame = (JFrame) SwingUtilities.getRoot(component);
         
-		UmbrellaInfoDialog uid = new UmbrellaInfoDialog(frame, 1);
+		UmbrellaInfoDialog uid = new UmbrellaInfoDialog(frame, this.position);
+		
 		uid.setVisible(true);
 	}
 

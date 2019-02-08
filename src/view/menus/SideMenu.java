@@ -37,10 +37,15 @@ public class SideMenu extends JMenu {
 		});
 		
 		JMenuItem workDay = new JMenuItem(SideMenu.WORK_DAY);
+		workDay.addActionListener(e -> {
+			parent.showWorkDayPanel();
+		});
+		
 		JMenuItem manageEmployee = new JMenuItem(SideMenu.MANAGE_EMPLOYEE);
 		manageEmployee.addActionListener(e -> {
 			parent.showEmployeeManagementPanel();
 		});
+		
 		JMenuItem payment = new JMenuItem(SideMenu.PAYMENT);
 		
 		this.add(booking);

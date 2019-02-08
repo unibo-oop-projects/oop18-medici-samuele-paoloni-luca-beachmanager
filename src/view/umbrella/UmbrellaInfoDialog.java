@@ -1,19 +1,12 @@
 package view.umbrella;
 
-import java.awt.event.ActionEvent;
-
-import javax.swing.AbstractAction;
-import javax.swing.Action;
-import javax.swing.InputMap;
 import javax.swing.JComboBox;
-import javax.swing.JComponent;
-import javax.swing.JDialog;
 import javax.swing.JFrame;
 import javax.swing.JLabel;
-import javax.swing.JRootPane;
-import javax.swing.KeyStroke;
 
+import utils.Position;
 import utils.constants.UmbrellaConstants;
+import view.InfoDialog;
 
 /**
  * 
@@ -21,7 +14,7 @@ import utils.constants.UmbrellaConstants;
  *
  */
 
-public class UmbrellaInfoDialog extends JDialog {
+public class UmbrellaInfoDialog extends InfoDialog {
 
 	/**
 	 * 
@@ -30,6 +23,9 @@ public class UmbrellaInfoDialog extends JDialog {
 	
 	// Numero identificativo dell'ombrello
 	private JLabel umbrellaIDLabel;
+	
+	// Flag se l'ombrellone è occupato
+	private JLabel isOccupied;
 	
 	// nome cliente 
 	private JLabel clientLabel;
@@ -47,18 +43,19 @@ public class UmbrellaInfoDialog extends JDialog {
 	private JComboBox<JLabel> comboBox;
 	
 
-	public UmbrellaInfoDialog(JFrame frame, int umbrellaID) {
-		super(frame, true);
+	public UmbrellaInfoDialog(JFrame frame, Position position) {
+		super(frame);
 		
 		// Ottenere informazioni in base alla posizione dell'umbrellaID
 		
 		this.setSize(200,300);
 		
-		this.umbrellaIDLabel = new JLabel("Posizione: " + String.valueOf(umbrellaID));
+		this.umbrellaIDLabel = new JLabel("Fila: " + (position.getRow() + 1) + " Numero: " + position.getNumber());
 		this.add(this.umbrellaIDLabel);
+
 		
-
-
+		// AGGIUNGERE CONTROLLER PER OTTENERE INFORMAZIONI
+		
 		
 		/*
 		this.comboBox = new JComboBox<>();
@@ -77,29 +74,4 @@ public class UmbrellaInfoDialog extends JDialog {
 		this.add(this.sizeLabel);
 		*/
 	}
-	
-	public void setVisibility(boolean isVisibile) {
-		this.setVisible(isVisibile);
-	}
-
-	protected JRootPane createRootPane() {
-	    JRootPane rootPane = new JRootPane();
-	    KeyStroke stroke = KeyStroke.getKeyStroke("ESCAPE");
-
-	    
-	    InputMap inputMap = rootPane.getInputMap(JComponent.WHEN_IN_FOCUSED_WINDOW);
-	    inputMap.put(stroke, "ESCAPE");
-
-	    rootPane.getActionMap().put("ESCAPE", new AbstractAction() {
-	    	public void actionPerformed(ActionEvent actionEvent) {
-	    		setVisibility(false);
-	    	}
-	    });
-
-	    return rootPane;
-	}
-	
-	
-	
-	
 }
