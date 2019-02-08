@@ -9,7 +9,7 @@ import model.Person;
 import model.SimpleUser;
 
 public interface UserFactory {
-
+/*
 	Person getSimpleUser(String name, String lastName, Date birthDate);
 	
 	Client getClient(String name, String lastName, Date birthDate, String id, Date registrationDate);
@@ -27,5 +27,6 @@ public interface UserFactory {
 	void removeClient(Client client);
 	
 	void removeEmployee(Employee employee);
+	*/
 	
 }
