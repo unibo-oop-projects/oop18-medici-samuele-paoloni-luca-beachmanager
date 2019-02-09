@@ -8,6 +8,12 @@ import javax.swing.JPanel;
 
 import model.Employee;
 
+/**
+* Pannello per la visualizzazione della lista dei pannelli
+* @author Samuele Medici, samuele.medici2@studio.unibo.it ( Mat. 0000718877 )
+*
+*/
+
 public class EmployeesListPanel extends JPanel {
 
 	// Lista dei dipendenti
