@@ -46,7 +46,7 @@ public class RemoveEmployeePanel extends JPanel {
 	 * Aggiorno il modello per la combo Box 
 	 */
 	private void updateComboBox() {
-		this.employeeComboBox.removeAll();
+		this.employeeComboBox.removeAllItems();
 		
 		for (int i = 0; i < this.employeesList.length; i++) {
 			this.employeeComboBox.addItem(this.employeesList[i].getFullName());

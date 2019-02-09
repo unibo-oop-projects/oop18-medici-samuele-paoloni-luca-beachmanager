@@ -59,7 +59,7 @@ public class EmployeeManagementPanel extends JPanel implements EmployeeManagemen
 
 		this.listPanel = new EmployeesListPanel(this.employeeList);
 		this.removeEmpPanel = new RemoveEmployeePanel(this.employeeList, this.userFactorImpl);
-		this.addEmpPanel = new AddEmployeePanel();
+		this.addEmpPanel = new AddEmployeePanel(this.userFactorImpl);
 
 		JPanel buttonPanel = this.buildButtonPanel();
 
