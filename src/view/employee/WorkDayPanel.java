@@ -160,7 +160,7 @@ public class WorkDayPanel extends JPanel {
 		// Giorni del mese selezionato
 		int daysOfCurrentMonth = this.daysOfMonths[this.selectedMonth];
 
-		if (this.currentMonth == 1 && this.isLeapYear()) {
+		if (this.selectedMonth == 1 && this.isLeapYear()) {
 			++daysOfCurrentMonth;
 		}
 
