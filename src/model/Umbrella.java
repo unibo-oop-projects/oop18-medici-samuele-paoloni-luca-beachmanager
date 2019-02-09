@@ -26,7 +26,6 @@ public class Umbrella implements Equipment {
 		this.isOccupied = false;
 	}
 	
-
 	@Override
 	public double getCost() {
 		return new Double(this.cost);

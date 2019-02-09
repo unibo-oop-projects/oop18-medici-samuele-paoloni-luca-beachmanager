@@ -1,8 +1,6 @@
 package view.umbrella;
 
-import java.awt.GridLayout;
-import java.awt.event.ActionListener;
-
+import javax.swing.BoxLayout;
 import javax.swing.JButton;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
@@ -58,7 +56,8 @@ public class EquipmentPaymentPanel extends JPanel {
 
 	public EquipmentPaymentPanel() {
 		// Layout in una colonna
-		super(new GridLayout(0, 1));
+		super();
+		this.setLayout(new BoxLayout(this, BoxLayout.Y_AXIS));
 
 		this.bookingButton = new JButton("Affitta");
 		this.bookingButton.addActionListener(e -> {
@@ -118,6 +117,7 @@ public class EquipmentPaymentPanel extends JPanel {
 		this.add(this.bookingButton);
 
 		this.add(totalPanel);
+
 	}
 
 	/**
