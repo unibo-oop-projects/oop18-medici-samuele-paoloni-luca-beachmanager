@@ -11,13 +11,14 @@ import javax.swing.JPanel;
 import view.employee.EmployeeManagementPanel;
 import view.employee.WorkDayPanel;
 import view.menus.SideMenu;
+import view.umbrella.EquipmentPaymentPanel;
 import view.umbrella.UmbrellaPanel;
 
 /**
  * 
  * @author Samuele Medici, samuele.medici2@studio.unibo.it ( Mat. 0000718877 )
- *
- *
+ * 
+ * View principale
  */
 
 public class MainView {
@@ -43,6 +44,9 @@ public class MainView {
 	private WorkDayPanel workDayPanel;
 	private final String workDayPanelID = "WorkDayPanel";
 	
+	private EquipmentPaymentPanel equipmentPanel; 
+	private final String equipmentPanelID = "EquipmentPaymentPanel";
+	
 	// JFrame principale
 	JFrame mainFrame = new JFrame("Beach Manager");
 	
@@ -56,15 +60,19 @@ public class MainView {
 		// Setto un CardLayout nel Pannello Principale
 		this.mainPanel.setLayout(this.cardLayout);
 		
+		
+		// Oggetti dei pannelli
 		this.umbrellaPanel = new UmbrellaPanel(this.width, this.height);
 		this.emPanel = new EmployeeManagementPanel();
 		this.workDayPanel = new WorkDayPanel();
+		this.equipmentPanel = new EquipmentPaymentPanel();
 		
 		
 		// Aggiungo i pannelli a quello principale
 		this.mainPanel.add(this.umbrellaPanelID, this.umbrellaPanel);
 		this.mainPanel.add(this.emPanelID, this.emPanel);
 		this.mainPanel.add(this.workDayPanelID, this.workDayPanel);
+		this.mainPanel.add(this.equipmentPanelID, this.equipmentPanel);
 		
 		// Barra del menù
 		SideMenu sideMenu = new SideMenu(this);
@@ -117,6 +125,15 @@ public class MainView {
 	public void showWorkDayPanel() {
 		if (!this.workDayPanel.isVisible()) {
 			this.cardLayout.show(this.mainPanel, this.workDayPanelID);
+		}
+	}
+	
+	/**
+	 * Apro pannello gestione pagamenti
+	 */
+	public void showEquipmentPanel() {
+		if (!this.equipmentPanel.isVisible()) {
+			this.cardLayout.show(this.mainPanel, this.equipmentPanelID);
 		}
 	}
 

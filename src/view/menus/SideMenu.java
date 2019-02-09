@@ -16,7 +16,7 @@ public class SideMenu extends JMenu {
 
 	private static final long serialVersionUID = 1L;
 	
-	private static final String BOOKING = "Booking";
+	private static final String UMBRELLA = "Umbrella";
 	private static final String WORK_DAY = "Work Day";
 	private static final String MANAGE_EMPLOYEE = "Management Employee";
 	private static final String PAYMENT = "Payment";
@@ -31,7 +31,7 @@ public class SideMenu extends JMenu {
 		super(SideMenu.MENU_TITLE);		
 
 		// aggiungo gli item che servono alla barra
-		JMenuItem booking = new JMenuItem(SideMenu.BOOKING);
+		JMenuItem booking = new JMenuItem(SideMenu.UMBRELLA);
 		booking.addActionListener(e -> {
 			parent.showUmbrellaPanel();
 		});
@@ -47,6 +47,9 @@ public class SideMenu extends JMenu {
 		});
 		
 		JMenuItem payment = new JMenuItem(SideMenu.PAYMENT);
+		payment.addActionListener(e -> {
+			parent.showEquipmentPanel();
+		});
 		
 		this.add(booking);
 		this.addSeparator();
