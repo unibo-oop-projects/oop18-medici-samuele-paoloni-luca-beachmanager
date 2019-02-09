@@ -4,6 +4,7 @@ import javax.swing.JButton;
 import javax.swing.JComboBox;
 import javax.swing.JPanel;
 
+import controller.UserFactory;
 import model.Employee;
 
 /**
@@ -21,26 +22,44 @@ public class RemoveEmployeePanel extends JPanel {
 	
 	// ComboBox per la lista dei dipendenti
 	private JComboBox<String> employeeComboBox = new JComboBox<String>();
+	
+	private Employee[] employeesList;
 
-	public RemoveEmployeePanel(Employee[] employeeList) {
+	public RemoveEmployeePanel(Employee[] employeeList, UserFactory userFactory) {
 		super();
 
-		// Aggiungo tutti i dipendenti alla comboBox
-		for (int i = 0; i < employeeList.length; i++) {
-			this.employeeComboBox.addItem(employeeList[i].getFullName());
-		}
+		this.employeesList = employeeList;
 
-		// Il primo dell'elemento della lista è selezionato
-		if (employeeList.length != 0 ) {
-			this.employeeComboBox.setSelectedIndex(0);
-		}
+		// Aggiungo tutti i dipendenti alla comboBox
+		this.updateComboBox();
 
 		JButton fireEmployee = new JButton("Licenzia");
 		fireEmployee.addActionListener(e -> {
-			System.out.println((String)this.employeeComboBox.getSelectedItem());
+			userFactory.removeEmployee(this.employeesList[this.employeeComboBox.getSelectedIndex()]);
 		});
 
 		this.add(this.employeeComboBox);
 		this.add(fireEmployee);
+	}
+	
+	/**
+	 * Aggiorno il modello per la combo Box 
+	 */
+	private void updateComboBox() {
+		this.employeeComboBox.removeAll();
+		
+		for (int i = 0; i < this.employeesList.length; i++) {
+			this.employeeComboBox.addItem(this.employeesList[i].getFullName());
+		}
+
+		// Il primo dell'elemento della lista è selezionato
+		if (this.employeesList.length != 0 ) {
+			this.employeeComboBox.setSelectedIndex(0);
+		}
+	}
+	
+	public void updateEmployeeList(Employee[] newEmployeeList) {
+		this.employeesList = newEmployeeList;
+		this.updateComboBox();
 	}
 }

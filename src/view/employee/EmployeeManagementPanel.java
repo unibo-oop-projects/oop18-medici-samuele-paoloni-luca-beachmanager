@@ -22,7 +22,7 @@ import view.employee.subpanel.RemoveEmployeePanel;
  *
  */
 
-public class EmployeeManagementPanel extends JPanel {
+public class EmployeeManagementPanel extends JPanel implements EmployeeManagementInterface {
 
 	/**
 	 * 
@@ -31,7 +31,7 @@ public class EmployeeManagementPanel extends JPanel {
 
 	// Controller per i dipendenti
 
-	private UserFactoryImpl userFactorImpl = new UserFactoryImpl();
+	private UserFactoryImpl userFactorImpl = new UserFactoryImpl(this);
 
 	// Lista dei dipendenti
 	private Employee[] employeeList;
@@ -58,9 +58,9 @@ public class EmployeeManagementPanel extends JPanel {
 		this.employeeList = this.userFactorImpl.getAllEmployes();
 
 		this.listPanel = new EmployeesListPanel(this.employeeList);
-		this.removeEmpPanel = new RemoveEmployeePanel(this.employeeList);
+		this.removeEmpPanel = new RemoveEmployeePanel(this.employeeList, this.userFactorImpl);
 		this.addEmpPanel = new AddEmployeePanel();
-		
+
 		JPanel buttonPanel = this.buildButtonPanel();
 
 		cardPanel.add(this.listPanelID, this.listPanel);
@@ -74,8 +74,10 @@ public class EmployeeManagementPanel extends JPanel {
 		this.add(buttonPanel);
 
 	}
+
 	/**
 	 * Costruisce il pannello per i bottoni utilizzati per lo switch dei pannelli
+	 * 
 	 * @return Pannello dei bottoni
 	 */
 	private JPanel buildButtonPanel() {
@@ -93,23 +95,22 @@ public class EmployeeManagementPanel extends JPanel {
 		addButton.addActionListener(e -> {
 			this.showAddEmployeePanel();
 		});
-		
+
 		// Bottone pannello licenziamento
 		JButton removeButton = new JButton("Licenzia dipendente");
 		removeButton.addActionListener(e -> {
 			this.showRemoveEmployeePanel();
 		});
-		
+
 		// Centro i bottoni sull'asse X
 		listButton.setAlignmentX(Component.CENTER_ALIGNMENT);
 		addButton.setAlignmentX(Component.CENTER_ALIGNMENT);
-		removeButton.setAlignmentX(Component.CENTER_ALIGNMENT);		
-		
-		
+		removeButton.setAlignmentX(Component.CENTER_ALIGNMENT);
+
 		buttonPanel.add(listButton);
 		buttonPanel.add(addButton);
 		buttonPanel.add(removeButton);
-		
+
 		return buttonPanel;
 	}
 
@@ -140,5 +141,12 @@ public class EmployeeManagementPanel extends JPanel {
 		if (!this.removeEmpPanel.isVisible()) {
 			this.cardLayout.show(this.cardPanel, this.removeEmpPanelID);
 		}
+	}
+
+	@Override
+	public void updateEmployeeList(Employee[] employeeList) {
+		// aggiorno tutti i sottopannelli
+		this.listPanel.updateEmployeeList(employeeList);
+		this.removeEmpPanel.updateEmployeeList(employeeList);
 	}
 }
