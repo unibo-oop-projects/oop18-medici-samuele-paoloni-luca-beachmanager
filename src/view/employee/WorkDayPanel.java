@@ -160,7 +160,7 @@ public class WorkDayPanel extends JPanel {
 		// Giorni del mese selezionato
 		int daysOfCurrentMonth = this.daysOfMonths[this.selectedMonth];
 
-		if (this.selectedMonth == 1 && this.isLeapYear()) {
+		if (this.selectedMonth == 1 && this.isLeapYear()) { // Se è Febbraio e sono in anno bisestile aggiungo un giorno
 			++daysOfCurrentMonth;
 		}
 
@@ -192,21 +192,22 @@ public class WorkDayPanel extends JPanel {
 	}
 
 	/**
-	 * Bisestile se l'anno è divisibile per 4 e non divisibile per cento oppure
-	 * se è divisibile per 400
+	 * Bisestile se l'anno è divisibile per 4 e non divisibile per cento oppure se è
+	 * divisibile per 400
+	 * 
 	 * @return vero se l'anno corrente è bisestile
 	 */
 	private boolean isLeapYear() {
 		return ((this.selectedYear % 4 == 0 && this.selectedYear % 100 != 0) || this.selectedYear % 400 == 0);
 	}
-	
-	public void openWorkDayInfoDialog(ActionEvent e, int selectedDay) {	
+
+	public void openWorkDayInfoDialog(ActionEvent e, int selectedDay) {
 		Component component = (Component) e.getSource();
-        JFrame frame = (JFrame) SwingUtilities.getRoot(component);
-        
-        WorkDayInfoDialog wdid = new WorkDayInfoDialog(frame, selectedDay, this.selectedMonth, this.selectedYear);
-        
-        wdid.setVisibility(true);
-        
+		JFrame frame = (JFrame) SwingUtilities.getRoot(component);
+
+		WorkDayInfoDialog wdid = new WorkDayInfoDialog(frame, selectedDay, this.selectedMonth, this.selectedYear);
+
+		wdid.setVisibility(true);
+
 	}
 }

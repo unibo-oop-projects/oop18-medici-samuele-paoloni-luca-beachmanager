@@ -5,6 +5,7 @@ import java.util.Date;
 import java.util.GregorianCalendar;
 import java.util.stream.IntStream;
 
+import javax.swing.BoxLayout;
 import javax.swing.JButton;
 import javax.swing.JComboBox;
 import javax.swing.JLabel;
@@ -48,7 +49,8 @@ public class AddEmployeePanel extends JPanel {
 	 * Creo un nuovo Pannello per l'aggiunta dipendenti
 	 */
 	public AddEmployeePanel() {
-		super(new GridLayout(0, 1));
+		super(true);
+		this.setLayout(new BoxLayout(this, BoxLayout.Y_AXIS));
 
 		JPanel namePanel = this.buildNamePanel();
 		JPanel surnamePanel = this.buildSurnamePanel();
@@ -156,20 +158,20 @@ public class AddEmployeePanel extends JPanel {
 
 			@Override
 			public void insertUpdate(DocumentEvent e) {
-				checkEnablingButton();
 				employeeName = nameField.getText();
+				checkEnablingButton();
 			}
 
 			@Override
 			public void removeUpdate(DocumentEvent e) {
-				checkEnablingButton();
 				employeeName = nameField.getText();
+				checkEnablingButton();
 			}
 
 			@Override
 			public void changedUpdate(DocumentEvent e) {
-				checkEnablingButton();
 				employeeName = nameField.getText();
+				checkEnablingButton();
 			}
 
 		});
@@ -195,20 +197,20 @@ public class AddEmployeePanel extends JPanel {
 
 			@Override
 			public void insertUpdate(DocumentEvent e) {
-				checkEnablingButton();
 				employeeSurname = surnameField.getText();
+				checkEnablingButton();
 			}
 
 			@Override
 			public void removeUpdate(DocumentEvent e) {
-				checkEnablingButton();
 				employeeSurname = surnameField.getText();
+				checkEnablingButton();
 			}
 
 			@Override
 			public void changedUpdate(DocumentEvent e) {
-				checkEnablingButton();
 				employeeSurname = surnameField.getText();
+				checkEnablingButton();
 			}
 
 		});
