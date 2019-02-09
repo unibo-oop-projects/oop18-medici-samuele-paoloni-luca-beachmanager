@@ -7,7 +7,6 @@ import java.util.LinkedList;
 import model.Client;
 import model.ClientImpl;
 import model.Employee;
-import model.EmployeeImpl;
 import model.Person;
 import model.SimpleUser;
 
@@ -47,13 +46,13 @@ public class UserFactoryImpl implements UserFactory {
 	}
 
 	@Override
-	public Deque<Client> getAllClients() {
-		return new LinkedList<>(this.clients);
+	public Client[] getAllClients() {
+		return this.clients.toArray(new Client[this.clients.size()]);
 	}
 
 	@Override
-	public Deque<Employee> getAllEmployes() {
-		return new LinkedList<>(this.employee);
+	public Employee[] getAllEmployes() {
+		return this.employee.toArray(new Employee[this.employee.size()]);
 	}
 
 	@Override

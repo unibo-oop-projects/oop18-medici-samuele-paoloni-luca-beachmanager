@@ -18,9 +18,9 @@ public interface UserFactory {
 	
 	Deque<SimpleUser> getAllSimpleUser();
 	
-	Deque<Client> getAllClients();
+	Client[] getAllClients();
 	
-	Deque<Employee> getAllEmployes();
+	Employee[] getAllEmployes();
 	
 	void removeSimpleUser(SimpleUser person);
 	
