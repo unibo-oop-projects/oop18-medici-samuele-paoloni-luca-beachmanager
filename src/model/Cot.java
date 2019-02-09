@@ -1,5 +1,7 @@
 package model;
 
+import utils.Position;
+
 public class Cot implements Equipment{
 
 	private Size size;
@@ -12,7 +14,6 @@ public class Cot implements Equipment{
 		this.cost = cost;
 	}
 
-	@Override
 	public Size getSize() {
 		return this.size;
 	}
@@ -25,5 +26,23 @@ public class Cot implements Equipment{
 	@Override
 	public double getCost() {
 		return this.cost;
+	}
+
+	@Override
+	public boolean isAlreadyOccupied() {
+		// TODO Auto-generated method stub
+		return false;
+	}
+
+	@Override
+	public void rent() {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void giveBack() {
+		// TODO Auto-generated method stub
+		
 	}
 }

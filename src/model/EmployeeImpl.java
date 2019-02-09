@@ -6,7 +6,7 @@ import java.util.Map;
 import java.util.SortedMap;
 import java.util.TreeMap;
 
-public class EmployeeImpl extends SimpleUser implements Employee {
+public class EmployeeImpl extends SimpleUser implements EmployeeInterface {
 
 	private SortedMap<Date, WorkingSchedule> wShedule = new TreeMap<>();
 		

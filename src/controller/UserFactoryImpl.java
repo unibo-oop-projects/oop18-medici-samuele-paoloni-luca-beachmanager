@@ -37,7 +37,7 @@ public class UserFactoryImpl implements UserFactory {
 
 	@Override
 	public Employee getEmployee(String name, String lastName, Date birthDate) {
-		this.employee.addLast(new EmployeeImpl(name, lastName, birthDate));
+		// this.employee.addLast(new EmployeeImpl(name, lastName, birthDate));
 		return this.employee.getLast();
 	}
 
