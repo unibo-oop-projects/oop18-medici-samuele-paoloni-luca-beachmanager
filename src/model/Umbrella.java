@@ -1,33 +1,35 @@
 package model;
 
 import utils.Position;
+import utils.constants.UmbrellaConstants.UmbrellaSize;
 
 /**
  * 
  * @author Samuele Medici, samuele.medici2@studio.unibo.it ( Mat. 0000718877 )
  *
- * Classe che rappresenta Ombrelloni in spiaggia
+ *         Classe che rappresenta Ombrelloni in spiaggia
  */
 public class Umbrella implements Equipment {
 
-	
-	private Position position; 
-	private final double cost = 15.0; 
-	private boolean isOccupied; 
-	
+	private Position position;
+	private boolean isOccupied;
+
+	private UmbrellaSize size;
+
 	/**
 	 * 
 	 * @param position
 	 * @param cost
 	 */
-	public Umbrella(Position position) {
+	public Umbrella(Position position, UmbrellaSize size) {
 		this.position = position;
 		this.isOccupied = false;
+		this.size = size;
 	}
-	
+
 	@Override
 	public double getCost() {
-		return new Double(this.cost);
+		return new Double(this.size.getValue().getSecond());
 	}
 
 	@Override
@@ -43,16 +45,13 @@ public class Umbrella implements Equipment {
 	@Override
 	public void rent() {
 		this.isOccupied = true;
-		
+
 	}
 
 	@Override
 	public void giveBack() {
 		this.isOccupied = false;
-		
-	}
-	
-  
 
+	}
 
 }

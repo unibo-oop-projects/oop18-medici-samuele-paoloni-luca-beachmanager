@@ -1,6 +1,5 @@
 package view.umbrella;
 
-import java.awt.Color;
 import java.awt.Dimension;
 import java.awt.Toolkit;
 
@@ -9,7 +8,6 @@ import javax.swing.JFrame;
 import javax.swing.JLabel;
 
 import utils.Position;
-import utils.constants.UmbrellaConstants;
 import view.InfoDialog;
 
 /**
@@ -27,7 +25,6 @@ public class UmbrellaInfoDialog extends InfoDialog {
 	private static final long serialVersionUID = -7657943773272051506L;
 
 	private Dimension dimension = Toolkit.getDefaultToolkit().getScreenSize();
-	
 
 	// Flag se l'ombrellone è occupato
 	private JLabel isOccupied;
@@ -38,8 +35,6 @@ public class UmbrellaInfoDialog extends InfoDialog {
 	// Posizione dell'ombrello
 	private JLabel positionLabel;
 
-
-
 	private JComboBox<JLabel> comboBox;
 
 	public UmbrellaInfoDialog(JFrame frame, Position position) {
@@ -49,7 +44,7 @@ public class UmbrellaInfoDialog extends InfoDialog {
 
 		int width = 400;
 		int height = 400;
-	
+
 		this.setSize(width, height);
 		this.setLocation(dimension.width / 2 - width / 2, dimension.height / 2 - height / 2);
 
