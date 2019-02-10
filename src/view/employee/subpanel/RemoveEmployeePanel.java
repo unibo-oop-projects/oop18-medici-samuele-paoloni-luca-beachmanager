@@ -1,5 +1,7 @@
 package view.employee.subpanel;
 
+import java.util.Arrays;
+
 import javax.swing.JButton;
 import javax.swing.JComboBox;
 import javax.swing.JPanel;
@@ -46,11 +48,11 @@ public class RemoveEmployeePanel extends JPanel {
 	 * Aggiorno il modello per la combo Box 
 	 */
 	private void updateComboBox() {
-		this.employeeComboBox.removeAll();
+		this.employeeComboBox.removeAllItems();
 		
-		for (int i = 0; i < this.employeesList.length; i++) {
-			this.employeeComboBox.addItem(this.employeesList[i].getFullName());
-		}
+		Arrays.stream(this.employeesList).forEach(employee -> {
+			this.employeeComboBox.addItem(employee.getFullName());
+		});
 
 		// Il primo dell'elemento della lista è selezionato
 		if (this.employeesList.length != 0 ) {

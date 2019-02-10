@@ -15,6 +15,7 @@ import model.Employee;
 import view.employee.subpanel.AddEmployeePanel;
 import view.employee.subpanel.EmployeesListPanel;
 import view.employee.subpanel.RemoveEmployeePanel;
+import view.employee.subpanel.WorkdaySchedulePanel;
 
 /**
  * 
@@ -49,8 +50,12 @@ public class EmployeeManagementPanel extends JPanel implements EmployeeManagemen
 	private AddEmployeePanel addEmpPanel; // Pannello Aggiunta dei dipendenti
 	private final String addEmpPanelID = "AddEmployeePanel";
 
-	private RemoveEmployeePanel removeEmpPanel;
+	private RemoveEmployeePanel removeEmpPanel; // Pannello licenziamento dipendenti
 	private final String removeEmpPanelID = "RemoveEmployeePanel";
+	
+	private WorkdaySchedulePanel workdayPanel; // Pannello gestione gestione workday
+	private final String workdayPanelID = "WorkdaySchedulePanel";
+	
 
 	public EmployeeManagementPanel() {
 		super(new GridLayout(0, 2));
@@ -59,13 +64,15 @@ public class EmployeeManagementPanel extends JPanel implements EmployeeManagemen
 
 		this.listPanel = new EmployeesListPanel(this.employeeList);
 		this.removeEmpPanel = new RemoveEmployeePanel(this.employeeList, this.userFactorImpl);
-		this.addEmpPanel = new AddEmployeePanel();
+		this.addEmpPanel = new AddEmployeePanel(this.userFactorImpl);
+		this.workdayPanel = new WorkdaySchedulePanel(this.employeeList);
 
 		JPanel buttonPanel = this.buildButtonPanel();
 
 		cardPanel.add(this.listPanelID, this.listPanel);
 		cardPanel.add(this.addEmpPanelID, this.addEmpPanel);
 		cardPanel.add(this.removeEmpPanelID, this.removeEmpPanel);
+		cardPanel.add(this.workdayPanelID, this.workdayPanel);
 
 		cardPanel.setBorder(BorderFactory.createLineBorder(Color.BLACK));
 		this.add(cardPanel);
@@ -101,15 +108,23 @@ public class EmployeeManagementPanel extends JPanel implements EmployeeManagemen
 		removeButton.addActionListener(e -> {
 			this.showRemoveEmployeePanel();
 		});
+		
+		// Bottone pannello gestione scheduler
+		JButton workdayButton = new JButton("Gestione turni");
+		workdayButton.addActionListener(e -> {
+			this.showWorkdayPanel();
+		});
 
 		// Centro i bottoni sull'asse X
 		listButton.setAlignmentX(Component.CENTER_ALIGNMENT);
 		addButton.setAlignmentX(Component.CENTER_ALIGNMENT);
 		removeButton.setAlignmentX(Component.CENTER_ALIGNMENT);
+		workdayButton.setAlignmentX(Component.CENTER_ALIGNMENT);
 
 		buttonPanel.add(listButton);
 		buttonPanel.add(addButton);
 		buttonPanel.add(removeButton);
+		buttonPanel.add(workdayButton);
 
 		return buttonPanel;
 	}
@@ -140,6 +155,16 @@ public class EmployeeManagementPanel extends JPanel implements EmployeeManagemen
 	private void showRemoveEmployeePanel() {
 		if (!this.removeEmpPanel.isVisible()) {
 			this.cardLayout.show(this.cardPanel, this.removeEmpPanelID);
+		}
+	}
+	
+
+	/**
+	 * Mostra il pannello gestione turni
+	 */
+	private void showWorkdayPanel() {
+		if (!this.workdayPanel.isVisible()) {
+			this.cardLayout.show(this.cardPanel, this.workdayPanelID);
 		}
 	}
 

@@ -28,5 +28,7 @@ public interface UserFactory {
 	
 	void removeEmployee(Employee employee);
 	
+	void addEmployee(String name, String surname, Date birthdate);
+	
 	
 }

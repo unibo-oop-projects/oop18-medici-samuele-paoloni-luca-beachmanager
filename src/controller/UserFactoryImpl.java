@@ -110,4 +110,11 @@ public class UserFactoryImpl implements UserFactory {
 
 	}
 
+	@Override
+	public void addEmployee(String name, String surname, Date birthdate) {
+		Employee emp = new Employee(name, surname, birthdate);
+		this.employee.add(emp);
+		this.empManagementInterface.updateEmployeeList(this.getAllEmployes());
+	}
+
 }

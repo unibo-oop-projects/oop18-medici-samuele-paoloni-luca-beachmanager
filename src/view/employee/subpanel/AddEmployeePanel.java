@@ -1,6 +1,5 @@
 package view.employee.subpanel;
 
-import java.awt.GridLayout;
 import java.util.Date;
 import java.util.GregorianCalendar;
 import java.util.stream.IntStream;
@@ -14,6 +13,7 @@ import javax.swing.JTextField;
 import javax.swing.event.DocumentEvent;
 import javax.swing.event.DocumentListener;
 
+import controller.UserFactory;
 import model.Employee;
 
 /**
@@ -34,6 +34,10 @@ public class AddEmployeePanel extends JPanel {
 	private JComboBox<Integer> monthComboBox = new JComboBox<Integer>();
 	private JComboBox<Integer> yearComboBox = new JComboBox<Integer>();
 
+	// Input nome e cognome
+	private JTextField nameField = new JTextField(30);
+	private JTextField surnameField = new JTextField(30);
+
 	// Campi per l'anagrafica del dipendente
 	private String employeeName = "";
 	private String employeeSurname = "";
@@ -48,7 +52,7 @@ public class AddEmployeePanel extends JPanel {
 	/**
 	 * Creo un nuovo Pannello per l'aggiunta dipendenti
 	 */
-	public AddEmployeePanel() {
+	public AddEmployeePanel(UserFactory userFactory) {
 		super(true);
 		this.setLayout(new BoxLayout(this, BoxLayout.Y_AXIS));
 
@@ -64,9 +68,36 @@ public class AddEmployeePanel extends JPanel {
 		this.addButton.addActionListener(e -> {
 			Date birthdate = new GregorianCalendar(this.birthYear, this.birthMonth - 1, this.birthDay).getTime();
 			new Employee(this.employeeName, this.employeeSurname, birthdate).toString();
+
+			userFactory.addEmployee(this.employeeName, this.employeeSurname, birthdate);
+
+			this.clearAllInputs();
+
 		});
 		this.addButton.setEnabled(false);
 		this.add(addButton);
+	}
+
+	/**
+	 * Reset degli input
+	 */
+	private void clearAllInputs() {
+
+		this.dayComboBox.setSelectedIndex(0);
+		this.monthComboBox.setSelectedIndex(0);
+		this.yearComboBox.setSelectedIndex(0);
+
+		this.birthYear = 0;
+		this.birthMonth = 0;
+		this.birthDay = 0;
+
+		this.nameField.setText("");
+		this.surnameField.setText("");
+
+		this.employeeName = "";
+		this.employeeSurname = "";
+
+		this.checkEnablingButton();
 	}
 
 	/**
@@ -153,8 +184,7 @@ public class AddEmployeePanel extends JPanel {
 	private JPanel buildNamePanel() {
 		JPanel namePanel = new JPanel();
 
-		JTextField nameField = new JTextField(30);
-		nameField.getDocument().addDocumentListener(new DocumentListener() {
+		this.nameField.getDocument().addDocumentListener(new DocumentListener() {
 
 			@Override
 			public void insertUpdate(DocumentEvent e) {
@@ -179,7 +209,7 @@ public class AddEmployeePanel extends JPanel {
 		JLabel employeeName = new JLabel("Nome: ");
 
 		namePanel.add(employeeName);
-		namePanel.add(nameField);
+		namePanel.add(this.nameField);
 		return namePanel;
 
 	}
@@ -192,8 +222,7 @@ public class AddEmployeePanel extends JPanel {
 	private JPanel buildSurnamePanel() {
 		JPanel surnamePanel = new JPanel();
 
-		JTextField surnameField = new JTextField(30);
-		surnameField.getDocument().addDocumentListener(new DocumentListener() {
+		this.surnameField.getDocument().addDocumentListener(new DocumentListener() {
 
 			@Override
 			public void insertUpdate(DocumentEvent e) {
@@ -218,7 +247,7 @@ public class AddEmployeePanel extends JPanel {
 		JLabel employeeSurname = new JLabel("Cognome: ");
 
 		surnamePanel.add(employeeSurname);
-		surnamePanel.add(surnameField);
+		surnamePanel.add(this.surnameField);
 
 		return surnamePanel;
 	}
