@@ -10,8 +10,4 @@ public interface Person {
 	
 	Date getBirthDate();
 	
-	Document getDocument();
-
-	void setDocument(Document document);
-	
 }

@@ -30,14 +30,5 @@ public class SimpleUser implements Person {
 		return (Date)this.birth.clone();
 	}
 
-	@Override
-	public Document getDocument() {
-		return this.document;
-	}
-	
-	@Override
-	public void setDocument(final Document document) {
-		this.document = document;
-	}
 
 }
