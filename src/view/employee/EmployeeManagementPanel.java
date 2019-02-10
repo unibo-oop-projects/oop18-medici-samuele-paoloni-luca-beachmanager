@@ -173,5 +173,6 @@ public class EmployeeManagementPanel extends JPanel implements EmployeeManagemen
 		// aggiorno tutti i sottopannelli
 		this.listPanel.updateEmployeeList(employeeList);
 		this.removeEmpPanel.updateEmployeeList(employeeList);
+		this.workdayPanel.updateEmployeeList(employeeList);
 	}
 }

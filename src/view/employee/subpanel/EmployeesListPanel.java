@@ -17,7 +17,7 @@ import model.Employee;
  *
  */
 
-public class EmployeesListPanel extends JPanel {
+public class EmployeesListPanel extends JPanel implements EmployeeListConsumer {
 
 	/**
 	 * 
@@ -26,26 +26,23 @@ public class EmployeesListPanel extends JPanel {
 	// Lista dei dipendenti
 	private Employee[] employeesList;
 
+	/**
+	 * Lista dei dipendenti
+	 * @param employeesList array dei dipendenti
+	 */
 	public EmployeesListPanel(Employee[] employeesList) {
 		super();
 		this.setLayout(new BoxLayout(this, BoxLayout.Y_AXIS));
 
 		this.employeesList = employeesList;
-		this.generatePanelList();
+		this.updateView();
 	}
 
 	/**
-	 * Genero la lista di pannelli in base alla lista dei dipendenti
+	 * Oggetto della lista dipendenti
+	 * @param emp Dipendente 
+	 * @return Pannello che contiene le informazioni del dipendente
 	 */
-	private void generatePanelList() {
-		// Elimino tutto il contenuto precedente
-		this.removeAll();
-		// Per ogni dipendente aggiungo un pannello con le informazioni
-		Arrays.stream(this.employeesList).forEach(employee -> {
-			this.add(this.generateEmployeePanelItem(employee));
-		});
-	}
-
 	private JPanel generateEmployeePanelItem(Employee emp) {
 		JPanel empPanel = new JPanel(new GridLayout(0, 2));
 		empPanel.add(new JLabel("Nome: " + emp.getName()));
@@ -59,8 +56,22 @@ public class EmployeesListPanel extends JPanel {
 		return empPanel;
 	}
 
+	@Override
 	public void updateEmployeeList(Employee[] newEmployeeList) {
 		this.employeesList = newEmployeeList;
-		this.generatePanelList();
+		this.updateView();
+	}
+
+	/**
+	 * Aggiorna la View
+	 */
+	public void updateView() {
+		// Elimino tutto il contenuto precedente
+		this.removeAll();
+		// Per ogni dipendente aggiungo un pannello con le informazioni
+		Arrays.stream(this.employeesList).forEach(employee -> {
+			this.add(this.generateEmployeePanelItem(employee));
+		});
+		
 	}
 }

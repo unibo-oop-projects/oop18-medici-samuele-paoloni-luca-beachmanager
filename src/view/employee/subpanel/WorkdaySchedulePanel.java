@@ -16,13 +16,14 @@ import utils.constants.Shift;
  * @author Samuele Medici, samuele.medici2@studio.unibo.it ( Mat. 0000718877 )
  *
  */
-public class WorkdaySchedulePanel extends JPanel {
+public class WorkdaySchedulePanel extends JPanel implements EmployeeListConsumer {
 
 	/**
 	 * 
 	 */
 	private static final long serialVersionUID = -3995710509958222251L;
 
+	// Lista dipendenti
 	private Employee[] employeeList;
 
 	// ComboBox per la scelta del cambio turno
@@ -52,14 +53,22 @@ public class WorkdaySchedulePanel extends JPanel {
 			Employee emp = this.employeeList[this.employeeComboBox.getSelectedIndex()];
 			String weekday = (String) this.weekDayComboBox.getSelectedItem();
 			String shift = (String) this.shiftComboBox.getSelectedItem();
+			
+			this.resetInputs();
 		});
 		
 		this.add(this.employeeComboBox);
 		this.add(this.weekDayComboBox);
 		this.add(shiftComboBox);
+		
+		this.updateView();
+		
 		this.add(changeShift);
 	}
 
+	/**
+	 * Aggiorna la View
+	 */
 	private void updateView() {
 		this.employeeComboBox.removeAllItems();
 		
@@ -67,15 +76,23 @@ public class WorkdaySchedulePanel extends JPanel {
 		Arrays.stream(this.employeeList).forEach(employee -> {
 			this.employeeComboBox.addItem(employee.getFullName());
 		});
+		
+		this.resetInputs();
 	}
 
-	private void updateEmployeeList(Employee[] employeeList) {
+	@Override
+	public void updateEmployeeList(Employee[] employeeList) {
 		this.employeeList = employeeList;
 		this.updateView();
 	}
 	
+	/**
+	 * Reset ai valori di default
+	 */
 	private void resetInputs() {
-		
+		this.employeeComboBox.setSelectedIndex(0);
+		this.weekDayComboBox.setSelectedIndex(0);
+		this.shiftComboBox.setSelectedIndex(0);
 	}
 
 }

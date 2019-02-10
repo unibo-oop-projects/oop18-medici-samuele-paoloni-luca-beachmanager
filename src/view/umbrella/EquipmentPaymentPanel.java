@@ -43,7 +43,10 @@ public class EquipmentPaymentPanel extends JPanel {
 	private final int minimumValue = 0;
 	private final int maximumValue = 4;
 	private final int step = 1;
-
+	
+	// Pannello per il totale dei costi
+	private JPanel totalPanel;
+	
 	// Spinner model
 	private SpinnerNumberModel umbrellaModel = new SpinnerNumberModel(this.minimumValue, this.minimumValue,
 			this.maximumValue, this.step);
@@ -62,6 +65,7 @@ public class EquipmentPaymentPanel extends JPanel {
 		this.bookingButton = new JButton("Affitta");
 		this.bookingButton.addActionListener(e -> {
 			this.totalAmount = this.equipmentBooking.calculateCost();
+			this.totalPanel.setVisible(true);
 			this.amountText.setText(Double.toString(this.totalAmount));
 		});
 		this.bookingButton.setEnabled(this.enableBookingButton);
@@ -106,9 +110,18 @@ public class EquipmentPaymentPanel extends JPanel {
 		clientPanel.add(new JLabel("Nome cliente: "));
 		clientPanel.add(this.clientName);
 
-		JPanel totalPanel = new JPanel();
-		totalPanel.add(new JLabel("Totale: "));
-		totalPanel.add(this.amountText);
+		this.totalPanel = new JPanel();
+		this.totalPanel.add(new JLabel("Totale: "));
+		this.totalPanel.add(this.amountText);
+		
+		JButton okButton = new JButton("Ok");
+		okButton.addActionListener(e -> {
+			this.clientName.setText("");	
+			this.totalPanel.setVisible(false);
+		});
+		this.totalPanel.add(okButton);
+		
+		this.totalPanel.setVisible(false);
 
 		this.add(umbrellaPanel);
 		this.add(cotPanel);
@@ -130,7 +143,7 @@ public class EquipmentPaymentPanel extends JPanel {
 
 		// Il bottone è abilitato se il nome cliente non è vuoto e se ha almeno un
 		// ombrello o uno stendino
-		this.enableBookingButton = (!clientValue.isEmpty() && (umbrellaValue != 0 || cotValue != 0));
+		this.enableBookingButton = (!clientValue.isEmpty() && umbrellaValue != 0);
 		this.bookingButton.setEnabled(this.enableBookingButton);
 	}
 

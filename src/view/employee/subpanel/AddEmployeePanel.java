@@ -50,7 +50,8 @@ public class AddEmployeePanel extends JPanel {
 	private JButton addButton = new JButton("Aggiungi dipendente");
 
 	/**
-	 * Creo un nuovo Pannello per l'aggiunta dipendenti
+	 * Pannello per l'aggiunta dei dipendenti
+	 * @param userFactory controller per la gestione dei dipendenti
 	 */
 	public AddEmployeePanel(UserFactory userFactory) {
 		super(true);

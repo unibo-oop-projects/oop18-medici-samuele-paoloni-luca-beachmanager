@@ -15,7 +15,7 @@ import model.Employee;
  * @author Samuele Medici, samuele.medici2@studio.unibo.it (Mat. 0000718877 )
  *
  */
-public class RemoveEmployeePanel extends JPanel {
+public class RemoveEmployeePanel extends JPanel implements EmployeeListConsumer {
 
 	/**
 	 * 
@@ -25,15 +25,21 @@ public class RemoveEmployeePanel extends JPanel {
 	// ComboBox per la lista dei dipendenti
 	private JComboBox<String> employeeComboBox = new JComboBox<String>();
 	
+	//Lista dipendenti
 	private Employee[] employeesList;
 
+	/**
+	 * Costruttore del pannello per la rimozione
+	 * @param employeeList Lista iniziale dei dipendenti
+	 * @param userFactory Controller per la gestione dei dipendenti
+	 */
 	public RemoveEmployeePanel(Employee[] employeeList, UserFactory userFactory) {
 		super();
 
 		this.employeesList = employeeList;
 
 		// Aggiungo tutti i dipendenti alla comboBox
-		this.updateComboBox();
+		this.updateView();
 
 		JButton fireEmployee = new JButton("Licenzia");
 		fireEmployee.addActionListener(e -> {
@@ -44,10 +50,17 @@ public class RemoveEmployeePanel extends JPanel {
 		this.add(fireEmployee);
 	}
 	
+	
+	@Override
+	public void updateEmployeeList(Employee[] newEmployeeList) {
+		this.employeesList = newEmployeeList;
+		this.updateView();
+	}
+
 	/**
-	 * Aggiorno il modello per la combo Box 
+	 * Aggiorna la View
 	 */
-	private void updateComboBox() {
+	public void updateView() {
 		this.employeeComboBox.removeAllItems();
 		
 		Arrays.stream(this.employeesList).forEach(employee -> {
@@ -58,10 +71,6 @@ public class RemoveEmployeePanel extends JPanel {
 		if (this.employeesList.length != 0 ) {
 			this.employeeComboBox.setSelectedIndex(0);
 		}
-	}
-	
-	public void updateEmployeeList(Employee[] newEmployeeList) {
-		this.employeesList = newEmployeeList;
-		this.updateComboBox();
+		
 	}
 }
