@@ -19,16 +19,16 @@ public class UserFactoryImpl implements UserFactory {
 	private Deque<SimpleUser> simpleUsers;
 	private Deque<Client> clients;
 	private Deque<Employee> employee;
-	
+
 	private EmployeeManagementInterface empManagementInterface;
 
 	public UserFactoryImpl(EmployeeManagementInterface empManagementInterface) {
 		this.simpleUsers = new LinkedList<>();
 		this.clients = new LinkedList<>();
 		this.employee = new LinkedList<>();
-		
+
 		this.generateEmployees();
-		
+
 		this.empManagementInterface = empManagementInterface;
 	}
 
@@ -92,19 +92,19 @@ public class UserFactoryImpl implements UserFactory {
 	 * Creo una lista casuale di dipendenti
 	 */
 	private void generateEmployees() {
-		String[] names = { "Giorgio", "Giovanni", "Roberto", "Jessica", "Maria" };
-		String[] surnames = { "Rossi", "Bianchi", "Verdi", "Medici", "Paoloni" };
+		String[] names = { "Giorgio", "Giovanni", "Roberto", "Jessica", "Maria", "Umberto" };
+		String[] surnames = { "Rossi", "Bianchi", "Verdi", "Medici", "Paoloni", "Ciriello" };
 
 		IntStream.range(0, 10).forEach(e -> {
 			Random r = new Random();
 			String name = names[r.nextInt(names.length)];
-			String surname = surnames[r.nextInt(surnames.length )];
+			String surname = surnames[r.nextInt(surnames.length)];
 			int birthDay = r.nextInt(32) + 1;
 			int birthMonth = r.nextInt(12) + 1;
 			int birthYear = r.nextInt(30 + 1) + 1970;
-			
+
 			Date birthdate = new GregorianCalendar(birthYear, birthMonth, birthDay).getTime();
-			
+
 			this.employee.add(new Employee(name, surname, birthdate));
 		});
 

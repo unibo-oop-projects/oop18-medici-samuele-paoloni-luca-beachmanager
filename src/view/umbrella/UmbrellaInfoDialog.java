@@ -25,8 +25,6 @@ public class UmbrellaInfoDialog extends InfoDialog {
 	 * 
 	 */
 	private static final long serialVersionUID = -7657943773272051506L;
-
-	private Dimension dimension = Toolkit.getDefaultToolkit().getScreenSize();
 	
 
 	// Flag se l'ombrellone è occupato
@@ -44,14 +42,6 @@ public class UmbrellaInfoDialog extends InfoDialog {
 
 	public UmbrellaInfoDialog(JFrame frame, Position position) {
 		super(frame);
-
-		// Ottenere informazioni in base alla posizione dell'umbrellaID
-
-		int width = 400;
-		int height = 400;
-	
-		this.setSize(width, height);
-		this.setLocation(dimension.width / 2 - width / 2, dimension.height / 2 - height / 2);
 
 		this.positionLabel = new JLabel("Fila: " + (position.getRow() + 1) + " Numero: " + position.getNumber());
 		this.add(this.positionLabel);

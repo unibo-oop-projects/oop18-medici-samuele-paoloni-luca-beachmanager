@@ -30,39 +30,38 @@ public class WorkdaySchedulePanel extends JPanel implements EmployeeListConsumer
 	private JComboBox<String> employeeComboBox = new JComboBox<String>();
 	private JComboBox<String> weekDayComboBox = new JComboBox<String>();
 	private JComboBox<String> shiftComboBox = new JComboBox<String>();
- 
+
 	public WorkdaySchedulePanel(Employee[] employeeList) {
 		super();
 
-		this.updateEmployeeList(employeeList);
-		
 		// Ottengo i giorni della settimana
 		DateFormatSymbols dfs = new DateFormatSymbols();
 		Arrays.stream(dfs.getShortWeekdays()).forEach(weekday -> {
-			if (!weekday.isEmpty()) this.weekDayComboBox.addItem(weekday);
+			if (!weekday.isEmpty())
+				this.weekDayComboBox.addItem(weekday);
 		});
-		
+
 		// Aggiungo tutti i possibili turni
 		Arrays.stream(Shift.values()).forEach(shift -> {
 			this.shiftComboBox.addItem(shift.getValue());
 		});
-		
+
 		JButton changeShift = new JButton("Assegna turno");
 		changeShift.addActionListener(e -> {
 			// Ottieni i valori dalle combobox
 			Employee emp = this.employeeList[this.employeeComboBox.getSelectedIndex()];
 			String weekday = (String) this.weekDayComboBox.getSelectedItem();
 			String shift = (String) this.shiftComboBox.getSelectedItem();
-			
-			this.resetInputs();
+
+			// this.resetInputs();
 		});
-		
+
 		this.add(this.employeeComboBox);
 		this.add(this.weekDayComboBox);
 		this.add(shiftComboBox);
-		
-		this.updateView();
-		
+
+		this.updateEmployeeList(employeeList);
+
 		this.add(changeShift);
 	}
 
@@ -71,12 +70,12 @@ public class WorkdaySchedulePanel extends JPanel implements EmployeeListConsumer
 	 */
 	private void updateView() {
 		this.employeeComboBox.removeAllItems();
-		
+
 		// Utilizzo gli stream che sono più dichiarativi
 		Arrays.stream(this.employeeList).forEach(employee -> {
 			this.employeeComboBox.addItem(employee.getFullName());
 		});
-		
+
 		this.resetInputs();
 	}
 
@@ -85,7 +84,7 @@ public class WorkdaySchedulePanel extends JPanel implements EmployeeListConsumer
 		this.employeeList = employeeList;
 		this.updateView();
 	}
-	
+
 	/**
 	 * Reset ai valori di default
 	 */
