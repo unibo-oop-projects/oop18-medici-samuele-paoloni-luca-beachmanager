@@ -1,15 +1,10 @@
 package view.umbrella;
 
-import java.awt.Color;
-import java.awt.Dimension;
-import java.awt.Toolkit;
-
 import javax.swing.JComboBox;
 import javax.swing.JFrame;
 import javax.swing.JLabel;
 
 import utils.Position;
-import utils.constants.UmbrellaConstants;
 import view.InfoDialog;
 
 /**
@@ -25,7 +20,6 @@ public class UmbrellaInfoDialog extends InfoDialog {
 	 * 
 	 */
 	private static final long serialVersionUID = -7657943773272051506L;
-	
 
 	// Flag se l'ombrellone è occupato
 	private JLabel isOccupied;
@@ -36,17 +30,14 @@ public class UmbrellaInfoDialog extends InfoDialog {
 	// Posizione dell'ombrello
 	private JLabel positionLabel;
 
-
-
-	private JComboBox<JLabel> comboBox;
-
 	public UmbrellaInfoDialog(JFrame frame, Position position) {
 		super(frame);
 
 		this.positionLabel = new JLabel("Fila: " + (position.getRow() + 1) + " Numero: " + position.getNumber());
 		this.add(this.positionLabel);
-		
 
-		// AGGIUNGERE CONTROLLER PER OTTENERE INFORMAZIONI
+		// AGGIUNGERE CONTROLLER PER OTTENERE INFORMAZIONI OMBRELLO
+		
+		// AGGIUNGERE CONTROLLER PER INFORMAZIONI RIGUARDO AL CLIENTE SE L'OMBRELLO E' OCCUPATO
 	}
 }
