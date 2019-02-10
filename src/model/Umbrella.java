@@ -10,7 +10,7 @@ public class Umbrella implements Equipment {
 
 	
 	private Position position; 
-	private double cost; 
+	private final double cost = 15.0; 
 	private boolean isOccupied; 
 	
 	/**
@@ -18,9 +18,8 @@ public class Umbrella implements Equipment {
 	 * @param position
 	 * @param cost
 	 */
-	public Umbrella(Position position, double cost) {
+	public Umbrella(Position position) {
 		this.position = position;
-		this.cost = cost;
 		this.isOccupied = false;
 	}
 	
