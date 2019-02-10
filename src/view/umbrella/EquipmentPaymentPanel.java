@@ -70,7 +70,7 @@ public class EquipmentPaymentPanel extends JPanel {
 		});
 		this.bookingButton.setEnabled(this.enableBookingButton);
 
-		DocumentListener documentListener = new DocumentListener() {
+		final DocumentListener documentListener = new DocumentListener() {
 
 			@Override
 			public void removeUpdate(DocumentEvent arg0) {
@@ -91,6 +91,7 @@ public class EquipmentPaymentPanel extends JPanel {
 
 		// Aggiungo listener per la modifica del testo 
 		this.clientName.getDocument().addDocumentListener(documentListener);
+		
 		this.umbrellaSpinner.addChangeListener(e -> {
 			this.checkEnablingStatus();
 		});

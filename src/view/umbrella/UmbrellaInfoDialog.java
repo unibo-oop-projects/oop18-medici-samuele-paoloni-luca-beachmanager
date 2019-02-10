@@ -45,6 +45,7 @@ public class UmbrellaInfoDialog extends InfoDialog {
 
 		this.positionLabel = new JLabel("Fila: " + (position.getRow() + 1) + " Numero: " + position.getNumber());
 		this.add(this.positionLabel);
+		
 
 		// AGGIUNGERE CONTROLLER PER OTTENERE INFORMAZIONI
 	}
