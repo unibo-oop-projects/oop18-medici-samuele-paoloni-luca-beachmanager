@@ -28,7 +28,7 @@ public class WorkdaySchedulePanel extends JPanel {
 	// ComboBox per la scelta del cambio turno
 	private JComboBox<String> employeeComboBox = new JComboBox<String>();
 	private JComboBox<String> weekDayComboBox = new JComboBox<String>();
-	private JComboBox<Shift> shiftComboBox = new JComboBox<Shift>();
+	private JComboBox<String> shiftComboBox = new JComboBox<String>();
  
 	public WorkdaySchedulePanel(Employee[] employeeList) {
 		super();
@@ -43,7 +43,7 @@ public class WorkdaySchedulePanel extends JPanel {
 		
 		// Aggiungo tutti i possibili turni
 		Arrays.stream(Shift.values()).forEach(shift -> {
-			this.shiftComboBox.addItem(shift);
+			this.shiftComboBox.addItem(shift.getValue());
 		});
 		
 		JButton changeShift = new JButton("Assegna turno");
