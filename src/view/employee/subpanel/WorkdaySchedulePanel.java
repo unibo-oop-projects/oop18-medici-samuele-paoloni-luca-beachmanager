@@ -38,7 +38,7 @@ public class WorkdaySchedulePanel extends JPanel {
 		// Ottengo i giorni della settimana
 		DateFormatSymbols dfs = new DateFormatSymbols();
 		Arrays.stream(dfs.getShortWeekdays()).forEach(weekday -> {
-			this.weekDayComboBox.addItem(weekday);
+			if (!weekday.isEmpty()) this.weekDayComboBox.addItem(weekday);
 		});
 		
 		// Aggiungo tutti i possibili turni
@@ -57,6 +57,7 @@ public class WorkdaySchedulePanel extends JPanel {
 		this.add(this.employeeComboBox);
 		this.add(this.weekDayComboBox);
 		this.add(shiftComboBox);
+		this.add(changeShift);
 	}
 
 	private void updateView() {
