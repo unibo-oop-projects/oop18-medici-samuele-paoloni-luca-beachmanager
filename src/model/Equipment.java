@@ -1,9 +1,11 @@
 package model;
 
+import utils.Position;
+
 public interface Equipment {
 
 	/**
-	 * 
+	 * Costo dell'attrezzatura
 	 * @return costo del noleggio dell'attrezzatura
 	 */
 	double getCost();

@@ -1,9 +1,10 @@
-package model;
+package utils;
 
 /**
  * 
  * @author Samuele Medici, samuele.medici2@studio.unibo.it (Mat. 0000718877)
  *
+ * Classe che rappresenta la posizione dell'attrezzatura
  */
 public class Position {
 
