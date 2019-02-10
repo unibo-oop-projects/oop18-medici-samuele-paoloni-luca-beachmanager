@@ -1,4 +1,4 @@
-package model;
+package controller;
 
 import java.time.LocalTime;
 import java.util.Deque;

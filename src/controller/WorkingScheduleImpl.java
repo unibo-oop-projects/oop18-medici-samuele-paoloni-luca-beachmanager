@@ -1,6 +1,9 @@
-package model;
+package controller;
 import java.*;
 import java.util.Map;
+
+import model.WorkDay;
+
 import java.util.*;
 
 public class WorkingScheduleImpl implements WorkingSchedule {

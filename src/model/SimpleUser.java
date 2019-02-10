@@ -7,7 +7,6 @@ public class SimpleUser implements Person {
 	private String name;
 	private String lastName;
 	private Date birth;
-	private Document document;
 	
 	public SimpleUser(final String name, final String lastName, final Date birthDate) {
 		this.name = name;
