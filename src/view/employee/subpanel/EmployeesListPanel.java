@@ -1,10 +1,10 @@
 package view.employee.subpanel;
 
 import java.awt.GridLayout;
-import java.awt.List;
 import java.text.SimpleDateFormat;
-import java.util.LinkedList;
+import java.util.Arrays;
 
+import javax.swing.BoxLayout;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
 
@@ -19,12 +19,16 @@ import model.Employee;
 
 public class EmployeesListPanel extends JPanel {
 
+	/**
+	 * 
+	 */
+	private static final long serialVersionUID = 1632303812174558212L;
 	// Lista dei dipendenti
 	private Employee[] employeesList;
 
-
 	public EmployeesListPanel(Employee[] employeesList) {
-		super(new GridLayout(0, 1));
+		super();
+		this.setLayout(new BoxLayout(this, BoxLayout.Y_AXIS));
 
 		this.employeesList = employeesList;
 		this.generatePanelList();
@@ -37,9 +41,9 @@ public class EmployeesListPanel extends JPanel {
 		// Elimino tutto il contenuto precedente
 		this.removeAll();
 		// Per ogni dipendente aggiungo un pannello con le informazioni
-		for (int i = 0; i < this.employeesList.length; i++) {
-			this.add(this.generateEmployeePanelItem(this.employeesList[i]));
-		}
+		Arrays.stream(this.employeesList).forEach(employee -> {
+			this.add(this.generateEmployeePanelItem(employee));
+		});
 	}
 
 	private JPanel generateEmployeePanelItem(Employee emp) {
