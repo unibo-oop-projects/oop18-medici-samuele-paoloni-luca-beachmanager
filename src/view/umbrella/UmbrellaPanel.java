@@ -7,22 +7,21 @@ import java.awt.GridLayout;
 import javax.swing.JPanel;
 
 public class UmbrellaPanel extends JPanel {
-	
+
 	/**
 	 * 
 	 */
-	private static final long serialVersionUID = 218957526674846088L;
-	/**
-	 * Rappresentano i numeri di file e di colonne del pannello
-	 */
-	private static final int ROWS = 6; 
+	private static final long serialVersionUID = 218957526674846088L;/**
+																		 * Rappresentano i numeri di file e di colonne
+																		 * del pannello
+																		 */
+	private static final int ROWS = 6;
 	private static final int COLUMNS = 8;
-	
-	
-	/** 
+
+	/**
 	 * Dimensione fissa dei bottoni
 	 */
-	private final int buttonSize = 120; 
+	private final int buttonSize = 120;
 
 	/**
 	 * Costruttore per il pannello degli ombrelli
@@ -38,10 +37,11 @@ public class UmbrellaPanel extends JPanel {
 		
 		for (int i = 0; i < UmbrellaPanel.ROWS; i++) {
 			for (int j = 0; j < UmbrellaPanel.COLUMNS; j++) {
-				
+
 				UmbrellaButton btn = new UmbrellaButton(i, j, this.buttonSize);
 				
 				this.add(btn);
+
 			}
 		}
 	}

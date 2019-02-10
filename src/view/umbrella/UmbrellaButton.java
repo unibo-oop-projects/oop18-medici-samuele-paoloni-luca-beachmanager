@@ -14,20 +14,21 @@ import utils.constants.UmbrellaConstants;
 
 /**
  * 
- * @author Samuele Medici, samuele.medici2@studio.unibo.it ( Mat. 0000718877 ) 
+ * @author Samuele Medici, samuele.medici2@studio.unibo.it ( Mat. 0000718877 )
  *
  */
 public class UmbrellaButton extends JButton {
-	
+
 	private static final long serialVersionUID = -1201812958333291839L;
-	
+
 	private ImageIcon imageIcon = new ImageIcon(this.getClass().getResource(UmbrellaConstants.UMBRELLA_ICON));
-	
-	// Rappresenta la posizione dell'ombrello ( univoca ) 
+
+	// Rappresenta la posizione dell'ombrello ( univoca )
 	private Position position;
 
 	/**
 	 * Costruttore per il bottone
+	 * 
 	 * @param row: fila a cui appartiene
 	 * @param column: colonna a cui appartiene
 	 * @param size: dimensione del ottone
@@ -36,30 +37,28 @@ public class UmbrellaButton extends JButton {
 		super();
 		// Processo che permette il resize dell'immagine troppo grande
 		Image img = this.imageIcon.getImage();
-		
+
 		// TODO: trovare dimensione massima
 		Image newImage = img.getScaledInstance(size, size, java.awt.Image.SCALE_SMOOTH);
 		this.imageIcon = new ImageIcon(newImage);
-		
+
 		this.setIcon(this.imageIcon);
-		
+
 		this.position = new Position(row, column);
-		
+
 		this.addActionListener(e -> {
 			this.openBookingPanel(e);
 		});
-		
-		
+
 	}
 
-	public void openBookingPanel(ActionEvent e) {	
+	public void openBookingPanel(ActionEvent e) {
 		Component component = (Component) e.getSource();
-        JFrame frame = (JFrame) SwingUtilities.getRoot(component);
-        
+		JFrame frame = (JFrame) SwingUtilities.getRoot(component);
+
 		UmbrellaInfoDialog uid = new UmbrellaInfoDialog(frame, this.position);
-		
+
 		uid.setVisible(true);
 	}
-
 
 }
