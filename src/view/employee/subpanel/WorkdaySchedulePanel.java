@@ -1,5 +1,6 @@
 package view.employee.subpanel;
 
+import java.awt.GridBagLayout;
 import java.text.DateFormatSymbols;
 import java.util.Arrays;
 
@@ -33,6 +34,9 @@ public class WorkdaySchedulePanel extends JPanel implements EmployeeListConsumer
 
 	public WorkdaySchedulePanel(Employee[] employeeList) {
 		super();
+	
+		// GridBagLayout per centrare i componenti
+		this.setLayout(new GridBagLayout());
 
 		// Ottengo i giorni della settimana
 		DateFormatSymbols dfs = new DateFormatSymbols();

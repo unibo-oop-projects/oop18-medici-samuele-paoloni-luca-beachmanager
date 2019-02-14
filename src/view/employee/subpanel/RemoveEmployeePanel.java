@@ -1,5 +1,6 @@
 package view.employee.subpanel;
 
+import java.awt.GridBagLayout;
 import java.util.Arrays;
 
 import javax.swing.JButton;
@@ -21,20 +22,24 @@ public class RemoveEmployeePanel extends JPanel implements EmployeeListConsumer 
 	 * 
 	 */
 	private static final long serialVersionUID = 6237891517623637374L;
-	
+
 	// ComboBox per la lista dei dipendenti
 	private JComboBox<String> employeeComboBox = new JComboBox<String>();
-	
-	//Lista dipendenti
+
+	// Lista dipendenti
 	private Employee[] employeesList;
 
 	/**
 	 * Costruttore del pannello per la rimozione
+	 * 
 	 * @param employeeList Lista iniziale dei dipendenti
-	 * @param userFactory Controller per la gestione dei dipendenti
+	 * @param userFactory  Controller per la gestione dei dipendenti
 	 */
 	public RemoveEmployeePanel(Employee[] employeeList, UserFactory userFactory) {
 		super();
+
+		// GridBagLayout per centrare i componenti
+		this.setLayout(new GridBagLayout());
 
 		this.employeesList = employeeList;
 
@@ -49,8 +54,7 @@ public class RemoveEmployeePanel extends JPanel implements EmployeeListConsumer 
 		this.add(this.employeeComboBox);
 		this.add(fireEmployee);
 	}
-	
-	
+
 	@Override
 	public void updateEmployeeList(Employee[] newEmployeeList) {
 		this.employeesList = newEmployeeList;
@@ -62,15 +66,15 @@ public class RemoveEmployeePanel extends JPanel implements EmployeeListConsumer 
 	 */
 	public void updateView() {
 		this.employeeComboBox.removeAllItems();
-		
+
 		Arrays.stream(this.employeesList).forEach(employee -> {
 			this.employeeComboBox.addItem(employee.getFullName());
 		});
 
 		// Il primo dell'elemento della lista è selezionato
-		if (this.employeesList.length != 0 ) {
+		if (this.employeesList.length != 0) {
 			this.employeeComboBox.setSelectedIndex(0);
 		}
-		
+
 	}
 }
