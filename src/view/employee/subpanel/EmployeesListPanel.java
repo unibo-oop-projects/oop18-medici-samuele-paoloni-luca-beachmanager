@@ -1,10 +1,10 @@
 package view.employee.subpanel;
 
+import java.awt.Dimension;
 import java.awt.GridLayout;
 import java.text.SimpleDateFormat;
 import java.util.Arrays;
 
-import javax.swing.BoxLayout;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
 
@@ -32,10 +32,12 @@ public class EmployeesListPanel extends JPanel implements EmployeeListConsumer {
 	 */
 	public EmployeesListPanel(Employee[] employeesList) {
 		super();
-		this.setLayout(new BoxLayout(this, BoxLayout.Y_AXIS));
+		this.setLayout(new GridLayout(0,1));
+		this.setPreferredSize(new Dimension(200, 1000));
 
 		this.employeesList = employeesList;
 		this.updateView();
+		
 	}
 
 	/**

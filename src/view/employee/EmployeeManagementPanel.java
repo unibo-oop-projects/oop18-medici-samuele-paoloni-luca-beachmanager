@@ -5,6 +5,7 @@ import java.awt.Color;
 import java.awt.Component;
 import java.awt.Dimension;
 import java.awt.GridLayout;
+import java.awt.Toolkit;
 
 import javax.swing.BorderFactory;
 import javax.swing.BoxLayout;
@@ -31,6 +32,10 @@ public class EmployeeManagementPanel extends JPanel implements EmployeeManagemen
 	 * 
 	 */
 	private static final long serialVersionUID = -4247759100643770011L;
+	
+	// Dimensione dello schermo
+	private Dimension dimension = Toolkit.getDefaultToolkit().getScreenSize();
+	
 
 	// Controller per i dipendenti
 
@@ -68,10 +73,15 @@ public class EmployeeManagementPanel extends JPanel implements EmployeeManagemen
 		this.removeEmpPanel = new RemoveEmployeePanel(this.employeeList, this.userFactorImpl);
 		this.addEmpPanel = new AddEmployeePanel(this.userFactorImpl);
 		this.workdayPanel = new WorkdaySchedulePanel(this.employeeList);
+		
+		// Aggiungo uno scroll pane per ottenere lo scroll all'interno della lista dei dipendenti
+		JScrollPane scrollPane =new JScrollPane(this.listPanel, JScrollPane.VERTICAL_SCROLLBAR_AS_NEEDED, JScrollPane.HORIZONTAL_SCROLLBAR_NEVER);
+		scrollPane.setPreferredSize(new Dimension(this.dimension.width / 2, 200));
 
+		// Costruisco il pannello dei bottoni
 		JPanel buttonPanel = this.buildButtonPanel();
 
-		this.cardPanel.add(this.listPanelID, this.listPanel);
+		this.cardPanel.add(this.listPanelID, scrollPane);
 		this.cardPanel.add(this.addEmpPanelID, this.addEmpPanel);
 		this.cardPanel.add(this.removeEmpPanelID, this.removeEmpPanel);
 		this.cardPanel.add(this.workdayPanelID, this.workdayPanel);
