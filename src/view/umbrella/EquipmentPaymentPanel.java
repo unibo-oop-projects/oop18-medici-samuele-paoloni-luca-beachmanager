@@ -139,7 +139,7 @@ public class EquipmentPaymentPanel extends JPanel {
 	 */
 	private void checkEnablingStatus() {
 		int umbrellaValue = (Integer) this.umbrellaSpinner.getValue();
-		int cotValue = (Integer) this.cotSpinner.getValue();
+		// int cotValue = (Integer) this.cotSpinner.getValue();
 		String clientValue = this.clientName.getText();
 
 		// Il bottone è abilitato se il nome cliente non è vuoto e se ha almeno un

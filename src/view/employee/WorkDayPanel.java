@@ -14,8 +14,6 @@ import javax.swing.JFrame;
 import javax.swing.JPanel;
 import javax.swing.SwingUtilities;
 
-import view.umbrella.UmbrellaInfoDialog;
-
 /**
  * Pannello principale per la gestione del calendario dei turni dei dipendenti
  * @author Samuele Medici, samuele.medici2@studio.unibo.it (Mat. 0000718877 )

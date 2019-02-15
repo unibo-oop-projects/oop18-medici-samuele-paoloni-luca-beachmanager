@@ -3,7 +3,6 @@ import javax.swing.JMenu;
 import javax.swing.JMenuItem;
 
 import view.MainView;
-import view.employee.EmployeeManagementPanel;
 
 /**
  * Principale menù superiore per la selezione delle operazioni
