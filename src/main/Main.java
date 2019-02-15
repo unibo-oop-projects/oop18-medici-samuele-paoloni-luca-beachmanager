@@ -3,8 +3,13 @@ import javax.swing.UIManager;
 import javax.swing.UIManager.LookAndFeelInfo;
 import javax.swing.UnsupportedLookAndFeelException;
 
-import view.MainView;
+import view.LoadingScreen;
 
+/**
+ * Classe main che setta il Look and Feel e le classi base
+ * @author Samuele Medici, samuele.medici2@studio.unibo.it ( Mat. 0000718877 )
+ *
+ */
 public class Main {
 	
 	public static void main(String args[]) {
@@ -26,9 +31,9 @@ public class Main {
 	    catch (IllegalAccessException e) {
 	    }
 
+		LoadingScreen ls = new LoadingScreen();
+		ls.setVisible(true);
 		
-		MainView view = new MainView();
-		view.show();
 	}
 
 }
