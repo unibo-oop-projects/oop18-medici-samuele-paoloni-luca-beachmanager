@@ -34,6 +34,7 @@ public abstract class InfoDialog extends JDialog {
 	public InfoDialog(Frame parent) {
 		super(parent, true);
 
+		// Dimensioni fisse
 		int width = 400;
 		int height = 400;
 

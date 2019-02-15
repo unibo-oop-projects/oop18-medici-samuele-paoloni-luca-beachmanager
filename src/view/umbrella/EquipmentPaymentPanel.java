@@ -70,6 +70,7 @@ public class EquipmentPaymentPanel extends JPanel {
 		});
 		this.bookingButton.setEnabled(this.enableBookingButton);
 
+		// Document Listener, ad ogni evento controllo la possibilità di acquistare
 		final DocumentListener documentListener = new DocumentListener() {
 
 			@Override
@@ -98,7 +99,8 @@ public class EquipmentPaymentPanel extends JPanel {
 		this.cotSpinner.addChangeListener(e -> {
 			this.checkEnablingStatus();
 		});
-
+		
+		// Pannelli di input
 		JPanel umbrellaPanel = new JPanel();
 		umbrellaPanel.add(new JLabel("Numero di ombrelli: "));
 		umbrellaPanel.add(this.umbrellaSpinner);

@@ -19,10 +19,7 @@ public class WorkDayInfoDialog extends InfoDialog {
 	private static final long serialVersionUID = 2061744525583325239L;
 
 	public WorkDayInfoDialog(Frame parent, int selectedDay, int selectedMonth, int selectedYear) {
-		super(parent);
-		
-		this.setSize(200,300);
-		
+		super(parent);		
 		this.add(new JLabel(selectedDay + "/" + selectedMonth + "/" + selectedYear));
 		
 	}
