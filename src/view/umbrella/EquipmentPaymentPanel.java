@@ -43,10 +43,10 @@ public class EquipmentPaymentPanel extends JPanel {
 	private final int minimumValue = 0;
 	private final int maximumValue = 4;
 	private final int step = 1;
-	
+
 	// Pannello per il totale dei costi
 	private JPanel totalPanel;
-	
+
 	// Spinner model
 	private SpinnerNumberModel umbrellaModel = new SpinnerNumberModel(this.minimumValue, this.minimumValue,
 			this.maximumValue, this.step);
@@ -63,11 +63,14 @@ public class EquipmentPaymentPanel extends JPanel {
 		this.setLayout(new BoxLayout(this, BoxLayout.Y_AXIS));
 
 		this.bookingButton = new JButton("Affitta");
+		// Listener per il calcolo dei costi
 		this.bookingButton.addActionListener(e -> {
 			this.totalAmount = this.equipmentBooking.calculateCost();
 			this.totalPanel.setVisible(true);
 			this.amountText.setText(Double.toString(this.totalAmount));
 		});
+
+		// Disabilito il bottone
 		this.bookingButton.setEnabled(this.enableBookingButton);
 
 		// Document Listener, ad ogni evento controllo la possibilità di acquistare
@@ -90,16 +93,16 @@ public class EquipmentPaymentPanel extends JPanel {
 
 		};
 
-		// Aggiungo listener per la modifica del testo 
+		// Aggiungo listener per la modifica del testo
 		this.clientName.getDocument().addDocumentListener(documentListener);
-		
+
 		this.umbrellaSpinner.addChangeListener(e -> {
 			this.checkEnablingStatus();
 		});
 		this.cotSpinner.addChangeListener(e -> {
 			this.checkEnablingStatus();
 		});
-		
+
 		// Pannelli di input
 		JPanel umbrellaPanel = new JPanel();
 		umbrellaPanel.add(new JLabel("Numero di ombrelli: "));
@@ -116,14 +119,14 @@ public class EquipmentPaymentPanel extends JPanel {
 		this.totalPanel = new JPanel();
 		this.totalPanel.add(new JLabel("Totale: "));
 		this.totalPanel.add(this.amountText);
-		
+
 		JButton okButton = new JButton("Ok");
 		okButton.addActionListener(e -> {
-			this.clientName.setText("");	
+			this.clientName.setText("");
 			this.totalPanel.setVisible(false);
 		});
 		this.totalPanel.add(okButton);
-		
+
 		this.totalPanel.setVisible(false);
 
 		this.add(umbrellaPanel);
