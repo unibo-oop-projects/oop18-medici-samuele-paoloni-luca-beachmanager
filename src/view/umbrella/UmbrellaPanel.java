@@ -6,6 +6,12 @@ import java.awt.GridLayout;
 
 import javax.swing.JPanel;
 
+/**
+ * Pannello per la visualizzazione della griglia degli ombrelloni
+ * 
+ * @author Samuele Medici, samuele.medici2@studio.unibo.it ( Mat. 0000718877 )
+ *
+ */
 public class UmbrellaPanel extends JPanel {
 
 	/**
@@ -34,7 +40,6 @@ public class UmbrellaPanel extends JPanel {
 		this.setLayout(new GridLayout(UmbrellaPanel.ROWS, UmbrellaPanel.COLUMNS));
 		
 		// Dimensioni per i bottoni calcolati in base alla grandezza dello schermo e del numero di bottoni
-		
 		for (int i = 0; i < UmbrellaPanel.ROWS; i++) {
 			for (int j = 0; j < UmbrellaPanel.COLUMNS; j++) {
 

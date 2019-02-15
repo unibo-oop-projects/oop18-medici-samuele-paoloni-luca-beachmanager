@@ -1,15 +1,10 @@
 package view.umbrella;
 
-import java.awt.Color;
-import java.awt.Dimension;
-import java.awt.Toolkit;
-
-import javax.swing.JComboBox;
 import javax.swing.JFrame;
 import javax.swing.JLabel;
 
+import model.equipment.Umbrella;
 import utils.Position;
-import utils.constants.UmbrellaConstants;
 import view.InfoDialog;
 
 /**
@@ -36,9 +31,6 @@ public class UmbrellaInfoDialog extends InfoDialog {
 	// Posizione dell'ombrello
 	private JLabel positionLabel;
 
-
-
-	private JComboBox<JLabel> comboBox;
 
 	public UmbrellaInfoDialog(JFrame frame, Position position) {
 		super(frame);

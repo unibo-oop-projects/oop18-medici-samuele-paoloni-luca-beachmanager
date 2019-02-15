@@ -7,7 +7,7 @@ import javax.swing.JLabel;
 import view.InfoDialog;
 
 /**
- * 
+ * InfoDialog per i lavoratori che hanno il turno in un determinato giorno
  * @author Samuele Medici, samuele.medici2@studio.unibo.it (Mat. 0000718877 )
  *
  */

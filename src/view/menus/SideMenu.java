@@ -6,7 +6,7 @@ import view.MainView;
 import view.employee.EmployeeManagementPanel;
 
 /**
- * 
+ * Principale menù superiore per la selezione delle operazioni
  * @author Samuele Medici, samuele.medici2@studio.unibo.it ( Mat. 0000718877 )
  *
  */
@@ -31,22 +31,22 @@ public class SideMenu extends JMenu {
 		super(SideMenu.MENU_TITLE);		
 
 		// aggiungo gli item che servono alla barra
-		JMenuItem booking = new JMenuItem(SideMenu.UMBRELLA);
+		JMenuItem booking = new JMenuItem(SideMenu.UMBRELLA); // Pannelo visualizzazione informazioni ombrelloni
 		booking.addActionListener(e -> {
 			parent.showUmbrellaPanel();
 		});
 		
-		JMenuItem workDay = new JMenuItem(SideMenu.WORK_DAY);
+		JMenuItem workDay = new JMenuItem(SideMenu.WORK_DAY); // Pannello visualizzazione turni lavoratori
 		workDay.addActionListener(e -> {
 			parent.showWorkDayPanel();
 		});
 		
-		JMenuItem manageEmployee = new JMenuItem(SideMenu.MANAGE_EMPLOYEE);
+		JMenuItem manageEmployee = new JMenuItem(SideMenu.MANAGE_EMPLOYEE); // Pannello gestione dipendenti
 		manageEmployee.addActionListener(e -> {
 			parent.showEmployeeManagementPanel();
 		});
 		
-		JMenuItem payment = new JMenuItem(SideMenu.PAYMENT);
+		JMenuItem payment = new JMenuItem(SideMenu.PAYMENT); // Pannello gestione pagamenti 
 		payment.addActionListener(e -> {
 			parent.showEquipmentPanel();
 		});

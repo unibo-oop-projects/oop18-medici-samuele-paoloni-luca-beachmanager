@@ -1,10 +1,12 @@
 package view.employee.subpanel;
 
+import java.awt.Color;
 import java.awt.Dimension;
 import java.awt.GridLayout;
 import java.text.SimpleDateFormat;
 import java.util.Arrays;
 
+import javax.swing.BorderFactory;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
 
@@ -54,6 +56,9 @@ public class EmployeesListPanel extends JPanel implements EmployeeListConsumer {
 		SimpleDateFormat format = new SimpleDateFormat("dd/mm/yyyy");
 		String finalDate = format.format(emp.getBirthday());
 		empPanel.add(new JLabel("Data di nascita: " + finalDate));
+		
+		//Aggiungo bordo sotto al pannello del dipendente
+		empPanel.setBorder(BorderFactory.createMatteBorder(0, 0, 1, 0, Color.BLACK));
 
 		return empPanel;
 	}

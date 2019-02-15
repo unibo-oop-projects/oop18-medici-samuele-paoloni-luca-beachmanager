@@ -22,6 +22,7 @@ import view.employee.subpanel.RemoveEmployeePanel;
 import view.employee.subpanel.WorkdaySchedulePanel;
 
 /**
+ * Pannello principale per la gestione dei dipendenti
  * 
  * @author Samuele Medici, samuele.medici2@studio.unibo.it ( Mat. 0000718877 )
  *

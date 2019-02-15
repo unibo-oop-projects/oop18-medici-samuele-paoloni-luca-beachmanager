@@ -13,7 +13,7 @@ import utils.Position;
 import utils.constants.UmbrellaConstants;
 
 /**
- * 
+ * Bottone ombrellone mostra una dialog con le informazioni
  * @author Samuele Medici, samuele.medici2@studio.unibo.it ( Mat. 0000718877 )
  *
  */
@@ -52,7 +52,11 @@ public class UmbrellaButton extends JButton {
 
 	}
 
-	public void openBookingPanel(ActionEvent e) {
+	/**
+	 * Apre info dialog legato all'ombrellone
+	 * @param e ActionEvent del listener
+	 */
+	private void openBookingPanel(ActionEvent e) {
 		Component component = (Component) e.getSource();
 		JFrame frame = (JFrame) SwingUtilities.getRoot(component);
 
