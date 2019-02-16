@@ -9,6 +9,7 @@ import javax.swing.JButton;
 import javax.swing.JFrame;
 import javax.swing.SwingUtilities;
 
+import controller.RentalEquipmentBooking;
 import utils.Position;
 import utils.constants.UmbrellaConstants;
 
@@ -21,20 +22,26 @@ public class UmbrellaButton extends JButton {
 
 	private static final long serialVersionUID = -1201812958333291839L;
 
+	// Icona dell'immagine
 	private ImageIcon imageIcon = new ImageIcon(this.getClass().getResource(UmbrellaConstants.UMBRELLA_ICON));
 
 	// Rappresenta la posizione dell'ombrello ( univoca )
 	private Position position;
 
+	// Controller
+	private RentalEquipmentBooking booking;
+	
 	/**
 	 * Costruttore per il bottone
 	 * 
 	 * @param row: fila a cui appartiene
 	 * @param column: colonna a cui appartiene
-	 * @param size: dimensione del ottone
+	 * @param size: dimensione del bottone
+	 * @param booking: controller 
 	 */
-	public UmbrellaButton(int row, int column, int size) {
+	public UmbrellaButton(int row, int column, int size, RentalEquipmentBooking booking) {
 		super();
+		this.booking = booking;
 		// Processo che permette il resize dell'immagine troppo grande
 		Image img = this.imageIcon.getImage();
 
@@ -47,7 +54,7 @@ public class UmbrellaButton extends JButton {
 		this.position = new Position(row, column);
 
 		this.addActionListener(e -> {
-			this.openBookingPanel(e);
+			this.openBookingPanel(e, this.booking);
 		});
 
 	}
@@ -55,12 +62,13 @@ public class UmbrellaButton extends JButton {
 	/**
 	 * Apre info dialog legato all'ombrellone
 	 * @param e ActionEvent del listener
+	 * @param booking: Controller
 	 */
-	private void openBookingPanel(ActionEvent e) {
+	private void openBookingPanel(ActionEvent e, RentalEquipmentBooking booking) {
 		Component component = (Component) e.getSource();
 		JFrame frame = (JFrame) SwingUtilities.getRoot(component);
 
-		UmbrellaInfoDialog uid = new UmbrellaInfoDialog(frame, this.position);
+		UmbrellaInfoDialog uid = new UmbrellaInfoDialog(frame, this.position, booking);
 
 		uid.setVisible(true);
 	}

@@ -4,6 +4,8 @@ import java.awt.GridLayout;
 
 import javax.swing.JPanel;
 
+import controller.RentalEquipmentBooking;
+
 /**
  * Pannello per la visualizzazione della griglia degli ombrelloni
  * 
@@ -15,12 +17,17 @@ public class UmbrellaPanel extends JPanel {
 	/**
 	 * 
 	 */
-	private static final long serialVersionUID = 218957526674846088L;/**
-																		 * Rappresentano i numeri di file e di colonne
-																		 * del pannello
-																		 */
+	private static final long serialVersionUID = 218957526674846088L;
+
+	/**
+	 * Rappresentano i numeri di file e di colonne del pannello
+	 */
 	private static final int ROWS = 6;
 	private static final int COLUMNS = 8;
+	
+	// Controller
+	private RentalEquipmentBooking booking;
+	
 
 	/**
 	 * Dimensione fissa dei bottoni
@@ -29,20 +36,23 @@ public class UmbrellaPanel extends JPanel {
 
 	/**
 	 * Costruttore per il pannello degli ombrelli
-	 * @param screenWidth larghezza dello del pannello principale
+	 * 
+	 * @param screenWidth  larghezza dello del pannello principale
 	 * @param screenHeight altezza del pannello principale
 	 */
-	public UmbrellaPanel(int screenWidth, int screenHeight) {
+	public UmbrellaPanel(RentalEquipmentBooking booking) {
 		super();
 		
+		this.booking = booking;
+
 		this.setLayout(new GridLayout(UmbrellaPanel.ROWS, UmbrellaPanel.COLUMNS));
-		
-		// Dimensioni per i bottoni calcolati in base alla grandezza dello schermo e del numero di bottoni
+
+		// Dimensioni per i bottoni calcolati in base alla grandezza dello schermo e del
+		// numero di bottoni
 		for (int i = 0; i < UmbrellaPanel.ROWS; i++) {
 			for (int j = 0; j < UmbrellaPanel.COLUMNS; j++) {
 
-				UmbrellaButton btn = new UmbrellaButton(i, j, this.buttonSize);
-				
+				UmbrellaButton btn = new UmbrellaButton(i, j, this.buttonSize, this.booking);
 				this.add(btn);
 
 			}

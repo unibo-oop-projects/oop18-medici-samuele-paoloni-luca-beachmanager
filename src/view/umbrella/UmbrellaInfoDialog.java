@@ -1,8 +1,10 @@
 package view.umbrella;
 
+import javax.swing.JButton;
 import javax.swing.JFrame;
 import javax.swing.JLabel;
 
+import controller.RentalEquipmentBooking;
 import utils.Position;
 import view.InfoDialog;
 
@@ -28,12 +30,23 @@ public class UmbrellaInfoDialog extends InfoDialog {
 
 	// Posizione dell'ombrello
 	private JLabel positionLabel;
+	
+	// Controller
+	private RentalEquipmentBooking booking;
 
-	public UmbrellaInfoDialog(JFrame frame, Position position) {
+	public UmbrellaInfoDialog(JFrame frame, Position position, RentalEquipmentBooking booking) {
 		super(frame);
+		
+		this.booking = booking;
 
 		this.positionLabel = new JLabel("Fila: " + (position.getRow() + 1) + " Numero: " + position.getNumber());
 		this.add(this.positionLabel);
+		
+		JButton giveBackButton = new JButton("Restituisci");
+		
+		giveBackButton.addActionListener(e -> {
+			// this.booking.removeEquipment();
+		});
 
 		// AGGIUNGERE CONTROLLER PER OTTENERE INFORMAZIONI OMBRELLO
 		

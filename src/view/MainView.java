@@ -8,6 +8,7 @@ import javax.swing.JFrame;
 import javax.swing.JMenuBar;
 import javax.swing.JPanel;
 
+import controller.Booking;
 import view.employee.EmployeeManagementPanel;
 import view.employee.WorkDayPanel;
 import view.menus.SideMenu;
@@ -34,6 +35,9 @@ public class MainView {
 	private final int width = dimension.width * 2 / 3;
 	private final int height = dimension.width / 2;
 	
+	// Controller
+	private Booking booking = new Booking();
+
 	// Pannelli
 	private UmbrellaPanel umbrellaPanel;
 	private final String umbrellaPanelID = "UmbrellaPanel";
@@ -62,10 +66,10 @@ public class MainView {
 		
 		
 		// Oggetti dei pannelli
-		this.umbrellaPanel = new UmbrellaPanel(this.width, this.height);
+		this.umbrellaPanel = new UmbrellaPanel(this.booking);
 		this.emPanel = new EmployeeManagementPanel();
 		this.workDayPanel = new WorkDayPanel();
-		this.equipmentPanel = new EquipmentPaymentPanel();
+		this.equipmentPanel = new EquipmentPaymentPanel(this.booking);
 		
 		
 		// Aggiungo i pannelli a quello principale
