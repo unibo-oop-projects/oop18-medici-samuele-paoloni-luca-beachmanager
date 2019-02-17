@@ -5,41 +5,41 @@ import java.util.*;
 
 public class BeachManagement implements BeachManagerManagement{
 	
-	Map<Map<Umbrella,List<SunBench>>,Client> map;
+	Map<Map<Umbrella,List<SunBench>>,Client> umbrellaClient;
 	      
-	Map<Pair<Employee,Employee>,Date> map1;
+	Map<Pair<Employee,Employee>,Date> employesPair;
 	
-        Map<Map<Shift,Employee>, Date> mapTurnoDip;
+    Map<Map<Shift,Employee>, Date> employesShift;
 	
         public BeachManagement(){
-		this.map1=new TreeMap<>();
-                this.mapTurnoDip=new TreeMap<>();
-		this.map=new TreeMap<>();
+		this.umbrellaClient=new TreeMap<>();
+        this.employesShift=new TreeMap<>();
+		this.employesPair=new TreeMap<>();
 	} 
         
 	
         
 	public Map<Map<Umbrella,List<SunBench>>,Client> getMapUmbCl(){
-	return this.map;	
+	return this.umbrellaClient;	
 	}
 	
 	public Map<Pair<Employee,Employee>,Date> getMapShiftEmp(){
-	return this.map1;
+	return this.employesPair;
 	}
 	
-        public Map<Map<Shift,Employee>,Date> getMapTurnoDipendente(){
-        return this.mapTurnoDip;
+    public Map<Map<Shift,Employee>,Date> getMapTurnoDipendente(){
+        return this.employesShift;
         }
         
 	@Override
 	public Client getUmbrellaInfo(Position pos) {
 		
 		Client client=null;// TODO Auto-generated method stub
-		for(Map<Umbrella,List<SunBench>> map :map.keySet()){
+		for(Map<Umbrella,List<SunBench>> map :umbrellaClient.keySet()){
 			for(Umbrella umb: map.keySet()){
 				if(umb.getPosition().equals(pos)){
                                   //  List<SunBench> list=map.get(umb);
-                                     client=this.map.get(map);
+                                     client=this.umbrellaClient.get(map);
                                    // return client;     
                                             }  
                                         }
@@ -47,13 +47,10 @@ public class BeachManagement implements BeachManagerManagement{
 			return client;
 		}
 		
-		
-	
 
 	@Override
 	public int getCotNumber(Position pos){
-           
-            for(Map<Umbrella,List<SunBench>> map :map.keySet()){
+            for(Map<Umbrella,List<SunBench>> map :umbrellaClient.keySet()){
 		  	for(Umbrella umb: map.keySet()){
 				if(umb.getPosition().equals(pos)){
                                       return map.get(umb).size();    
@@ -68,7 +65,7 @@ public class BeachManagement implements BeachManagerManagement{
 	    int numBenchRemaining=numSunBench;
             double total=0.0;
             for(int i=0;i<numUmbrellas;i++){ 
-            for(Map<Umbrella,List<SunBench>> map :map.keySet()){
+            for(Map<Umbrella,List<SunBench>> map :umbrellaClient.keySet()){
                 for(Umbrella umb: map.keySet()){
                     if(!umb.isAlreadyOccupied()){
                         umb.rent();   
@@ -88,7 +85,7 @@ public class BeachManagement implements BeachManagerManagement{
                             }
                             numBenchRemaining=0;
                         }
-                          this.map.put(map, client);
+                          this.umbrellaClient.put(map, client);
                         }
                     }
             }
@@ -102,7 +99,7 @@ public class BeachManagement implements BeachManagerManagement{
 	@Override
 	public void giveBack(Position pos){
 		// TODO Auto-generated method stub
-           for(Map<Umbrella,List<SunBench>> map :map.keySet()){
+           for(Map<Umbrella,List<SunBench>> map : umbrellaClient.keySet()){
                for(Umbrella umb: map.keySet()){
                    
                    if(umb.getPosition().equals(pos)){
@@ -117,17 +114,17 @@ public class BeachManagement implements BeachManagerManagement{
            }
         }
         
-        public void setShift(Employee employee, Shift shift, Date date){
+    public void setShift(Employee employee, Shift shift, Date date){
            Map<Shift,Employee> map=new TreeMap();
            map.put(shift, employee);
-           this.mapTurnoDip.put(map, date);
+           this.employesShift.put(map, date);
         }
 
 	@Override
 	public Pair<Employee, Employee> getShiftInfo(Date date) {
 		// TODO Auto-generated method stub
-		for(Pair<Employee,Employee> pair: map1.keySet()){
-			if(map1.get(pair).equals(date)){
+		for(Pair<Employee,Employee> pair: employesPair.keySet()){
+			if(employesPair.get(pair).equals(date)){
 				return pair;
 			}
 		}
