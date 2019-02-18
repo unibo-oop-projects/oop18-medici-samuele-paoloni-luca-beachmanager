@@ -15,10 +15,10 @@ public class SideMenu extends JMenu {
 
 	private static final long serialVersionUID = 1L;
 	
-	private static final String UMBRELLA = "Umbrella";
-	private static final String WORK_DAY = "Work Day";
-	private static final String MANAGE_EMPLOYEE = "Management Employee";
-	private static final String PAYMENT = "Payment";
+	private static final String UMBRELLA = "Gestione ombrelloni";
+	private static final String WORK_DAY = "Gestione calendario";
+	private static final String MANAGE_EMPLOYEE = "Gestione dipendenti";
+	private static final String PAYMENT = "Pagamento";
 	
 	private static final String MENU_TITLE = "Operazioni";
 	
