@@ -80,14 +80,14 @@ public class BeachManagement implements BeachManagerManagement {
 						total += umb.getCost();
 						if (numBenchRemaining >= 4) {
 							for (int j = 0; j <= 4; j++) {
-								SunBench sunBench = new SunBench();
+								SunBench sunBench = new SunBench(umb.getPosition());
 								map.get(umb).add(sunBench);
 								total += sunBench.getCost();
 							}
 							numBenchRemaining -= 4;
 						} else {
 							for (int k = 0; k < numBenchRemaining; k++) {
-								SunBench sunBench = new SunBench();
+								SunBench sunBench = new SunBench(umb.getPosition());
 								map.get(umb).add(sunBench);
 								total += sunBench.getCost();
 							}
