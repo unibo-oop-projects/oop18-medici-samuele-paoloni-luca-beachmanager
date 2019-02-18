@@ -1,9 +1,13 @@
 package view.umbrella;
 
+import java.awt.GridBagConstraints;
+import java.awt.GridBagLayout;
+
 import javax.swing.BoxLayout;
 import javax.swing.JButton;
 import javax.swing.JFrame;
 import javax.swing.JLabel;
+import javax.swing.JPanel;
 
 import controller.BeachManagerManagement;
 import utils.Position;
@@ -25,30 +29,46 @@ public class UmbrellaInfoDialog extends InfoDialog {
 	private JLabel clientLabel;
 	private JLabel sunbenchLabel;
 
+	/**
+	 * 
+	 * @param frame Frame padre
+	 * @param position Posizione dell'ombrellone
+	 * @param booking Controller per ottenere informazioni
+	 */
 	public UmbrellaInfoDialog(JFrame frame, Position position, BeachManagerManagement booking) {
 		super(frame);
 		
-		this.setLayout(new BoxLayout(this, BoxLayout.Y_AXIS));
+		// Pannelli contenitori
+		JPanel parentPanel = new JPanel(new GridBagLayout());
+		JPanel mainPanel = new JPanel();
 		
-		this.add(new JLabel("Fila: " + (position.getRow() + 1)));
-		this.add(new JLabel("Numero della fila: " + position.getNumber()));
+		// BoxLayout permette di avere elementi in verticale
+		mainPanel.setLayout(new BoxLayout(mainPanel, BoxLayout.Y_AXIS));
+		
+		// Label con le informazioni base dell'ombrellone
+		mainPanel.add(new JLabel("Fila: " + (position.getRow() + 1)));
+		mainPanel.add(new JLabel("Numero della fila: " + position.getNumber()));
 			
 		// Se l'ombrello è stato prenotato fornisco le informazioni del cliente
 		if (booking.isUmbrellaAlreadyRent(position)) {
+			// Label clienti
 			this.clientLabel = new JLabel("Cliente: " + booking.getUmbrellaInfo(position));
 			this.sunbenchLabel = new JLabel("Numero stendini: " + booking.getCotNumber(position));
 			
-			this.add(this.clientLabel);
-			this.add(sunbenchLabel);
+			mainPanel.add(this.clientLabel);
+			mainPanel.add(this.sunbenchLabel);
 			
+			// Bottone per restituire oggetti
 			JButton giveBackButton = new JButton("Restituisci");
-			
 			giveBackButton.addActionListener(e -> {
 				booking.giveBack(position);
 			});
 
-			this.add(giveBackButton);
+			mainPanel.add(giveBackButton);
 		}
+		// Aggiungo con Constraints per centrare
+		parentPanel.add(mainPanel, new GridBagConstraints());
+		this.add(parentPanel);
 	}
 	
 	

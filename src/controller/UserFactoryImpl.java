@@ -40,7 +40,7 @@ public class UserFactoryImpl implements UserFactory {
 
 	@Override
 	public Client getClient(String name, String lastName, Date birthDate, String id, Date registrationDate) {
-		this.clients.addLast(new ClientImpl(name, lastName, birthDate, id, registrationDate));
+		this.clients.addLast(new ClientImpl(name, lastName, birthDate, registrationDate));
 		return this.clients.getLast();
 	}
 

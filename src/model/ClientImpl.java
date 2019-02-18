@@ -8,12 +8,13 @@ public class ClientImpl extends SimpleUser implements Client {
 	private Date registrationDate;
 	
 	
-	public ClientImpl(final String name,final String lastName,final Date birthDate, final String id, final Date registrationDate) {
+	public ClientImpl(final String name,final String lastName,final Date birthDate, final Date registrationDate) {
 		super(name, lastName, birthDate);
-		this.id = id;
+		// this.id = HashFunction();
 		this.registrationDate = registrationDate;
 	}
 
+	
 	@Override
 	public String getId() {
 		return this.id;
@@ -23,5 +24,4 @@ public class ClientImpl extends SimpleUser implements Client {
 	public Date getRegistrationDate() {
 		return (Date)this.registrationDate.clone();
 	}
-
 }
