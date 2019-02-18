@@ -42,7 +42,6 @@ public class BeachManagement implements BeachManagerManagement {
 
 	@Override
 	public Client getUmbrellaInfo(Position pos) {
-
 		Client client = null;// TODO Auto-generated method stub
 		for (Map<Umbrella, List<SunBench>> map : umbrellaClient.keySet()) {
 			for (Umbrella umb : map.keySet()) {

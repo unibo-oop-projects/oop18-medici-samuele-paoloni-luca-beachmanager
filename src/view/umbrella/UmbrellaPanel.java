@@ -31,6 +31,7 @@ public class UmbrellaPanel extends JPanel {
 	 */
 	private final int buttonSize = 120;
 
+	private BeachManagerManagement management;
 	/**
 	 * Costruttore per il pannello degli ombrelli
 	 * 
@@ -40,6 +41,7 @@ public class UmbrellaPanel extends JPanel {
 	 */
 	public UmbrellaPanel(BeachManagerManagement management) {
 		super();
+		this.management = management;
 		
 		this.setLayout(new GridLayout(UmbrellaPanel.ROWS, UmbrellaPanel.COLUMNS));
 
