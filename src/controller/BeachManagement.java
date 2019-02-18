@@ -138,4 +138,9 @@ public class BeachManagement implements BeachManagerManagement {
 		return null;
 	}
 
+	@Override
+	public boolean isUmbrellaAlreadyRent(Position pos) {
+		return false;
+	}
+
 }

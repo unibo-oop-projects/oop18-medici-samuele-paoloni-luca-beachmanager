@@ -4,7 +4,7 @@ import java.awt.GridLayout;
 
 import javax.swing.JPanel;
 
-import controller.RentalEquipmentBooking;
+import controller.BeachManagerManagement;
 
 /**
  * Pannello per la visualizzazione della griglia degli ombrelloni
@@ -24,10 +24,7 @@ public class UmbrellaPanel extends JPanel {
 	 */
 	private static final int ROWS = 6;
 	private static final int COLUMNS = 8;
-	
-	// Controller
-	private RentalEquipmentBooking booking;
-	
+		
 
 	/**
 	 * Dimensione fissa dei bottoni
@@ -39,12 +36,11 @@ public class UmbrellaPanel extends JPanel {
 	 * 
 	 * @param screenWidth  larghezza dello del pannello principale
 	 * @param screenHeight altezza del pannello principale
+	 * @param management controller
 	 */
-	public UmbrellaPanel(RentalEquipmentBooking booking) {
+	public UmbrellaPanel(BeachManagerManagement management) {
 		super();
 		
-		this.booking = booking;
-
 		this.setLayout(new GridLayout(UmbrellaPanel.ROWS, UmbrellaPanel.COLUMNS));
 
 		// Dimensioni per i bottoni calcolati in base alla grandezza dello schermo e del
@@ -52,7 +48,7 @@ public class UmbrellaPanel extends JPanel {
 		for (int i = 0; i < UmbrellaPanel.ROWS; i++) {
 			for (int j = 0; j < UmbrellaPanel.COLUMNS; j++) {
 
-				UmbrellaButton btn = new UmbrellaButton(i, j, this.buttonSize, this.booking);
+				UmbrellaButton btn = new UmbrellaButton(i, j, this.buttonSize, management);
 				this.add(btn);
 
 			}

@@ -13,6 +13,7 @@ import javax.swing.JButton;
 import javax.swing.JPanel;
 import javax.swing.JScrollPane;
 
+import controller.BeachManagement;
 import controller.UserFactoryImpl;
 import model.Employee;
 import view.employee.subpanel.AddEmployeePanel;
@@ -62,9 +63,19 @@ public class EmployeeManagementPanel extends JPanel implements EmployeeManagemen
 
 	private WorkdaySchedulePanel workdayPanel; // Pannello gestione gestione workday
 	private final String workdayPanelID = "WorkdaySchedulePanel";
+	
+	private BeachManagement management;
 
-	public EmployeeManagementPanel() {
+	/**
+	 * Costruttore
+	 * @param management BeachManagement
+	 */
+	public EmployeeManagementPanel(BeachManagement management) {
 		super(new GridLayout(0, 2));
+		
+		//Controller 
+		this.management = management;
+		
 		// Ottenere tutta la lista degli employee
 		this.employeeList = this.userFactorImpl.getAllEmployes();
 
@@ -72,7 +83,7 @@ public class EmployeeManagementPanel extends JPanel implements EmployeeManagemen
 		this.listPanel = new EmployeesListPanel(this.employeeList);
 		this.removeEmpPanel = new RemoveEmployeePanel(this.employeeList, this.userFactorImpl);
 		this.addEmpPanel = new AddEmployeePanel(this.userFactorImpl);
-		this.workdayPanel = new WorkdaySchedulePanel(this.employeeList);
+		this.workdayPanel = new WorkdaySchedulePanel(this.employeeList, this.management);
 
 		// Aggiungo uno scroll pane per ottenere lo scroll all'interno della lista dei
 		// dipendenti

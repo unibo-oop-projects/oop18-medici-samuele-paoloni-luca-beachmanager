@@ -1,10 +1,11 @@
 package view.umbrella;
 
+import javax.swing.BoxLayout;
 import javax.swing.JButton;
 import javax.swing.JFrame;
 import javax.swing.JLabel;
 
-import controller.RentalEquipmentBooking;
+import controller.BeachManagerManagement;
 import utils.Position;
 import view.InfoDialog;
 
@@ -17,39 +18,38 @@ import view.InfoDialog;
 
 public class UmbrellaInfoDialog extends InfoDialog {
 
-	/**
-	 * 
-	 */
+
 	private static final long serialVersionUID = -7657943773272051506L;
 
-	// Flag se l'ombrellone è occupato
-	private JLabel isOccupied;
-
-	// nome cliente
+	// Label clienti
 	private JLabel clientLabel;
+	private JLabel sunbenchLabel;
 
-	// Posizione dell'ombrello
-	private JLabel positionLabel;
-	
-	// Controller
-	private RentalEquipmentBooking booking;
-
-	public UmbrellaInfoDialog(JFrame frame, Position position, RentalEquipmentBooking booking) {
+	public UmbrellaInfoDialog(JFrame frame, Position position, BeachManagerManagement booking) {
 		super(frame);
 		
-		this.booking = booking;
+		this.setLayout(new BoxLayout(this, BoxLayout.Y_AXIS));
+		
+		this.add(new JLabel("Fila: " + (position.getRow() + 1)));
+		this.add(new JLabel("Numero della fila: " + position.getNumber()));
+			
+		// Se l'ombrello è stato prenotato fornisco le informazioni del cliente
+		if (booking.isUmbrellaAlreadyRent(position)) {
+			this.clientLabel = new JLabel("Cliente: " + booking.getUmbrellaInfo(position));
+			this.sunbenchLabel = new JLabel("Numero stendini: " + booking.getCotNumber(position));
+			
+			this.add(this.clientLabel);
+			this.add(sunbenchLabel);
+			
+			JButton giveBackButton = new JButton("Restituisci");
+			
+			giveBackButton.addActionListener(e -> {
+				booking.giveBack(position);
+			});
 
-		this.positionLabel = new JLabel("Fila: " + (position.getRow() + 1) + " Numero: " + position.getNumber());
-		this.add(this.positionLabel);
-		
-		JButton giveBackButton = new JButton("Restituisci");
-		
-		giveBackButton.addActionListener(e -> {
-			// this.booking.removeEquipment();
-		});
-
-		// AGGIUNGERE CONTROLLER PER OTTENERE INFORMAZIONI OMBRELLO
-		
-		// AGGIUNGERE CONTROLLER PER INFORMAZIONI RIGUARDO AL CLIENTE SE L'OMBRELLO E' OCCUPATO
+			this.add(giveBackButton);
+		}
 	}
+	
+	
 }

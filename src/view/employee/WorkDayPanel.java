@@ -14,8 +14,11 @@ import javax.swing.JFrame;
 import javax.swing.JPanel;
 import javax.swing.SwingUtilities;
 
+import controller.BeachManagement;
+
 /**
  * Pannello principale per la gestione del calendario dei turni dei dipendenti
+ * 
  * @author Samuele Medici, samuele.medici2@studio.unibo.it (Mat. 0000718877 )
  *
  */
@@ -49,16 +52,19 @@ public class WorkDayPanel extends JPanel {
 	// Matrice 6 x 7 che include i bottoni dei giorni
 	private JButton[][] daysButton = new JButton[6][7];
 
-	private final int daysOfMonths[] = { 31, 28, 31, 30, /* jan feb mar apr */
-			31, 30, 31, 31, /* may jun jul aug */
-			30, 31, 30, 31 /* sep oct nov dec */
-	};
+	private final int daysOfMonths[] = { 31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31 };
+
+	// Controller
+	private BeachManagement management;
 
 	/**
 	 * Costruttore
 	 */
-	public WorkDayPanel() {
+	public WorkDayPanel(BeachManagement management) {
 		super();
+
+		// Controller
+		this.management = management;
 
 		this.setLayout(new BorderLayout());
 
@@ -203,7 +209,8 @@ public class WorkDayPanel extends JPanel {
 		Component component = (Component) e.getSource();
 		JFrame frame = (JFrame) SwingUtilities.getRoot(component);
 
-		WorkDayInfoDialog wdid = new WorkDayInfoDialog(frame, selectedDay, this.selectedMonth, this.selectedYear);
+		WorkDayInfoDialog wdid = new WorkDayInfoDialog(frame, selectedDay, this.selectedMonth, this.selectedYear,
+				this.management);
 
 		wdid.setVisibility(true);
 

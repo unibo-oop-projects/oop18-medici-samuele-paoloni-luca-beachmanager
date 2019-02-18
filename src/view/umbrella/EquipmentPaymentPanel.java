@@ -10,8 +10,8 @@ import javax.swing.SpinnerNumberModel;
 import javax.swing.event.DocumentEvent;
 import javax.swing.event.DocumentListener;
 
-import controller.Booking;
-import controller.RentalEquipmentBooking;
+import controller.BeachManagerManagement;
+import model.Client;
 
 /**
  * Classe che permette l'acquisto di stendini e ombrelloni da parte per il
@@ -28,7 +28,7 @@ public class EquipmentPaymentPanel extends JPanel {
 	private static final long serialVersionUID = 1777256332046557165L;
 
 	// Controller per l'affitto dell'equipaggiamento da spiaggia
-	private RentalEquipmentBooking equipmentBooking;
+	private BeachManagerManagement equipmentBooking;
 
 	// Costo finale
 	private double totalAmount;
@@ -58,7 +58,7 @@ public class EquipmentPaymentPanel extends JPanel {
 	private JSpinner umbrellaSpinner = new JSpinner(this.umbrellaModel);
 	private JSpinner cotSpinner = new JSpinner(this.cotModel);
 
-	public EquipmentPaymentPanel(RentalEquipmentBooking booking) {
+	public EquipmentPaymentPanel(BeachManagerManagement booking) {
 		// Layout in una colonna
 		super();
 		this.setLayout(new BoxLayout(this, BoxLayout.Y_AXIS));
@@ -66,11 +66,17 @@ public class EquipmentPaymentPanel extends JPanel {
 		this.equipmentBooking = booking;
 
 		this.bookingButton = new JButton("Affitta");
+
 		// Listener per il calcolo dei costi
 		this.bookingButton.addActionListener(e -> {
-			this.totalAmount = this.equipmentBooking.calculateCost();
 			this.totalPanel.setVisible(true);
 			this.amountText.setText(Double.toString(this.totalAmount));
+			
+			int numUmbrellas = (Integer) this.umbrellaSpinner.getValue();
+			int numSunbenches = (Integer) this.cotSpinner.getValue();
+
+			// this.equipmentBooking.rentEquipment(numUmbrellas, numSunbenches, new ClientImpl())
+			
 		});
 
 		// Disabilito il bottone

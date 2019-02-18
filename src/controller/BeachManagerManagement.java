@@ -9,7 +9,10 @@ import utils.Position;
 import utils.constants.Shift;
 
 public interface BeachManagerManagement {
+	
 	public Client getUmbrellaInfo(Position pos);
+	
+	public boolean isUmbrellaAlreadyRent(Position pos);
 
 	public int getCotNumber(Position pos);
 
