@@ -14,6 +14,7 @@ import javax.swing.JPanel;
 import javax.swing.JScrollPane;
 
 import controller.BeachManagement;
+import controller.UserFactory;
 import controller.UserFactoryImpl;
 import model.Employee;
 import view.employee.subpanel.AddEmployeePanel;
@@ -39,8 +40,8 @@ public class EmployeeManagementPanel extends JPanel implements EmployeeManagemen
 	private Dimension dimension = Toolkit.getDefaultToolkit().getScreenSize();
 
 	// Controller per i dipendenti
-
-	private UserFactoryImpl userFactorImpl = new UserFactoryImpl(this);
+	private BeachManagement management;
+	private UserFactory userFactory;
 
 	// Lista dei dipendenti
 	private Employee[] employeeList;
@@ -64,25 +65,26 @@ public class EmployeeManagementPanel extends JPanel implements EmployeeManagemen
 	private WorkdaySchedulePanel workdayPanel; // Pannello gestione gestione workday
 	private final String workdayPanelID = "WorkdaySchedulePanel";
 	
-	private BeachManagement management;
 
 	/**
 	 * Costruttore
 	 * @param management BeachManagement
+	 * @param userFactory interfaccia per i dipendenti
 	 */
-	public EmployeeManagementPanel(BeachManagement management) {
+	public EmployeeManagementPanel(BeachManagement management, UserFactory userFactory) {
 		super(new GridLayout(0, 2));
 		
 		//Controller 
 		this.management = management;
+		this.userFactory = userFactory;
 		
 		// Ottenere tutta la lista degli employee
-		this.employeeList = this.userFactorImpl.getAllEmployes();
+		this.employeeList = this.userFactory.getAllEmployes();
 
 		// Istanze dei pannelli
 		this.listPanel = new EmployeesListPanel(this.employeeList);
-		this.removeEmpPanel = new RemoveEmployeePanel(this.employeeList, this.userFactorImpl);
-		this.addEmpPanel = new AddEmployeePanel(this.userFactorImpl);
+		this.removeEmpPanel = new RemoveEmployeePanel(this.employeeList, this.userFactory);
+		this.addEmpPanel = new AddEmployeePanel(this.userFactory);
 		this.workdayPanel = new WorkdaySchedulePanel(this.employeeList, this.management);
 
 		// Aggiungo uno scroll pane per ottenere lo scroll all'interno della lista dei

@@ -21,11 +21,14 @@ public class BeachManagement implements BeachManagerManagement {
 	Map<Pair<Employee, Employee>, Date> employesPair;
 
 	Map<Map<Shift, Employee>, Date> employesShift;
+	
+	private UserFactory userFactory;
 
-	public BeachManagement() {
+	public BeachManagement(UserFactory userFactory) {
 		this.umbrellaClient = new TreeMap<>();
 		this.employesShift = new TreeMap<>();
 		this.employesPair = new TreeMap<>();
+		this.userFactory = userFactory;
 	}
 
 	public Map<Map<Umbrella, List<SunBench>>, Client> getMapUmbCl() {
@@ -69,51 +72,51 @@ public class BeachManagement implements BeachManagerManagement {
 
 	@Override
 	public double rentEquipment(int numUmbrellas, int numSunBench, Client client) {
-           
-            int numBenchRemaining=numSunBench;
-            double total=0.0;
-            int umbrellaFree=0;
-            for(int i=0;i<numUmbrellas;i++){ 
-             for(Map<Umbrella,List<SunBench>> map :map.keySet()){
-               for(Umbrella umb: map.keySet()){
-                    if(!umb.isAlreadyOccupied()){
-                        umbrellaFree++;
-                 }
-               }
-             }
-            if(umbrellaFree==0){
-                return 0.0;
-            }else{
-            for(Map<Umbrella,List<SunBench>> map :map.keySet()){
-               for(Umbrella umb: map.keySet()){
-                    if(!umb.isAlreadyOccupied()){
-                       umb.rent();   
-                        total+=umb.getCost();  
-                        if(numBenchRemaining>=4){
-                            for(int j=0;j<=4;j++){
-                              SunBench sunBench=new SunBench(umb.getPosition());
-                                map.get(umb).add(sunBench);
-                                total+=sunBench.getCost();
-                                numBenchRemaining--;
-                            }     
-                        }else{ 
-                            for(int k=0;k<=numBenchRemaining;k++){
-                              SunBench sunBench=new SunBench(umb.getPosition());
-                                map.get(umb).add(sunBench);
-                                total+=sunBench.getCost();
-                            }
-                            numBenchRemaining=0;
-                        }
-                          this.map.put(map, client);
-                          
-                    }
-               }
-            }
-            }
-            }
-            return total;
-        }
-	
+
+		int numBenchRemaining = numSunBench;
+		double total = 0.0;
+		int umbrellaFree = 0;
+		for (int i = 0; i < numUmbrellas; i++) {
+			for (Map<Umbrella, List<SunBench>> map : map.keySet()) {
+				for (Umbrella umb : map.keySet()) {
+					if (!umb.isAlreadyOccupied()) {
+						umbrellaFree++;
+					}
+				}
+			}
+			if (umbrellaFree == 0) {
+				return 0.0;
+			} else {
+				for (Map<Umbrella, List<SunBench>> map : map.keySet()) {
+					for (Umbrella umb : map.keySet()) {
+						if (!umb.isAlreadyOccupied()) {
+							umb.rent();
+							total += umb.getCost();
+							if (numBenchRemaining >= 4) {
+								for (int j = 0; j <= 4; j++) {
+									SunBench sunBench = new SunBench(umb.getPosition());
+									map.get(umb).add(sunBench);
+									total += sunBench.getCost();
+									numBenchRemaining--;
+								}
+							} else {
+								for (int k = 0; k <= numBenchRemaining; k++) {
+									SunBench sunBench = new SunBench(umb.getPosition());
+									map.get(umb).add(sunBench);
+									total += sunBench.getCost();
+								}
+								numBenchRemaining = 0;
+							}
+							this.map.put(map, client);
+
+						}
+					}
+				}
+			}
+		}
+		return total;
+	}
+
 	@Override
 	public void giveBack(Position pos) {
 		// TODO Auto-generated method stub
