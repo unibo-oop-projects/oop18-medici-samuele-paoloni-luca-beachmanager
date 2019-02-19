@@ -183,6 +183,7 @@ public class EquipmentPaymentPanel extends JPanel {
 	private void checkEnablingStatus() {
 		int minYear = 1939;
 		int maxYear = 2001;
+		// Try-catch per controllare qualcosa che non è un numero nelle celle di data di nascita
 		try {
 			int birthday = 0, birthmonth = 0, birthyear = 0;
 
@@ -208,9 +209,13 @@ public class EquipmentPaymentPanel extends JPanel {
 			this.bookingButton.setEnabled(this.enableBookingButton);
 
 		} catch (NumberFormatException e) {
-			new ErrorInfoDialog((JFrame) SwingUtilities.getWindowAncestor(this), "Ah inserito qualcosa")
-					.setVisible(true);
-			;
+			// Istanza una dialog di errore
+			new ErrorInfoDialog((JFrame) SwingUtilities.getWindowAncestor(this), "E' stata inserita una stringa in input numerale!")
+					.setVisibility(true);
+			// In un input della data di nascita vi è un carattere e quindi le pulisco tutte
+			this.clientBirthdate.setText("");
+			this.clientBirthmonth.setText("");
+			this.clientBirthyear.setText("");
 		}
 
 	}
@@ -235,8 +240,18 @@ public class EquipmentPaymentPanel extends JPanel {
 		this.totalAmount = this.equipmentBooking.rentEquipment(numUmbrellas, numSunbenches,
 				new ClientImpl(clientName, clientLastName, birthdate, new Date()));
 
-		this.totalPanel.setVisible(true);
-		this.amountText.setText(Double.toString(this.totalAmount));
+		// Se è diverso da 0 vuol dire che è andato bene il procedimento
+		if (this.totalAmount != 0.0) {
+			this.totalPanel.setVisible(true);
+			this.amountText.setText(Double.toString(this.totalAmount));	
+		} else {
+			// Se è uguale a 0 vuol dire che non ci sono più ombrelloni disponibili
+			new ErrorInfoDialog((JFrame) SwingUtilities.getWindowAncestor(this), "Non ci sono più ombrelloni disponibili!")
+			.setVisibility(true);
+			
+			this.clearAllInputs();
+		}
+		
 	}
 
 	/**
