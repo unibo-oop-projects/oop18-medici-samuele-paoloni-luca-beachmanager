@@ -19,8 +19,6 @@ public class BeachManagement implements BeachManagerManagement {
 
 	Map<Map<Umbrella, List<SunBench>>, Client> umbrellaClient;
 
-	Map<Pair<Employee, Employee>, Date> employesPair;
-
 	Map<Map<Shift, Employee>, Date> employesShift;
 
 	private UserFactory userFactory;
@@ -36,10 +34,6 @@ public class BeachManagement implements BeachManagerManagement {
 
 	public Map<Map<Umbrella, List<SunBench>>, Client> getMapUmbCl() {
 		return this.umbrellaClient;
-	}
-
-	public Map<Pair<Employee, Employee>, Date> getMapShiftEmp() {
-		return this.employesPair;
 	}
 
 	public Map<Map<Shift, Employee>, Date> getMapTurnoDipendente() {
@@ -180,6 +174,13 @@ public class BeachManagement implements BeachManagerManagement {
 	public void removeEmployee(Employee employee) {
 		this.userFactory.removeEmployee(employee);
 		this.emi.updateEmployeeList(this.userFactory.getAllEmployes());		
+		 for(Map<Shift,Employee> map:this.mapTurnoDip.keySet()){
+                    if(map.containsValue(employee)){
+                        this.mapTurnoDip.remove(this.mapTurnoDip.get(map));
+                        map.clear();
+                    }
+                    
+                }
 	}
 
 	@Override
