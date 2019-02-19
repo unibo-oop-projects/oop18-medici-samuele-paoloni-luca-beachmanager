@@ -3,6 +3,7 @@ package view.employee;
 import java.awt.Frame;
 import java.awt.GridBagConstraints;
 import java.awt.GridBagLayout;
+import java.util.Calendar;
 import java.util.Date;
 import java.util.GregorianCalendar;
 
@@ -37,27 +38,42 @@ public class WorkDayInfoDialog extends InfoDialog {
 		super(parent);
 
 		Date date = new GregorianCalendar(selectedYear, selectedMonth, selectedDay).getTime();
-		
+
 		System.out.println(date.toString());
-		
+
 		// Pannello centrale
 		JPanel mainPanel = new JPanel(new GridBagLayout());
 
 		Pair<Employee, Employee> employees = management.getShiftInfo(date);
-		
+
 		// Se la coppia è nulla, vuol dire che non sono stati assegnati i turni
 		if (employees != null) {
 
+			// Controllo se esistono i dipendenti per quel turno! 
 			if (employees.getFirst() != null) {
-				mainPanel.add(new JLabel(employees.getFirst().getFullName()), new GridBagConstraints());
+				JPanel morningShift = new JPanel();
+				JLabel morningLabel = new JLabel("Turno mattina: " + employees.getFirst().getFullName());
+				morningShift.add(morningLabel);
+				mainPanel.add(morningShift, new GridBagConstraints());
 			}
 
 			if (employees.getSecond() != null) {
-				mainPanel.add(new JLabel(employees.getSecond().getFullName()), new GridBagConstraints());
+				JPanel afternoonShift = new JPanel();
+				JLabel afternoonLabel = new JLabel("Turno pomeriggio: " + employees.getSecond().getFullName());
+				afternoonShift.add(afternoonLabel);
+				mainPanel.add(afternoonShift);
 			}
-			
+
 		} else {
-			mainPanel.add(new JLabel("Turni non ancora assegnati!"), new GridBagConstraints());
+			
+			int currentDay = Calendar.getInstance().get(Calendar.DAY_OF_MONTH);
+			int currentMonth = Calendar.getInstance().get(Calendar.MONTH);
+			// Se sono giorni passati mostro una label con un messaggio diverso
+			if (currentDay < selectedDay && currentMonth <= selectedMonth) {
+				mainPanel.add(new JLabel("Giorno già passato!"), new GridBagConstraints());
+			} else {
+				mainPanel.add(new JLabel("Turni non ancora assegnati!"), new GridBagConstraints());
+			}
 		}
 
 		this.add(mainPanel);
