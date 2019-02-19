@@ -203,7 +203,7 @@ public class EquipmentPaymentPanel extends JPanel {
 
 			// Il bottone è abilitato se il nome cliente non è vuoto e se ha almeno un
 			// ombrello o uno stendino
-			this.enableBookingButton = (!clientValue.isEmpty() && umbrellaValue != 0 && birthday > 0 && birthday < 32
+			this.enableBookingButton = (!clientValue.isEmpty() && !surnameValue.isEmpty() && umbrellaValue != 0 && birthday > 0 && birthday < 32
 					&& birthmonth > 0 && birthmonth < 13 && birthyear > minYear && birthyear < maxYear);
 			this.bookingButton.setEnabled(this.enableBookingButton);
 
