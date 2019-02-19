@@ -50,7 +50,7 @@ public class UmbrellaPanel extends JPanel {
 		for (int i = 0; i < UmbrellaPanel.ROWS; i++) {
 			for (int j = 0; j < UmbrellaPanel.COLUMNS; j++) {
 
-				UmbrellaButton btn = new UmbrellaButton(i, j, this.buttonSize, management);
+				UmbrellaButton btn = new UmbrellaButton(i, j, this.buttonSize, this.management);
 				this.add(btn);
 
 			}
