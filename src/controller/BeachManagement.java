@@ -74,7 +74,7 @@ public class BeachManagement implements BeachManagerManagement {
             double total=0.0;
             int umbrellaFree=0;
             for(int i=0;i<numUmbrellas;i++){ 
-             for(Map<Umbrella,List<SunBench>> map :map.keySet()){
+             for(Map<Umbrella,List<SunBench>> map :umbrellaClient.keySet()){
                for(Umbrella umb: map.keySet()){
                     if(!umb.isAlreadyOccupied()){
                         umbrellaFree++;
@@ -84,7 +84,7 @@ public class BeachManagement implements BeachManagerManagement {
             if(umbrellaFree==0){
                 return 0.0;
             }else{
-            for(Map<Umbrella,List<SunBench>> map :map.keySet()){
+            for(Map<Umbrella,List<SunBench>> map :umbrellaClient.keySet()){
                for(Umbrella umb: map.keySet()){
                     if(!umb.isAlreadyOccupied()){
                        umb.rent();   
