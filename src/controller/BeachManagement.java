@@ -155,7 +155,7 @@ public class BeachManagement implements BeachManagerManagement {
 	public boolean isUmbrellaAlreadyRent(Position pos) {
 	 for(Map<Umbrella,List<SunBench>> map :map.keySet()){
                for(Umbrella umb: map.keySet()){
-			   		if(umb.getPosition.equals(pos)){
+			   		if(umb.getPosition().equals(pos)){
 					
                     if(!umb.isAlreadyOccupied()){
 					return false;
