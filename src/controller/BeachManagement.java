@@ -117,22 +117,26 @@ public class BeachManagement implements BeachManagerManagement {
 	@Override
 	public void giveBack(Position pos) {
 		// TODO Auto-generated method stub
-		Iterator<Map<Umbrella, List<SunBench>>> iter = this.umbrellaClient.keySet().iterator();
+		Iterator<Map.Entry<Map<Umbrella, List<SunBench>>, Client>> it = this.umbrellaClient.entrySet().iterator();
 		
-		while (iter.hasNext()) {
-			Map<Umbrella, List<SunBench>> map = iter.next();
-			map.keySet().forEach( umbrella -> {
-				if (umbrella.getPosition().equals(pos)) {
-					System.out.println("Removed");
-					// this.umbrellaClient.remove(map);
+		while (it.hasNext()) {
+			Map.Entry<Map<Umbrella, List<SunBench>>, Client> entry = it.next();
+			Map<Umbrella, List<SunBench>> map = entry.getKey();
+			Iterator<Map.Entry<Umbrella, List<SunBench>>> mapIterator = map.entrySet().iterator();
+			
+			while (mapIterator.hasNext()) {
+				Position umbrellaPos = mapIterator.next().getKey().getPosition();
+				if (umbrellaPos.equals(pos)) {
+					it.remove();
 				}
-			});
+			}
+			
 		}
+			
+		
 	}
 
-	public void setShift(Employee employee, Shift shift, Date date) {		
-		Pair<Employee, Employee> pair = null;
-		
+	public void setShift(Employee employee, Shift shift, Date date) {			
 		Date[] dates = this.employesShift.keySet().toArray(new Date[this.employesShift.size()]);
 		
 		Calendar cal = Calendar.getInstance();
