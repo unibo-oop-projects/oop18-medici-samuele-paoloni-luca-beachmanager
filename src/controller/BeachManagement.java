@@ -8,6 +8,7 @@ import java.util.HashMap;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
+import java.util.Map.Entry;
 import java.util.Random;
 import java.util.TreeMap;
 import java.util.stream.IntStream;
@@ -36,20 +37,17 @@ public class BeachManagement implements BeachManagerManagement {
 		this.umbrellaClient = new HashMap<>();
 		this.employesShift = new HashMap<>();
 		this.userFactory = userFactory;
-		
+
 		this.populateMaps();
 	}
 
-
 	@Override
 	public Client getUmbrellaInfo(Position pos) {
-		Client client = null;// TODO Auto-generated method stub
-		for (Map<Umbrella, List<SunBench>> map : umbrellaClient.keySet()) {
-			for (Umbrella umb : map.keySet()) {
-				if (umb.getPosition().equals(pos)) {
-					// List<SunBench> list=map.get(umb);
-					client = this.umbrellaClient.get(map);
-					// return client;
+		Client client = null;
+		for (Entry<Map<Umbrella, List<SunBench>>, Client> entry : this.umbrellaClient.entrySet()) {
+			for (Entry<Umbrella, List<SunBench>> umbrellaEntry : entry.getKey().entrySet()) {
+				if (umbrellaEntry.getKey().getPosition().equals(pos)) {
+					client = entry.getValue();
 				}
 			}
 		}
@@ -70,47 +68,39 @@ public class BeachManagement implements BeachManagerManagement {
 
 	@Override
 	public double rentEquipment(int numUmbrellas, int numSunBench, Client client) {
-		int numBenchRemaining = numSunBench;
 		double total = 0.0;
 		int umbrellaFree = 0;
-		for (int i = 0; i < numUmbrellas; i++) {
-			for (Map<Umbrella, List<SunBench>> map : umbrellaClient.keySet()) {
-				for (Umbrella umb : map.keySet()) {
-					if (!umb.isAlreadyOccupied()) {
-						umbrellaFree++;
-					}
+
+		for (Entry<Map<Umbrella, List<SunBench>>, Client> entry : this.umbrellaClient.entrySet()) {
+			for (Entry<Umbrella, List<SunBench>> umbrellaEntry : entry.getKey().entrySet()) {
+				if (!umbrellaEntry.getKey().isAlreadyOccupied()) {
+					umbrellaFree++;
 				}
 			}
-			if (umbrellaFree == 0) {
-				return 0.0;
-			} else {
-				for (Map<Umbrella, List<SunBench>> map : umbrellaClient.keySet()) {
-					for (Umbrella umb : map.keySet()) {
-						if (!umb.isAlreadyOccupied()) {
-							umb.rent();
-							total += umb.getCost();
-							if (numBenchRemaining >= 4) {
-								for (int j = 0; j <= 4; j++) {
-									SunBench sunBench = new SunBench(umb.getPosition());
-									map.get(umb).add(sunBench);
-									total += sunBench.getCost();
-									numBenchRemaining--;
-								}
-							} else {
-								for (int k = 0; k <= numBenchRemaining; k++) {
-									SunBench sunBench = new SunBench(umb.getPosition());
-									map.get(umb).add(sunBench);
-									total += sunBench.getCost();
-								}
-								numBenchRemaining = 0;
-							}
-							this.umbrellaClient.put(map, client);
+		}
 
+		if (umbrellaFree < numUmbrellas) {
+			return 0.0;
+		} else {
+			for (Entry<Map<Umbrella, List<SunBench>>, Client> entry : this.umbrellaClient.entrySet()) {
+				for (Entry<Umbrella, List<SunBench>> umbrellaEntry : entry.getKey().entrySet()) {
+					Umbrella umbrella = umbrellaEntry.getKey();
+					if (!umbrella.isAlreadyOccupied() && numUmbrellas > 0) {
+						total += umbrella.getCost();
+						for (int j = 0; j < numSunBench; j++) {
+							SunBench sunBench = new SunBench(umbrella.getPosition());
+							umbrellaEntry.getValue().add(sunBench);
+							total += sunBench.getCost();
 						}
+						numSunBench = 0;
+						entry.setValue(client);
+						umbrellaEntry.getKey().rent();
+						numUmbrellas--;
 					}
 				}
 			}
 		}
+
 		return total;
 	}
 
@@ -118,68 +108,65 @@ public class BeachManagement implements BeachManagerManagement {
 	public void giveBack(Position pos) {
 		// TODO Auto-generated method stub
 		Iterator<Map.Entry<Map<Umbrella, List<SunBench>>, Client>> it = this.umbrellaClient.entrySet().iterator();
-		
+
 		while (it.hasNext()) {
 			Map.Entry<Map<Umbrella, List<SunBench>>, Client> entry = it.next();
 			Map<Umbrella, List<SunBench>> map = entry.getKey();
 			Iterator<Map.Entry<Umbrella, List<SunBench>>> mapIterator = map.entrySet().iterator();
-			
+
 			while (mapIterator.hasNext()) {
 				Position umbrellaPos = mapIterator.next().getKey().getPosition();
 				if (umbrellaPos.equals(pos)) {
 					it.remove();
 				}
 			}
-			
 		}
-			
-		
 	}
 
-	public void setShift(Employee employee, Shift shift, Date date) {			
+	public void setShift(Employee employee, Shift shift, Date date) {
 		Date[] dates = this.employesShift.keySet().toArray(new Date[this.employesShift.size()]);
-		
+
 		Calendar cal = Calendar.getInstance();
 		cal.setTime(date);
 		int turnDay = cal.get(Calendar.DAY_OF_MONTH);
 		int turnMonth = cal.get(Calendar.MONTH);
-		
-		for (int i = 0; i < dates.length; i++ ) {
+
+		for (int i = 0; i < dates.length; i++) {
 			cal.setTime(dates[i]);
 			int mapDay = cal.get(Calendar.DAY_OF_MONTH);
 			int mapMonth = cal.get(Calendar.MONTH);
-			
+
 			if (mapDay == turnDay && turnMonth == mapMonth) {
 				Map<Shift, Employee> shiftMap = this.employesShift.get(dates[i]);
 				shiftMap.put(shift, employee);
 			}
-		}	
-		
+		}
+
 	}
 
 	@Override
 	public Pair<Employee, Employee> getShiftInfo(Date date) {
 		// TODO Auto-generated method stub
 		Pair<Employee, Employee> pair = null;
-		
+
 		Date[] dates = this.employesShift.keySet().toArray(new Date[this.employesShift.size()]);
-		
+
 		Calendar cal = Calendar.getInstance();
 		cal.setTime(date);
 		int turnDay = cal.get(Calendar.DAY_OF_MONTH);
 		int turnMonth = cal.get(Calendar.MONTH);
-		
-		for (int i = 0; i < dates.length; i++ ) {
+
+		for (int i = 0; i < dates.length; i++) {
 			cal.setTime(dates[i]);
 			int mapDay = cal.get(Calendar.DAY_OF_MONTH);
 			int mapMonth = cal.get(Calendar.MONTH);
-			
+
 			if (mapDay == turnDay && turnMonth == mapMonth) {
 				Map<Shift, Employee> shiftMap = this.employesShift.get(dates[i]);
 				pair = new Pair<Employee, Employee>(shiftMap.get(Shift.MORNING), shiftMap.get(Shift.AFTERNOON));
 			}
 		}
-		
+
 		return pair;
 	}
 
@@ -250,19 +237,21 @@ public class BeachManagement implements BeachManagerManagement {
 		for (int i = 0; i < 50; i++) {
 			Date date = cal.getTime();
 			Map<Shift, Employee> shiftMap = new TreeMap<Shift, Employee>();
-			
+
 			shiftMap.put(Shift.MORNING, employeeList[r.nextInt(employeeList.length)]);
 			shiftMap.put(Shift.AFTERNOON, employeeList[r.nextInt(employeeList.length)]);
-			
+
 			this.employesShift.put(date, shiftMap);
 			cal.add(Calendar.DAY_OF_MONTH, 1);
 		}
 	}
 
+	
 	private void populateUmbrellaClientMap(String[] names, String[] surnames, Random r) {
 		for (int i = 0; i < 6; i++) {
 			for (int j = 0; j < 8; j++) {
 				int prob = r.nextInt(2);
+
 				if (prob == 1) {
 					int row = i;
 					int col = j;
@@ -276,8 +265,17 @@ public class BeachManagement implements BeachManagerManagement {
 						list.add(this.generateSunBench(row, col));
 					});
 
-					umbrellaMap.put(this.generateUmbrella(i, j), list);
+					umbrellaMap.put(this.generateUmbrella(i, j, true), list);
 					this.umbrellaClient.put(umbrellaMap, this.generateClient(names, surnames, r));
+				} else {
+					int row = i;
+					int col = j;
+
+					Map<Umbrella, List<SunBench>> umbrellaMap = new HashMap<Umbrella, List<SunBench>>();
+
+					List<SunBench> list = new ArrayList<SunBench>();
+					umbrellaMap.put(this.generateUmbrella(row, col, false), list);
+					this.umbrellaClient.put(umbrellaMap, null);
 				}
 			}
 		}
@@ -287,9 +285,11 @@ public class BeachManagement implements BeachManagerManagement {
 		return new SunBench(new Position(i, j));
 	}
 
-	private Umbrella generateUmbrella(int i, int j) {
+	private Umbrella generateUmbrella(int i, int j, boolean rent) {
 		Umbrella umb = new Umbrella(new Position(i, j));
-		umb.rent();
+		if (rent) {
+			umb.rent();
+		}
 		return umb;
 	}
 
