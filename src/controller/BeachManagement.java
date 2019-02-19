@@ -117,25 +117,40 @@ public class BeachManagement implements BeachManagerManagement {
 	@Override
 	public void giveBack(Position pos) {
 		// TODO Auto-generated method stub
-		for (Map<Umbrella, List<SunBench>> map : umbrellaClient.keySet()) {
-			for (Umbrella umb : map.keySet()) {
-
-				if (umb.getPosition().equals(pos)) {
-					umb.giveBack();
-					Iterator<SunBench> it = map.get(umb).iterator();
-					while (it.hasNext()) {
-						map.get(umb).remove(it.next());
-					}
-
+		Iterator<Map<Umbrella, List<SunBench>>> iter = this.umbrellaClient.keySet().iterator();
+		
+		while (iter.hasNext()) {
+			Map<Umbrella, List<SunBench>> map = iter.next();
+			map.keySet().forEach( umbrella -> {
+				if (umbrella.getPosition().equals(pos)) {
+					System.out.println("Removed");
+					// this.umbrellaClient.remove(map);
 				}
-			}
+			});
 		}
 	}
 
-	public void setShift(Employee employee, Shift shift, Date date) {
-		Map<Shift, Employee> map = new HashMap();
-		map.put(shift, employee);
-		this.employesShift.put(date, map);
+	public void setShift(Employee employee, Shift shift, Date date) {		
+		Pair<Employee, Employee> pair = null;
+		
+		Date[] dates = this.employesShift.keySet().toArray(new Date[this.employesShift.size()]);
+		
+		Calendar cal = Calendar.getInstance();
+		cal.setTime(date);
+		int turnDay = cal.get(Calendar.DAY_OF_MONTH);
+		int turnMonth = cal.get(Calendar.MONTH);
+		
+		for (int i = 0; i < dates.length; i++ ) {
+			cal.setTime(dates[i]);
+			int mapDay = cal.get(Calendar.DAY_OF_MONTH);
+			int mapMonth = cal.get(Calendar.MONTH);
+			
+			if (mapDay == turnDay && turnMonth == mapMonth) {
+				Map<Shift, Employee> shiftMap = this.employesShift.get(dates[i]);
+				shiftMap.put(shift, employee);
+			}
+		}	
+		
 	}
 
 	@Override

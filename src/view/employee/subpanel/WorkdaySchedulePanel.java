@@ -88,11 +88,11 @@ public class WorkdaySchedulePanel extends JPanel implements EmployeeListConsumer
 			Employee emp = this.employeeList[this.employeeComboBox.getSelectedIndex()];
 			int weekday = (Integer) this.weekDayComboBox.getSelectedItem();
 			int month = (Integer) this.monthDayComboBox.getSelectedItem();
-			String shift = (String) this.shiftComboBox.getSelectedItem();
+			Shift shift = this.shiftComboBox.getSelectedIndex() == 0 ? Shift.MORNING : Shift.AFTERNOON;
 			
 			Date shiftDate = new GregorianCalendar(this.currentYear, month, weekday).getTime();
 			// Azione del controller
-			this.management.setShift(emp, Shift.valueOf(shift), shiftDate);
+			this.management.setShift(emp, shift, shiftDate);
 		});
 
 		this.add(this.employeeComboBox);

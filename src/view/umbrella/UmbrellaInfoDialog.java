@@ -29,6 +29,8 @@ public class UmbrellaInfoDialog extends InfoDialog {
 	// Label clienti
 	private JLabel clientLabel;
 	private JLabel sunbenchLabel;
+	
+	private JPanel clientPanel;
 
 	/**
 	 * 
@@ -42,9 +44,11 @@ public class UmbrellaInfoDialog extends InfoDialog {
 		// Pannelli contenitori
 		JPanel parentPanel = new JPanel(new GridBagLayout());
 		JPanel mainPanel = new JPanel();
+		this.clientPanel = new JPanel();
 		
 		// BoxLayout permette di avere elementi in verticale
 		mainPanel.setLayout(new BoxLayout(mainPanel, BoxLayout.Y_AXIS));
+		this.clientPanel.setLayout(new BoxLayout(this.clientPanel, BoxLayout.Y_AXIS));
 		
 		// Label con le informazioni base dell'ombrellone
 		mainPanel.add(new JLabel("Fila: " + (position.getRow() + 1)));
@@ -57,16 +61,20 @@ public class UmbrellaInfoDialog extends InfoDialog {
 			this.clientLabel = new JLabel("Cliente: " + client.getName() + " " + client.getLastname());
 			this.sunbenchLabel = new JLabel("Numero stendini: " + booking.getCotNumber(position));
 			
-			mainPanel.add(this.clientLabel);
-			mainPanel.add(this.sunbenchLabel);
+			this.clientPanel.add(this.clientLabel);
+			this.clientPanel.add(this.sunbenchLabel);
 			
 			// Bottone per restituire oggetti
 			JButton giveBackButton = new JButton("Restituisci");
 			giveBackButton.addActionListener(e -> {
 				booking.giveBack(position);
+				this.clientPanel.setVisible(false);
 			});
 
-			mainPanel.add(giveBackButton);
+			this.clientPanel.add(giveBackButton);
+			
+			mainPanel.add(this.clientPanel);
+			
 		}
 		// Aggiungo con Constraints per centrare
 		parentPanel.add(mainPanel, new GridBagConstraints());
