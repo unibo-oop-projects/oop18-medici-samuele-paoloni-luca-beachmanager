@@ -69,39 +69,51 @@ public class BeachManagement implements BeachManagerManagement {
 
 	@Override
 	public double rentEquipment(int numUmbrellas, int numSunBench, Client client) {
-		int numBenchRemaining = numSunBench;
-		double total = 0.0;
-		for (int i = 0; i < numUmbrellas; i++) {
-			for (Map<Umbrella, List<SunBench>> map : umbrellaClient.keySet()) {
-				for (Umbrella umb : map.keySet()) {
-					if (!umb.isAlreadyOccupied()) {
-						umb.rent();
-						total += umb.getCost();
-						if (numBenchRemaining >= 4) {
-							for (int j = 0; j <= 4; j++) {
-								SunBench sunBench = new SunBench(umb.getPosition());
-								map.get(umb).add(sunBench);
-								total += sunBench.getCost();
-							}
-							numBenchRemaining -= 4;
-						} else {
-							for (int k = 0; k < numBenchRemaining; k++) {
-								SunBench sunBench = new SunBench(umb.getPosition());
-								map.get(umb).add(sunBench);
-								total += sunBench.getCost();
-							}
-							numBenchRemaining = 0;
-						}
-						this.umbrellaClient.put(map, client);
-					}
-				}
-			}
-
-		}
-		return total;
-
-	}
-
+           
+            int numBenchRemaining=numSunBench;
+            double total=0.0;
+            int umbrellaFree=0;
+            for(int i=0;i<numUmbrellas;i++){ 
+             for(Map<Umbrella,List<SunBench>> map :map.keySet()){
+               for(Umbrella umb: map.keySet()){
+                    if(!umb.isAlreadyOccupied()){
+                        umbrellaFree++;
+                 }
+               }
+             }
+            if(umbrellaFree==0){
+                return 0.0;
+            }else{
+            for(Map<Umbrella,List<SunBench>> map :map.keySet()){
+               for(Umbrella umb: map.keySet()){
+                    if(!umb.isAlreadyOccupied()){
+                       umb.rent();   
+                        total+=umb.getCost();  
+                        if(numBenchRemaining>=4){
+                            for(int j=0;j<=4;j++){
+                              SunBench sunBench=new SunBench(umb.getPosition());
+                                map.get(umb).add(sunBench);
+                                total+=sunBench.getCost();
+                                numBenchRemaining--;
+                            }     
+                        }else{ 
+                            for(int k=0;k<=numBenchRemaining;k++){
+                              SunBench sunBench=new SunBench(umb.getPosition());
+                                map.get(umb).add(sunBench);
+                                total+=sunBench.getCost();
+                            }
+                            numBenchRemaining=0;
+                        }
+                          this.map.put(map, client);
+                          
+                    }
+               }
+            }
+            }
+            }
+            return total;
+        }
+	
 	@Override
 	public void giveBack(Position pos) {
 		// TODO Auto-generated method stub
@@ -139,7 +151,16 @@ public class BeachManagement implements BeachManagerManagement {
 
 	@Override
 	public boolean isUmbrellaAlreadyRent(Position pos) {
-		return false;
+	 for(Map<Umbrella,List<SunBench>> map :map.keySet()){
+               for(Umbrella umb: map.keySet()){
+			   		if(umb.getPosition.equals(pos)){
+					
+                    if(!umb.isAlreadyOccupied()){
+					return false;
+					}else{
+					return true;
+					}
+					}
 	}
 
 }
