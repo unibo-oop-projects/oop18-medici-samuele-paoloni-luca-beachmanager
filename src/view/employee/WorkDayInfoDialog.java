@@ -38,6 +38,8 @@ public class WorkDayInfoDialog extends InfoDialog {
 
 		Date date = new GregorianCalendar(selectedYear, selectedMonth, selectedDay).getTime();
 		
+		System.out.println(date.toString());
+		
 		// Pannello centrale
 		JPanel mainPanel = new JPanel(new GridBagLayout());
 

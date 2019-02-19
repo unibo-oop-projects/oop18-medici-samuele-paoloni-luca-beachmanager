@@ -6,7 +6,7 @@ package utils;
  *
  *         Classe che rappresenta la posizione dell'attrezzatura
  */
-public class Position implements Comparable<Position> {
+public class Position {
 
 	/**
 	 * Rappresenta la fila
@@ -63,16 +63,12 @@ public class Position implements Comparable<Position> {
 		return new Integer(this.number);
 	}
 
-	@Override
-	public int compareTo(Position o) {
-		if (this.row > o.getRow()) {
-			return 1;
-		} else if (this.row < o.getRow()) {
-			return -1;
-		} else if (this.number > o.getNumber()) {
-			return 1;
-		} else if (this.number < o.getNumber()) {
-			return -1;
-		} return 0;
+	/**
+	 * Metodo per il confronto
+	 * @param pos Posizione del confronto
+	 * @return true se numero e riga sono gli stessi
+	 */
+	public boolean equals(Position pos) {
+		return this.number == pos.getNumber() && this.row == pos.getRow();
 	}
 }

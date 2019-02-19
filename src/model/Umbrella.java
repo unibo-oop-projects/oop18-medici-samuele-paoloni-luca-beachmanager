@@ -8,7 +8,7 @@ import utils.Position;
  *
  * Classe che rappresenta Ombrelloni in spiaggia
  */
-public class Umbrella implements Equipment {
+public class Umbrella implements Equipment{
 
 	
 	private Position position; 
@@ -51,8 +51,7 @@ public class Umbrella implements Equipment {
 		this.isOccupied = false;
 		
 	}
-	
-  
+ 
 
 
 }

@@ -10,6 +10,7 @@ import javax.swing.JLabel;
 import javax.swing.JPanel;
 
 import controller.BeachManagerManagement;
+import model.Client;
 import utils.Position;
 import view.InfoDialog;
 
@@ -47,12 +48,13 @@ public class UmbrellaInfoDialog extends InfoDialog {
 		
 		// Label con le informazioni base dell'ombrellone
 		mainPanel.add(new JLabel("Fila: " + (position.getRow() + 1)));
-		mainPanel.add(new JLabel("Numero della fila: " + position.getNumber()));
+		mainPanel.add(new JLabel("Numero della fila: " + (position.getNumber() + 1)));
 			
 		// Se l'ombrello è stato prenotato fornisco le informazioni del cliente
 		if (booking.isUmbrellaAlreadyRent(position)) {
 			// Label clienti
-			this.clientLabel = new JLabel("Cliente: " + booking.getUmbrellaInfo(position));
+			Client client = booking.getUmbrellaInfo(position);
+			this.clientLabel = new JLabel("Cliente: " + client.getName() + " " + client.getLastname());
 			this.sunbenchLabel = new JLabel("Numero stendini: " + booking.getCotNumber(position));
 			
 			mainPanel.add(this.clientLabel);
@@ -70,6 +72,7 @@ public class UmbrellaInfoDialog extends InfoDialog {
 		parentPanel.add(mainPanel, new GridBagConstraints());
 		this.add(parentPanel);
 	}
+	
 	
 	
 }
