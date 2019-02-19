@@ -7,6 +7,7 @@ import model.Employee;
 import utils.Pair;
 import utils.Position;
 import utils.constants.Shift;
+import view.employee.EmployeeManagementInterface;
 
 public interface BeachManagerManagement {
 	
@@ -24,4 +25,9 @@ public interface BeachManagerManagement {
 
 	public Pair<Employee, Employee> getShiftInfo(Date date);
 
+	void setEmployeeInterface(EmployeeManagementInterface epm);
+
+	void removeEmployee(Employee employee);
+	
+	void addEmployee(String name, String surname, Date birthdate);
 }

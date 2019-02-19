@@ -20,16 +20,12 @@ public class UserFactoryImpl implements UserFactory {
 	private Deque<Client> clients;
 	private Deque<Employee> employee;
 
-	private EmployeeManagementInterface empManagementInterface;
-
-	public UserFactoryImpl(EmployeeManagementInterface empManagementInterface) {
+	public UserFactoryImpl() {
 		this.simpleUsers = new LinkedList<>();
 		this.clients = new LinkedList<>();
 		this.employee = new LinkedList<>();
 
 		this.generateEmployees();
-
-		this.empManagementInterface = empManagementInterface;
 	}
 
 	@Override
@@ -84,7 +80,7 @@ public class UserFactoryImpl implements UserFactory {
 		if (this.employee.contains(employee)) {
 			this.employee.remove(employee);
 			// Aggiorno il model per interfaccia di management dei dipendenti
-			this.empManagementInterface.updateEmployeeList(this.getAllEmployes());
+			 // this.empManagementInterface.updateEmployeeList(this.getAllEmployes());
 		}
 	}
 
@@ -114,7 +110,7 @@ public class UserFactoryImpl implements UserFactory {
 	public void addEmployee(String name, String surname, Date birthdate) {
 		Employee emp = new Employee(name, surname, birthdate);
 		this.employee.add(emp);
-		this.empManagementInterface.updateEmployeeList(this.getAllEmployes());
+		// this.empManagementInterface.updateEmployeeList(this.getAllEmployes());
 	}
 
 }

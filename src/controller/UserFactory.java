@@ -7,6 +7,7 @@ import model.Client;
 import model.Employee;
 import model.Person;
 import model.SimpleUser;
+import view.employee.EmployeeManagementInterface;
 
 public interface UserFactory {
 
@@ -29,6 +30,5 @@ public interface UserFactory {
 	void removeEmployee(Employee employee);
 	
 	void addEmployee(String name, String surname, Date birthdate);
-	
-	
+		
 }

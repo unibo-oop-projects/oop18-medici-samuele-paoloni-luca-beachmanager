@@ -26,24 +26,17 @@ import view.umbrella.UmbrellaPanel;
 
 public class MainView {
 
-	// Data che rappresenta il giorno corrente
-	// private Date date = new Date(System.currentTimeMillis());
-
-	// private JLabel label = new JLabel("Today: " + date.getTime());
-
+	// Dimensioni dello schermo
 	private Dimension dimension = Toolkit.getDefaultToolkit().getScreenSize();
 
 	private final int width = dimension.width * 2 / 3;
 	private final int height = dimension.width / 2;
 
 	// Controller
-	private Booking booking = new Booking();
 	private BeachManagement beachManagement;
-
-	// Controller
 	private UserFactoryImpl userFactorImpl;
 
-	// Pannelli
+	// Pannelli principali
 	private UmbrellaPanel umbrellaPanel;
 	private final String umbrellaPanelID = "UmbrellaPanel";
 
@@ -61,20 +54,24 @@ public class MainView {
 
 	// JPanel principale
 	JPanel mainPanel = new JPanel();
+	
+	// CardLayout che mi permette di fare lo switch delle schermate
 	CardLayout cardLayout = new CardLayout();
 
+	// Barra superiore
 	JMenuBar menuBar = new JMenuBar();
 
 	public MainView() {
 		// Setto un CardLayout nel Pannello Principale
 		this.mainPanel.setLayout(this.cardLayout);
 
-		this.userFactorImpl = new UserFactoryImpl(this.emPanel);
+		this.userFactorImpl = new UserFactoryImpl();
 		this.beachManagement = new BeachManagement(this.userFactorImpl);
 
 		// Oggetti dei pannelli
 		this.umbrellaPanel = new UmbrellaPanel(this.beachManagement);
 		this.emPanel = new EmployeeManagementPanel(this.beachManagement, this.userFactorImpl);
+		this.beachManagement.setEmployeeInterface(this.emPanel);
 		this.workDayPanel = new WorkDayPanel(this.beachManagement);
 		this.equipmentPanel = new EquipmentPaymentPanel(this.beachManagement);
 

@@ -7,7 +7,7 @@ import javax.swing.JButton;
 import javax.swing.JComboBox;
 import javax.swing.JPanel;
 
-import controller.UserFactory;
+import controller.BeachManagement;
 import model.Employee;
 
 /**
@@ -35,7 +35,7 @@ public class RemoveEmployeePanel extends JPanel implements EmployeeListConsumer 
 	 * @param employeeList Lista iniziale dei dipendenti
 	 * @param userFactory  Controller per la gestione dei dipendenti
 	 */
-	public RemoveEmployeePanel(Employee[] employeeList, UserFactory userFactory) {
+	public RemoveEmployeePanel(Employee[] employeeList, BeachManagement management) {
 		super();
 
 		// GridBagLayout per centrare i componenti
@@ -47,8 +47,9 @@ public class RemoveEmployeePanel extends JPanel implements EmployeeListConsumer 
 		this.updateView();
 
 		JButton fireEmployee = new JButton("Licenzia");
+		
 		fireEmployee.addActionListener(e -> {
-			userFactory.removeEmployee(this.employeesList[this.employeeComboBox.getSelectedIndex()]);
+			management.removeEmployee(this.employeesList[this.employeeComboBox.getSelectedIndex()]);
 		});
 
 		this.add(this.employeeComboBox);

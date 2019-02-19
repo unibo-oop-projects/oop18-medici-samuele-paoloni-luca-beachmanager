@@ -54,7 +54,10 @@ public class EmployeeManagementPanel extends JPanel implements EmployeeManagemen
 
 	// Pannelli per la gestione
 	private EmployeesListPanel listPanel; // Pannello lista dei dipendenti
-	private final String listPanelID = "listPanel";
+	private final String listPanelID = "EmployeesListPanel";
+
+	// Represents Scroll List
+	private JScrollPane scrollPane;
 
 	private AddEmployeePanel addEmpPanel; // Pannello Aggiunta dei dipendenti
 	private final String addEmpPanelID = "AddEmployeePanel";
@@ -83,20 +86,20 @@ public class EmployeeManagementPanel extends JPanel implements EmployeeManagemen
 
 		// Istanze dei pannelli
 		this.listPanel = new EmployeesListPanel(this.employeeList);
-		this.removeEmpPanel = new RemoveEmployeePanel(this.employeeList, this.userFactory);
-		this.addEmpPanel = new AddEmployeePanel(this.userFactory);
+		this.removeEmpPanel = new RemoveEmployeePanel(this.employeeList, this.management);
+		this.addEmpPanel = new AddEmployeePanel(this.management);
 		this.workdayPanel = new WorkdaySchedulePanel(this.employeeList, this.management);
 
 		// Aggiungo uno scroll pane per ottenere lo scroll all'interno della lista dei
 		// dipendenti
-		JScrollPane scrollPane = new JScrollPane(this.listPanel, JScrollPane.VERTICAL_SCROLLBAR_AS_NEEDED,
+		this.scrollPane = new JScrollPane(this.listPanel, JScrollPane.VERTICAL_SCROLLBAR_AS_NEEDED,
 				JScrollPane.HORIZONTAL_SCROLLBAR_NEVER);
-		scrollPane.setPreferredSize(new Dimension(this.dimension.width / 2, 200));
+		this.scrollPane.setPreferredSize(new Dimension(this.dimension.width / 2, 200));
 
 		// Costruisco il pannello dei bottoni
 		JPanel buttonPanel = this.buildButtonPanel();
 
-		this.cardPanel.add(this.listPanelID, scrollPane);
+		this.cardPanel.add(this.listPanelID, this.scrollPane);
 		this.cardPanel.add(this.addEmpPanelID, this.addEmpPanel);
 		this.cardPanel.add(this.removeEmpPanelID, this.removeEmpPanel);
 		this.cardPanel.add(this.workdayPanelID, this.workdayPanel);
@@ -161,7 +164,7 @@ public class EmployeeManagementPanel extends JPanel implements EmployeeManagemen
 	 * Mostra pannello per la lista dei dipendenti
 	 */
 	private void showListPanel() {
-		if (!this.listPanel.isVisible()) {
+		if (!this.scrollPane.isVisible()) {
 			this.cardLayout.show(this.cardPanel, this.listPanelID);
 		}
 	}

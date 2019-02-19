@@ -13,6 +13,7 @@ import model.Umbrella;
 import utils.Pair;
 import utils.Position;
 import utils.constants.Shift;
+import view.employee.EmployeeManagementInterface;
 
 public class BeachManagement implements BeachManagerManagement {
 
@@ -23,6 +24,8 @@ public class BeachManagement implements BeachManagerManagement {
 	Map<Map<Shift, Employee>, Date> employesShift;
 
 	private UserFactory userFactory;
+	
+	private EmployeeManagementInterface emi;
 
 	public BeachManagement(UserFactory userFactory) {
 		this.umbrellaClient = new TreeMap<>();
@@ -153,16 +156,36 @@ public class BeachManagement implements BeachManagerManagement {
 
 	@Override
 	public boolean isUmbrellaAlreadyRent(Position pos) {
-	 for(Map<Umbrella,List<SunBench>> map :map.keySet()){
-               for(Umbrella umb: map.keySet()){
-			   		if(umb.getPosition().equals(pos)){
-					
-                    if(!umb.isAlreadyOccupied()){
-					return false;
-					}else{
-					return true;
+		for (Map<Umbrella, List<SunBench>> map : this.umbrellaClient.keySet()) {
+			for (Umbrella umb : map.keySet()) {
+				if (umb.getPosition().equals(pos)) {
+
+					if (!umb.isAlreadyOccupied()) {
+						return false;
+					} else {
+						return true;
 					}
-					}
+				}
+			}
+		}
+		return false;
+	}
+
+	@Override
+	public void setEmployeeInterface(EmployeeManagementInterface emi) {
+		this.emi = emi;
+	}
+
+	@Override
+	public void removeEmployee(Employee employee) {
+		this.userFactory.removeEmployee(employee);
+		this.emi.updateEmployeeList(this.userFactory.getAllEmployes());		
+	}
+
+	@Override
+	public void addEmployee(String name, String surname, Date birthdate) {
+		this.userFactory.addEmployee(name, surname, birthdate);
+		this.emi.updateEmployeeList(this.userFactory.getAllEmployes());
 	}
 
 }

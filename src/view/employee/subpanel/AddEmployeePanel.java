@@ -13,7 +13,7 @@ import javax.swing.JTextField;
 import javax.swing.event.DocumentEvent;
 import javax.swing.event.DocumentListener;
 
-import controller.UserFactory;
+import controller.BeachManagement;
 import model.Employee;
 
 /**
@@ -51,9 +51,9 @@ public class AddEmployeePanel extends JPanel {
 
 	/**
 	 * Pannello per l'aggiunta dei dipendenti
-	 * @param userFactory controller per la gestione dei dipendenti
+	 * @param management controller per la gestione dei dipendenti
 	 */
-	public AddEmployeePanel(UserFactory userFactory) {
+	public AddEmployeePanel(BeachManagement management) {
 		super(true);
 		this.setLayout(new BoxLayout(this, BoxLayout.Y_AXIS));
 
@@ -70,7 +70,7 @@ public class AddEmployeePanel extends JPanel {
 			Date birthdate = new GregorianCalendar(this.birthYear, this.birthMonth - 1, this.birthDay).getTime();
 			new Employee(this.employeeName, this.employeeSurname, birthdate).toString();
 
-			userFactory.addEmployee(this.employeeName, this.employeeSurname, birthdate);
+			management.addEmployee(this.employeeName, this.employeeSurname, birthdate);
 
 			this.clearAllInputs();
 
