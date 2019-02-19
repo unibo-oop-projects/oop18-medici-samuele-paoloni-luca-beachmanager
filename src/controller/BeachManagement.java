@@ -188,5 +188,88 @@ public class BeachManagement implements BeachManagerManagement {
 		this.userFactory.addEmployee(name, surname, birthdate);
 		this.emi.updateEmployeeList(this.userFactory.getAllEmployes());
 	}
+	private void populateMaps() {
+		String[] names = { "Alessandro", "Giovanni", "Roberto", "Maria Chiara", "Norberto", "Vittoria" };
+		String[] surnames = { "Rossi", "Bianchi", "Verdi", "Medici", "Paoloni", "Ciriello" };
 
+		Random r = new Random();
+
+
+		this.populateUmbrellaClientMap(names, surnames, r);
+		this.populateShiftClientMap(names, surnames, r);
+
+	}
+	
+	private void populateShiftClientMap(String[] names, String[] surnames, Random r) {
+
+		int birthDay = r.nextInt(32) + 1;
+		int birthMonth = r.nextInt(12) + 1;
+		int birthYear = r.nextInt(30 + 1) + 1970;
+
+		Date birthdate = new GregorianCalendar(birthYear, birthMonth, birthDay).getTime();
+		
+		Employee[] employeeList = this.userFactory.getAllEmployes();
+		
+		Calendar cal = new GregorianCalendar();
+		
+		for (int i = 0; i < 50; i++ ) {
+			Date date = cal.getTime();
+			Map<Shift, Employee> shiftMap = new HashMap<Shift, Employee>();
+			shiftMap.put(Shift.MORNING, employeeList[r.nextInt(employeeList.length)]);
+			shiftMap.put(Shift.AFTERNOON, employeeList[r.nextInt(employeeList.length)]);
+			this.employesShift.put(shiftMap, date);
+			cal.add(Calendar.DAY_OF_MONTH, 1);
+		}
+	}
+
+
+	private void populateUmbrellaClientMap(String[] names, String[] surnames, Random r) {
+		for (int i = 0; i < 6; i++) {
+			for (int j = 0; j < 8; j++) {
+				int prob = r.nextInt(2);
+				if (prob == 1) {
+					int row = i;
+					int col = j;
+
+					Map<Umbrella, List<SunBench>> umbrellaMap = new HashMap<Umbrella, List<SunBench>>();
+
+					List<SunBench> list = new ArrayList<SunBench>();
+					int numSunBench = r.nextInt(4 + 1);
+
+					IntStream.range(0, numSunBench).forEach(e -> {
+						list.add(this.generateSunBench(row, col));
+					});
+
+					umbrellaMap.put(this.generateUmbrella(i, j), list);
+					this.umbrellaClient.put(umbrellaMap, this.generateClient(names, surnames, r));
+				}
+			}
+		}
+	}
+
+	private SunBench generateSunBench(int i, int j) {
+		return new SunBench(new Position(i, j));
+	}
+
+	private Umbrella generateUmbrella(int i, int j) {
+		Umbrella umb = new Umbrella(new Position(i, j));
+		umb.rent();
+		return umb;
+	}
+
+	private ClientImpl generateClient(String[] names, String[] surnames, Random r) {
+		String name = names[r.nextInt(names.length)];
+		String surname = surnames[r.nextInt(surnames.length)];
+
+		int birthDay = r.nextInt(32) + 1;
+		int birthMonth = r.nextInt(12) + 1;
+		int birthYear = r.nextInt(30 + 1) + 1970;
+
+		Date birthdate = new GregorianCalendar(birthYear, birthMonth, birthDay).getTime();
+		return new ClientImpl(name, surname, birthdate, new Date());
+
+	}
 }
+
+
+
