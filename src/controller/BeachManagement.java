@@ -1,12 +1,19 @@
 package controller;
 
+import java.util.ArrayList;
+import java.util.Calendar;
 import java.util.Date;
+import java.util.GregorianCalendar;
+import java.util.HashMap;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
+import java.util.Random;
 import java.util.TreeMap;
+import java.util.stream.IntStream;
 
 import model.Client;
+import model.ClientImpl;
 import model.Employee;
 import model.SunBench;
 import model.Umbrella;
@@ -19,26 +26,20 @@ public class BeachManagement implements BeachManagerManagement {
 
 	Map<Map<Umbrella, List<SunBench>>, Client> umbrellaClient;
 
-	Map<Map<Shift, Employee>, Date> employesShift;
+	Map<Date, Map<Shift, Employee>> employesShift;
 
 	private UserFactory userFactory;
-	
+
 	private EmployeeManagementInterface emi;
 
 	public BeachManagement(UserFactory userFactory) {
-		this.umbrellaClient = new TreeMap<>();
-		this.employesShift = new TreeMap<>();
-		this.employesPair = new TreeMap<>();
+		this.umbrellaClient = new HashMap<>();
+		this.employesShift = new HashMap<>();
 		this.userFactory = userFactory;
+		
+		this.populateMaps();
 	}
 
-	public Map<Map<Umbrella, List<SunBench>>, Client> getMapUmbCl() {
-		return this.umbrellaClient;
-	}
-
-	public Map<Map<Shift, Employee>, Date> getMapTurnoDipendente() {
-		return this.employesShift;
-	}
 
 	@Override
 	public Client getUmbrellaInfo(Position pos) {
@@ -132,20 +133,35 @@ public class BeachManagement implements BeachManagerManagement {
 	}
 
 	public void setShift(Employee employee, Shift shift, Date date) {
-		Map<Shift, Employee> map = new TreeMap();
+		Map<Shift, Employee> map = new HashMap();
 		map.put(shift, employee);
-		this.employesShift.put(map, date);
+		this.employesShift.put(date, map);
 	}
 
 	@Override
 	public Pair<Employee, Employee> getShiftInfo(Date date) {
 		// TODO Auto-generated method stub
-		for (Pair<Employee, Employee> pair : employesPair.keySet()) {
-			if (employesPair.get(pair).equals(date)) {
-				return pair;
+		Pair<Employee, Employee> pair = null;
+		
+		Date[] dates = this.employesShift.keySet().toArray(new Date[this.employesShift.size()]);
+		
+		Calendar cal = Calendar.getInstance();
+		cal.setTime(date);
+		int turnDay = cal.get(Calendar.DAY_OF_MONTH);
+		int turnMonth = cal.get(Calendar.MONTH);
+		
+		for (int i = 0; i < dates.length; i++ ) {
+			cal.setTime(dates[i]);
+			int mapDay = cal.get(Calendar.DAY_OF_MONTH);
+			int mapMonth = cal.get(Calendar.MONTH);
+			
+			if (mapDay == turnDay && turnMonth == mapMonth) {
+				Map<Shift, Employee> shiftMap = this.employesShift.get(dates[i]);
+				pair = new Pair<Employee, Employee>(shiftMap.get(Shift.MORNING), shiftMap.get(Shift.AFTERNOON));
 			}
 		}
-		return null;
+		
+		return pair;
 	}
 
 	@Override
@@ -173,14 +189,14 @@ public class BeachManagement implements BeachManagerManagement {
 	@Override
 	public void removeEmployee(Employee employee) {
 		this.userFactory.removeEmployee(employee);
-		this.emi.updateEmployeeList(this.userFactory.getAllEmployes());		
-		 for(Map<Shift,Employee> map:this.mapTurnoDip.keySet()){
-                    if(map.containsValue(employee)){
-                        this.mapTurnoDip.remove(this.mapTurnoDip.get(map));
-                        map.clear();
-                    }
-                    
-                }
+		this.emi.updateEmployeeList(this.userFactory.getAllEmployes());
+		for (Map<Shift, Employee> map : this.employesShift.values()) {
+			if (map.containsValue(employee)) {
+				this.employesShift.remove(this.employesShift.get(map));
+				map.clear();
+			}
+
+		}
 	}
 
 	@Override
@@ -188,18 +204,18 @@ public class BeachManagement implements BeachManagerManagement {
 		this.userFactory.addEmployee(name, surname, birthdate);
 		this.emi.updateEmployeeList(this.userFactory.getAllEmployes());
 	}
+
 	private void populateMaps() {
 		String[] names = { "Alessandro", "Giovanni", "Roberto", "Maria Chiara", "Norberto", "Vittoria" };
 		String[] surnames = { "Rossi", "Bianchi", "Verdi", "Medici", "Paoloni", "Ciriello" };
 
 		Random r = new Random();
 
-
 		this.populateUmbrellaClientMap(names, surnames, r);
 		this.populateShiftClientMap(names, surnames, r);
 
 	}
-	
+
 	private void populateShiftClientMap(String[] names, String[] surnames, Random r) {
 
 		int birthDay = r.nextInt(32) + 1;
@@ -207,21 +223,22 @@ public class BeachManagement implements BeachManagerManagement {
 		int birthYear = r.nextInt(30 + 1) + 1970;
 
 		Date birthdate = new GregorianCalendar(birthYear, birthMonth, birthDay).getTime();
-		
+
 		Employee[] employeeList = this.userFactory.getAllEmployes();
-		
+
 		Calendar cal = new GregorianCalendar();
-		
-		for (int i = 0; i < 50; i++ ) {
+
+		for (int i = 0; i < 50; i++) {
 			Date date = cal.getTime();
-			Map<Shift, Employee> shiftMap = new HashMap<Shift, Employee>();
+			Map<Shift, Employee> shiftMap = new TreeMap<Shift, Employee>();
+			
 			shiftMap.put(Shift.MORNING, employeeList[r.nextInt(employeeList.length)]);
 			shiftMap.put(Shift.AFTERNOON, employeeList[r.nextInt(employeeList.length)]);
-			this.employesShift.put(shiftMap, date);
+			
+			this.employesShift.put(date, shiftMap);
 			cal.add(Calendar.DAY_OF_MONTH, 1);
 		}
 	}
-
 
 	private void populateUmbrellaClientMap(String[] names, String[] surnames, Random r) {
 		for (int i = 0; i < 6; i++) {
@@ -270,6 +287,3 @@ public class BeachManagement implements BeachManagerManagement {
 
 	}
 }
-
-
-
