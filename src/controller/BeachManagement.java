@@ -106,7 +106,7 @@ public class BeachManagement implements BeachManagerManagement {
 								}
 								numBenchRemaining = 0;
 							}
-							this.map.put(map, client);
+							this.umbrellaClient.put(map, client);
 
 						}
 					}
