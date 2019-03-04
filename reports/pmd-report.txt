@@ -1,0 +1,430 @@
+src/controller/BeachManagement.java:28:	Use explicit scoping instead of the default package private level
+src/controller/BeachManagement.java:30:	Use explicit scoping instead of the default package private level
+src/controller/BeachManagement.java:32:	Private field 'userFactory' could be made final; it is only initialized in the declaration or constructor.
+src/controller/BeachManagement.java:36:	Parameter 'userFactory' is not assigned and could be declared final
+src/controller/BeachManagement.java:45:	Parameter 'pos' is not assigned and could be declared final
+src/controller/BeachManagement.java:47:	Local variable 'entry' could be declared final
+src/controller/BeachManagement.java:48:	Local variable 'umbrellaEntry' could be declared final
+src/controller/BeachManagement.java:58:	Parameter 'pos' is not assigned and could be declared final
+src/controller/BeachManagement.java:59:	Local variable 'map' could be declared final
+src/controller/BeachManagement.java:60:	Local variable 'umb' could be declared final
+src/controller/BeachManagement.java:70:	Parameter 'client' is not assigned and could be declared final
+src/controller/BeachManagement.java:74:	Local variable 'entry' could be declared final
+src/controller/BeachManagement.java:75:	Local variable 'umbrellaEntry' could be declared final
+src/controller/BeachManagement.java:85:	Local variable 'entry' could be declared final
+src/controller/BeachManagement.java:86:	Local variable 'umbrellaEntry' could be declared final
+src/controller/BeachManagement.java:87:	Local variable 'umbrella' could be declared final
+src/controller/BeachManagement.java:91:	Local variable 'sunBench' could be declared final
+src/controller/BeachManagement.java:108:	Parameter 'pos' is not assigned and could be declared final
+src/controller/BeachManagement.java:110:	Local variable 'it' could be declared final
+src/controller/BeachManagement.java:113:	Local variable 'entry' could be declared final
+src/controller/BeachManagement.java:114:	Local variable 'map' could be declared final
+src/controller/BeachManagement.java:115:	Local variable 'mapIterator' could be declared final
+src/controller/BeachManagement.java:118:	Local variable 'umbrellaPos' could be declared final
+src/controller/BeachManagement.java:126:	Parameter 'date' is not assigned and could be declared final
+src/controller/BeachManagement.java:126:	Parameter 'employee' is not assigned and could be declared final
+src/controller/BeachManagement.java:126:	Parameter 'shift' is not assigned and could be declared final
+src/controller/BeachManagement.java:127:	Local variable 'dates' could be declared final
+src/controller/BeachManagement.java:129:	Local variable 'cal' could be declared final
+src/controller/BeachManagement.java:131:	Local variable 'turnDay' could be declared final
+src/controller/BeachManagement.java:132:	Local variable 'turnMonth' could be declared final
+src/controller/BeachManagement.java:136:	Local variable 'mapDay' could be declared final
+src/controller/BeachManagement.java:137:	Local variable 'mapMonth' could be declared final
+src/controller/BeachManagement.java:140:	Local variable 'shiftMap' could be declared final
+src/controller/BeachManagement.java:148:	Parameter 'date' is not assigned and could be declared final
+src/controller/BeachManagement.java:152:	Local variable 'dates' could be declared final
+src/controller/BeachManagement.java:154:	Local variable 'cal' could be declared final
+src/controller/BeachManagement.java:156:	Local variable 'turnDay' could be declared final
+src/controller/BeachManagement.java:157:	Local variable 'turnMonth' could be declared final
+src/controller/BeachManagement.java:161:	Local variable 'mapDay' could be declared final
+src/controller/BeachManagement.java:162:	Local variable 'mapMonth' could be declared final
+src/controller/BeachManagement.java:165:	Local variable 'shiftMap' could be declared final
+src/controller/BeachManagement.java:174:	Parameter 'pos' is not assigned and could be declared final
+src/controller/BeachManagement.java:175:	Local variable 'map' could be declared final
+src/controller/BeachManagement.java:176:	Local variable 'umb' could be declared final
+src/controller/BeachManagement.java:179:	Avoid unnecessary if..then..else statements when returning booleans
+src/controller/BeachManagement.java:191:	Parameter 'emi' is not assigned and could be declared final
+src/controller/BeachManagement.java:196:	Parameter 'employee' is not assigned and could be declared final
+src/controller/BeachManagement.java:199:	Local variable 'map' could be declared final
+src/controller/BeachManagement.java:209:	Parameter 'birthdate' is not assigned and could be declared final
+src/controller/BeachManagement.java:209:	Parameter 'name' is not assigned and could be declared final
+src/controller/BeachManagement.java:209:	Parameter 'surname' is not assigned and could be declared final
+src/controller/BeachManagement.java:215:	Local variable 'names' could be declared final
+src/controller/BeachManagement.java:216:	Local variable 'surnames' could be declared final
+src/controller/BeachManagement.java:218:	Local variable 'r' could be declared final
+src/controller/BeachManagement.java:225:	Avoid unused method parameters such as 'names'.
+src/controller/BeachManagement.java:225:	Avoid unused method parameters such as 'surnames'.
+src/controller/BeachManagement.java:225:	Parameter 'names' is not assigned and could be declared final
+src/controller/BeachManagement.java:225:	Parameter 'r' is not assigned and could be declared final
+src/controller/BeachManagement.java:225:	Parameter 'surnames' is not assigned and could be declared final
+src/controller/BeachManagement.java:227:	Local variable 'birthDay' could be declared final
+src/controller/BeachManagement.java:228:	Local variable 'birthMonth' could be declared final
+src/controller/BeachManagement.java:229:	Local variable 'birthYear' could be declared final
+src/controller/BeachManagement.java:231:	Avoid unused local variables such as 'birthdate'.
+src/controller/BeachManagement.java:231:	Local variable 'birthdate' could be declared final
+src/controller/BeachManagement.java:233:	Local variable 'employeeList' could be declared final
+src/controller/BeachManagement.java:235:	Local variable 'cal' could be declared final
+src/controller/BeachManagement.java:238:	Local variable 'date' could be declared final
+src/controller/BeachManagement.java:239:	Local variable 'shiftMap' could be declared final
+src/controller/BeachManagement.java:250:	Parameter 'names' is not assigned and could be declared final
+src/controller/BeachManagement.java:250:	Parameter 'r' is not assigned and could be declared final
+src/controller/BeachManagement.java:250:	Parameter 'surnames' is not assigned and could be declared final
+src/controller/BeachManagement.java:253:	Local variable 'prob' could be declared final
+src/controller/BeachManagement.java:256:	Local variable 'row' could be declared final
+src/controller/BeachManagement.java:257:	Local variable 'col' could be declared final
+src/controller/BeachManagement.java:259:	Local variable 'umbrellaMap' could be declared final
+src/controller/BeachManagement.java:261:	Local variable 'list' could be declared final
+src/controller/BeachManagement.java:262:	Local variable 'numSunBench' could be declared final
+src/controller/BeachManagement.java:271:	Local variable 'row' could be declared final
+src/controller/BeachManagement.java:272:	Local variable 'col' could be declared final
+src/controller/BeachManagement.java:274:	Local variable 'umbrellaMap' could be declared final
+src/controller/BeachManagement.java:276:	Local variable 'list' could be declared final
+src/controller/BeachManagement.java:284:	Parameter 'i' is not assigned and could be declared final
+src/controller/BeachManagement.java:284:	Parameter 'j' is not assigned and could be declared final
+src/controller/BeachManagement.java:288:	Parameter 'i' is not assigned and could be declared final
+src/controller/BeachManagement.java:288:	Parameter 'j' is not assigned and could be declared final
+src/controller/BeachManagement.java:288:	Parameter 'rent' is not assigned and could be declared final
+src/controller/BeachManagement.java:289:	Local variable 'umb' could be declared final
+src/controller/BeachManagement.java:296:	Parameter 'names' is not assigned and could be declared final
+src/controller/BeachManagement.java:296:	Parameter 'r' is not assigned and could be declared final
+src/controller/BeachManagement.java:296:	Parameter 'surnames' is not assigned and could be declared final
+src/controller/BeachManagement.java:297:	Local variable 'name' could be declared final
+src/controller/BeachManagement.java:298:	Local variable 'surname' could be declared final
+src/controller/BeachManagement.java:300:	Local variable 'birthDay' could be declared final
+src/controller/BeachManagement.java:301:	Local variable 'birthMonth' could be declared final
+src/controller/BeachManagement.java:302:	Local variable 'birthYear' could be declared final
+src/controller/BeachManagement.java:304:	Local variable 'birthdate' could be declared final
+src/controller/BeachManagerManagement.java:14:	Unnecessary modifier 'public' on method 'getUmbrellaInfo': the method is declared in an interface type
+src/controller/BeachManagerManagement.java:16:	Unnecessary modifier 'public' on method 'isUmbrellaAlreadyRent': the method is declared in an interface type
+src/controller/BeachManagerManagement.java:18:	Unnecessary modifier 'public' on method 'getCotNumber': the method is declared in an interface type
+src/controller/BeachManagerManagement.java:20:	Unnecessary modifier 'public' on method 'rentEquipment': the method is declared in an interface type
+src/controller/BeachManagerManagement.java:22:	Unnecessary modifier 'public' on method 'giveBack': the method is declared in an interface type
+src/controller/BeachManagerManagement.java:24:	Unnecessary modifier 'public' on method 'setShift': the method is declared in an interface type
+src/controller/BeachManagerManagement.java:26:	Unnecessary modifier 'public' on method 'getShiftInfo': the method is declared in an interface type
+src/controller/Booking.java:10:	Private field 'equipments' could be made final; it is only initialized in the declaration or constructor.
+src/controller/Booking.java:22:	Parameter 'equipment' is not assigned and could be declared final
+src/controller/Booking.java:28:	Parameter 'equipment' is not assigned and could be declared final
+src/controller/UserFactory.java:10:	Avoid unused imports such as 'view.employee.EmployeeManagementInterface'
+src/controller/UserFactoryImpl.java:15:	Avoid unused imports such as 'view.employee.EmployeeManagementInterface'
+src/controller/UserFactoryImpl.java:19:	Private field 'simpleUsers' could be made final; it is only initialized in the declaration or constructor.
+src/controller/UserFactoryImpl.java:20:	Private field 'clients' could be made final; it is only initialized in the declaration or constructor.
+src/controller/UserFactoryImpl.java:21:	Private field 'employee' could be made final; it is only initialized in the declaration or constructor.
+src/controller/UserFactoryImpl.java:32:	Parameter 'birthDate' is not assigned and could be declared final
+src/controller/UserFactoryImpl.java:32:	Parameter 'lastName' is not assigned and could be declared final
+src/controller/UserFactoryImpl.java:32:	Parameter 'name' is not assigned and could be declared final
+src/controller/UserFactoryImpl.java:38:	Parameter 'birthDate' is not assigned and could be declared final
+src/controller/UserFactoryImpl.java:38:	Parameter 'id' is not assigned and could be declared final
+src/controller/UserFactoryImpl.java:38:	Parameter 'lastName' is not assigned and could be declared final
+src/controller/UserFactoryImpl.java:38:	Parameter 'name' is not assigned and could be declared final
+src/controller/UserFactoryImpl.java:38:	Parameter 'registrationDate' is not assigned and could be declared final
+src/controller/UserFactoryImpl.java:44:	Parameter 'birthDate' is not assigned and could be declared final
+src/controller/UserFactoryImpl.java:44:	Parameter 'lastName' is not assigned and could be declared final
+src/controller/UserFactoryImpl.java:44:	Parameter 'name' is not assigned and could be declared final
+src/controller/UserFactoryImpl.java:65:	Parameter 'person' is not assigned and could be declared final
+src/controller/UserFactoryImpl.java:72:	Parameter 'client' is not assigned and could be declared final
+src/controller/UserFactoryImpl.java:79:	Parameter 'employee' is not assigned and could be declared final
+src/controller/UserFactoryImpl.java:91:	Local variable 'names' could be declared final
+src/controller/UserFactoryImpl.java:92:	Local variable 'surnames' could be declared final
+src/controller/UserFactoryImpl.java:95:	Local variable 'r' could be declared final
+src/controller/UserFactoryImpl.java:96:	Local variable 'name' could be declared final
+src/controller/UserFactoryImpl.java:97:	Local variable 'surname' could be declared final
+src/controller/UserFactoryImpl.java:98:	Local variable 'birthDay' could be declared final
+src/controller/UserFactoryImpl.java:99:	Local variable 'birthMonth' could be declared final
+src/controller/UserFactoryImpl.java:100:	Local variable 'birthYear' could be declared final
+src/controller/UserFactoryImpl.java:102:	Local variable 'birthdate' could be declared final
+src/controller/UserFactoryImpl.java:110:	Parameter 'birthdate' is not assigned and could be declared final
+src/controller/UserFactoryImpl.java:110:	Parameter 'name' is not assigned and could be declared final
+src/controller/UserFactoryImpl.java:110:	Parameter 'surname' is not assigned and could be declared final
+src/controller/UserFactoryImpl.java:111:	Local variable 'emp' could be declared final
+src/controller/WorkingScheduleImpl.java:2:	Avoid unused imports such as 'java'
+src/controller/WorkingScheduleImpl.java:3:	Avoid duplicate imports such as 'java.util.Map'
+src/controller/WorkingScheduleImpl.java:11:	Use explicit scoping instead of the default package private level
+src/controller/WorkingScheduleImpl.java:13:	Parameter 'map' is not assigned and could be declared final
+src/main/Main.java:13:	All methods are static.  Consider using a utility class instead. Alternatively, you could add a private constructor or make the class abstract to silence this warning.
+src/main/Main.java:15:	Parameter 'args' is not assigned and could be declared final
+src/main/Main.java:18:	Local variable 'info' could be declared final
+src/main/Main.java:25:	Avoid empty catch blocks
+src/main/Main.java:27:	Avoid empty catch blocks
+src/main/Main.java:29:	Avoid empty catch blocks
+src/main/Main.java:31:	Avoid empty catch blocks
+src/main/Main.java:34:	Local variable 'ls' could be declared final
+src/model/ClientImpl.java:8:	Private field 'registrationDate' could be made final; it is only initialized in the declaration or constructor.
+src/model/Employee.java:18:	Parameter 'birthday' is not assigned and could be declared final
+src/model/Employee.java:18:	Parameter 'name' is not assigned and could be declared final
+src/model/Employee.java:18:	Parameter 'surname' is not assigned and could be declared final
+src/model/Employee.java:38:	Parameter 'name' is not assigned and could be declared final
+src/model/Employee.java:53:	Parameter 'surname' is not assigned and could be declared final
+src/model/Employee.java:65:	Parameter 'birthday' is not assigned and could be declared final
+src/model/SimpleUser.java:7:	Private field 'name' could be made final; it is only initialized in the declaration or constructor.
+src/model/SimpleUser.java:8:	Private field 'lastName' could be made final; it is only initialized in the declaration or constructor.
+src/model/SimpleUser.java:9:	Private field 'birth' could be made final; it is only initialized in the declaration or constructor.
+src/model/SunBench.java:13:	This final field could be made static
+src/model/SunBench.java:15:	Private field 'position' could be made final; it is only initialized in the declaration or constructor.
+src/model/SunBench.java:22:	Parameter 'position' is not assigned and could be declared final
+src/model/SunBench.java:38:	Avoid instantiating Boolean objects; reference Boolean.TRUE or Boolean.FALSE or call Boolean.valueOf() instead.
+src/model/Umbrella.java:14:	Private field 'position' could be made final; it is only initialized in the declaration or constructor.
+src/model/Umbrella.java:15:	This final field could be made static
+src/model/Umbrella.java:23:	Parameter 'position' is not assigned and could be declared final
+src/model/Umbrella.java:40:	Avoid instantiating Boolean objects; reference Boolean.TRUE or Boolean.FALSE or call Boolean.valueOf() instead.
+src/model/equipment/Umbrella.java:14:	Private field 'position' could be made final; it is only initialized in the declaration or constructor.
+src/model/equipment/Umbrella.java:15:	Private field 'cost' could be made final; it is only initialized in the declaration or constructor.
+src/model/equipment/Umbrella.java:23:	Parameter 'cost' is not assigned and could be declared final
+src/model/equipment/Umbrella.java:23:	Parameter 'position' is not assigned and could be declared final
+src/model/equipment/Umbrella.java:42:	Avoid instantiating Boolean objects; reference Boolean.TRUE or Boolean.FALSE or call Boolean.valueOf() instead.
+src/utils/Pair.java:10:	Generics names should be a one letter long and upper case.
+src/utils/Pair.java:10:	Generics names should be a one letter long and upper case.
+src/utils/Pair.java:20:	Parameter 'first' is not assigned and could be declared final
+src/utils/Pair.java:20:	Parameter 'second' is not assigned and could be declared final
+src/utils/Pair.java:31:	Parameter 'first' is not assigned and could be declared final
+src/utils/Pair.java:37:	Parameter 'second' is not assigned and could be declared final
+src/utils/Position.java:14:	Private field 'row' could be made final; it is only initialized in the declaration or constructor.
+src/utils/Position.java:19:	Private field 'number' could be made final; it is only initialized in the declaration or constructor.
+src/utils/Position.java:38:	Parameter 'position' is not assigned and could be declared final
+src/utils/Position.java:55:	Avoid instantiating Integer objects. Call Integer.valueOf() instead.
+src/utils/Position.java:63:	Avoid instantiating Integer objects. Call Integer.valueOf() instead.
+src/utils/Position.java:71:	Parameter 'pos' is not assigned and could be declared final
+src/utils/constants/Shift.java:9:	Parameter 'shift' is not assigned and could be declared final
+src/utils/constants/Workmonth.java:18:	Parameter 'month' is not assigned and could be declared final
+src/view/ErrorInfoDialog.java:22:	Parameter 'parent' is not assigned and could be declared final
+src/view/ErrorInfoDialog.java:22:	Parameter 'textToShow' is not assigned and could be declared final
+src/view/ErrorInfoDialog.java:25:	Local variable 'mainPanel' could be declared final
+src/view/InfoDialog.java:28:	Private field 'dimension' could be made final; it is only initialized in the declaration or constructor.
+src/view/InfoDialog.java:34:	Parameter 'parent' is not assigned and could be declared final
+src/view/InfoDialog.java:38:	Local variable 'width' could be declared final
+src/view/InfoDialog.java:39:	Local variable 'height' could be declared final
+src/view/InfoDialog.java:50:	Parameter 'isVisibile' is not assigned and could be declared final
+src/view/InfoDialog.java:58:	Local variable 'rootPane' could be declared final
+src/view/InfoDialog.java:59:	Local variable 'stroke' could be declared final
+src/view/InfoDialog.java:61:	Local variable 'inputMap' could be declared final
+src/view/InfoDialog.java:65:	Parameter 'actionEvent' is not assigned and could be declared final
+src/view/LoadingScreen.java:22:	Private field 'mainView' could be made final; it is only initialized in the declaration or constructor.
+src/view/LoadingScreen.java:25:	Private field 'dimension' could be made final; it is only initialized in the declaration or constructor.
+src/view/LoadingScreen.java:28:	This final field could be made static
+src/view/LoadingScreen.java:29:	This final field could be made static
+src/view/LoadingScreen.java:40:	Parameter 'e' is not assigned and could be declared final
+src/view/LoadingScreen.java:59:	Local variable 'imageIcon' could be declared final
+src/view/LoadingScreen.java:61:	Local variable 'mainPanel' could be declared final
+src/view/LoadingScreen.java:63:	Parameter 'g' is not assigned and could be declared final
+src/view/LoadingScreen.java:70:	Consider simply returning the value vs storing it in local variable 'mainPanel'
+src/view/MainView.java:12:	Avoid unused imports such as 'controller.Booking'
+src/view/MainView.java:30:	Private field 'dimension' could be made final; it is only initialized in the declaration or constructor.
+src/view/MainView.java:36:	Perhaps 'beachManagement' could be replaced by a local variable.
+src/view/MainView.java:36:	Private field 'beachManagement' could be made final; it is only initialized in the declaration or constructor.
+src/view/MainView.java:37:	Perhaps 'userFactorImpl' could be replaced by a local variable.
+src/view/MainView.java:37:	Private field 'userFactorImpl' could be made final; it is only initialized in the declaration or constructor.
+src/view/MainView.java:40:	Private field 'umbrellaPanel' could be made final; it is only initialized in the declaration or constructor.
+src/view/MainView.java:41:	This final field could be made static
+src/view/MainView.java:43:	Private field 'emPanel' could be made final; it is only initialized in the declaration or constructor.
+src/view/MainView.java:44:	This final field could be made static
+src/view/MainView.java:46:	Private field 'workDayPanel' could be made final; it is only initialized in the declaration or constructor.
+src/view/MainView.java:47:	This final field could be made static
+src/view/MainView.java:49:	Private field 'equipmentPanel' could be made final; it is only initialized in the declaration or constructor.
+src/view/MainView.java:50:	This final field could be made static
+src/view/MainView.java:53:	Use explicit scoping instead of the default package private level
+src/view/MainView.java:56:	Use explicit scoping instead of the default package private level
+src/view/MainView.java:59:	Use explicit scoping instead of the default package private level
+src/view/MainView.java:62:	Use explicit scoping instead of the default package private level
+src/view/MainView.java:85:	Local variable 'sideMenu' could be declared final
+src/view/employee/EmployeeManagementPanel.java:18:	Avoid unused imports such as 'controller.UserFactoryImpl'
+src/view/employee/EmployeeManagementPanel.java:40:	Private field 'dimension' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/EmployeeManagementPanel.java:43:	Perhaps 'management' could be replaced by a local variable.
+src/view/employee/EmployeeManagementPanel.java:43:	Private field 'management' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/EmployeeManagementPanel.java:44:	Perhaps 'userFactory' could be replaced by a local variable.
+src/view/employee/EmployeeManagementPanel.java:44:	Private field 'userFactory' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/EmployeeManagementPanel.java:47:	Perhaps 'employeeList' could be replaced by a local variable.
+src/view/employee/EmployeeManagementPanel.java:47:	Private field 'employeeList' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/EmployeeManagementPanel.java:50:	Private field 'cardLayout' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/EmployeeManagementPanel.java:53:	Private field 'cardPanel' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/EmployeeManagementPanel.java:56:	Private field 'listPanel' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/EmployeeManagementPanel.java:57:	This final field could be made static
+src/view/employee/EmployeeManagementPanel.java:60:	Private field 'scrollPane' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/EmployeeManagementPanel.java:62:	Private field 'addEmpPanel' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/EmployeeManagementPanel.java:63:	This final field could be made static
+src/view/employee/EmployeeManagementPanel.java:65:	Private field 'removeEmpPanel' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/EmployeeManagementPanel.java:66:	This final field could be made static
+src/view/employee/EmployeeManagementPanel.java:68:	Private field 'workdayPanel' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/EmployeeManagementPanel.java:69:	This final field could be made static
+src/view/employee/EmployeeManagementPanel.java:77:	Parameter 'management' is not assigned and could be declared final
+src/view/employee/EmployeeManagementPanel.java:77:	Parameter 'userFactory' is not assigned and could be declared final
+src/view/employee/EmployeeManagementPanel.java:100:	Local variable 'buttonPanel' could be declared final
+src/view/employee/EmployeeManagementPanel.java:120:	Local variable 'buttonPanel' could be declared final
+src/view/employee/EmployeeManagementPanel.java:124:	Local variable 'listButton' could be declared final
+src/view/employee/EmployeeManagementPanel.java:130:	Local variable 'addButton' could be declared final
+src/view/employee/EmployeeManagementPanel.java:136:	Local variable 'removeButton' could be declared final
+src/view/employee/EmployeeManagementPanel.java:142:	Local variable 'workdayButton' could be declared final
+src/view/employee/EmployeeManagementPanel.java:200:	Parameter 'employeeList' is not assigned and could be declared final
+src/view/employee/WorkDayInfoDialog.java:36:	Parameter 'parent' is not assigned and could be declared final
+src/view/employee/WorkDayInfoDialog.java:36:	Parameter 'selectedDay' is not assigned and could be declared final
+src/view/employee/WorkDayInfoDialog.java:36:	Parameter 'selectedMonth' is not assigned and could be declared final
+src/view/employee/WorkDayInfoDialog.java:36:	Parameter 'selectedYear' is not assigned and could be declared final
+src/view/employee/WorkDayInfoDialog.java:37:	Parameter 'management' is not assigned and could be declared final
+src/view/employee/WorkDayInfoDialog.java:40:	Local variable 'date' could be declared final
+src/view/employee/WorkDayInfoDialog.java:45:	Local variable 'mainPanel' could be declared final
+src/view/employee/WorkDayInfoDialog.java:47:	Local variable 'employees' could be declared final
+src/view/employee/WorkDayInfoDialog.java:54:	Local variable 'morningShift' could be declared final
+src/view/employee/WorkDayInfoDialog.java:55:	Local variable 'morningLabel' could be declared final
+src/view/employee/WorkDayInfoDialog.java:61:	Local variable 'afternoonShift' could be declared final
+src/view/employee/WorkDayInfoDialog.java:62:	Local variable 'afternoonLabel' could be declared final
+src/view/employee/WorkDayInfoDialog.java:69:	Local variable 'currentDay' could be declared final
+src/view/employee/WorkDayInfoDialog.java:70:	Local variable 'currentMonth' could be declared final
+src/view/employee/WorkDayPanel.java:36:	Private field 'monthComboBox' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/WorkDayPanel.java:37:	Private field 'yearComboBox' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/WorkDayPanel.java:45:	Private field 'currentMonth' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/WorkDayPanel.java:46:	Private field 'currentDay' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/WorkDayPanel.java:49:	Private field 'months' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/WorkDayPanel.java:58:	Private field 'management' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/WorkDayPanel.java:63:	Parameter 'management' is not assigned and could be declared final
+src/view/employee/WorkDayPanel.java:75:	Local variable 'dayPanel' could be declared final
+src/view/employee/WorkDayPanel.java:76:	Local variable 'selectionPanel' could be declared final
+src/view/employee/WorkDayPanel.java:90:	Local variable 'selectionPanel' could be declared final
+src/view/employee/WorkDayPanel.java:99:	Local variable 'selectedIndex' could be declared final
+src/view/employee/WorkDayPanel.java:114:	Local variable 'selectedYear' could be declared final
+src/view/employee/WorkDayPanel.java:134:	Local variable 'dayPanel' could be declared final
+src/view/employee/WorkDayPanel.java:137:	Local variable 'dateSetter' could be declared final
+src/view/employee/WorkDayPanel.java:138:	Parameter 'e' is not assigned and could be declared final
+src/view/employee/WorkDayPanel.java:172:	Local variable 'gapFromStart' could be declared final
+src/view/employee/WorkDayPanel.java:183:	Local variable 'leftIndex' could be declared final
+src/view/employee/WorkDayPanel.java:184:	Local variable 'rightIndex' could be declared final
+src/view/employee/WorkDayPanel.java:208:	Parameter 'e' is not assigned and could be declared final
+src/view/employee/WorkDayPanel.java:208:	Parameter 'selectedDay' is not assigned and could be declared final
+src/view/employee/WorkDayPanel.java:209:	Local variable 'component' could be declared final
+src/view/employee/WorkDayPanel.java:210:	Local variable 'frame' could be declared final
+src/view/employee/WorkDayPanel.java:212:	Local variable 'wdid' could be declared final
+src/view/employee/subpanel/AddEmployeePanel.java:33:	Private field 'dayComboBox' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/subpanel/AddEmployeePanel.java:34:	Private field 'monthComboBox' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/subpanel/AddEmployeePanel.java:35:	Private field 'yearComboBox' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/subpanel/AddEmployeePanel.java:38:	Private field 'nameField' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/subpanel/AddEmployeePanel.java:39:	Private field 'surnameField' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/subpanel/AddEmployeePanel.java:50:	Private field 'addButton' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/subpanel/AddEmployeePanel.java:56:	Parameter 'management' is not assigned and could be declared final
+src/view/employee/subpanel/AddEmployeePanel.java:60:	Local variable 'namePanel' could be declared final
+src/view/employee/subpanel/AddEmployeePanel.java:61:	Local variable 'surnamePanel' could be declared final
+src/view/employee/subpanel/AddEmployeePanel.java:62:	Local variable 'birthdayPanel' could be declared final
+src/view/employee/subpanel/AddEmployeePanel.java:70:	Local variable 'birthdate' could be declared final
+src/view/employee/subpanel/AddEmployeePanel.java:110:	Local variable 'birthdayPanel' could be declared final
+src/view/employee/subpanel/AddEmployeePanel.java:143:	Local variable 'value' could be declared final
+src/view/employee/subpanel/AddEmployeePanel.java:150:	Local variable 'value' could be declared final
+src/view/employee/subpanel/AddEmployeePanel.java:157:	Local variable 'value' could be declared final
+src/view/employee/subpanel/AddEmployeePanel.java:163:	Local variable 'birthDay' could be declared final
+src/view/employee/subpanel/AddEmployeePanel.java:164:	Local variable 'birthMonth' could be declared final
+src/view/employee/subpanel/AddEmployeePanel.java:165:	Local variable 'birthYear' could be declared final
+src/view/employee/subpanel/AddEmployeePanel.java:186:	Local variable 'namePanel' could be declared final
+src/view/employee/subpanel/AddEmployeePanel.java:191:	Parameter 'e' is not assigned and could be declared final
+src/view/employee/subpanel/AddEmployeePanel.java:197:	Parameter 'e' is not assigned and could be declared final
+src/view/employee/subpanel/AddEmployeePanel.java:203:	Parameter 'e' is not assigned and could be declared final
+src/view/employee/subpanel/AddEmployeePanel.java:210:	Local variable 'employeeName' could be declared final
+src/view/employee/subpanel/AddEmployeePanel.java:224:	Local variable 'surnamePanel' could be declared final
+src/view/employee/subpanel/AddEmployeePanel.java:229:	Parameter 'e' is not assigned and could be declared final
+src/view/employee/subpanel/AddEmployeePanel.java:235:	Parameter 'e' is not assigned and could be declared final
+src/view/employee/subpanel/AddEmployeePanel.java:241:	Parameter 'e' is not assigned and could be declared final
+src/view/employee/subpanel/AddEmployeePanel.java:248:	Local variable 'employeeSurname' could be declared final
+src/view/employee/subpanel/AddEmployeePanel.java:260:	Local variable 'checkStatus' could be declared final
+src/view/employee/subpanel/EmployeesListPanel.java:35:	Parameter 'employeesList' is not assigned and could be declared final
+src/view/employee/subpanel/EmployeesListPanel.java:35:	The user-supplied array 'employeesList' is stored directly.
+src/view/employee/subpanel/EmployeesListPanel.java:41:	Overridable method 'updateView' called during object construction
+src/view/employee/subpanel/EmployeesListPanel.java:50:	Parameter 'emp' is not assigned and could be declared final
+src/view/employee/subpanel/EmployeesListPanel.java:51:	Local variable 'empPanel' could be declared final
+src/view/employee/subpanel/EmployeesListPanel.java:56:	Local variable 'format' could be declared final
+src/view/employee/subpanel/EmployeesListPanel.java:56:	When instantiating a SimpleDateFormat object, specify a Locale
+src/view/employee/subpanel/EmployeesListPanel.java:57:	Local variable 'finalDate' could be declared final
+src/view/employee/subpanel/EmployeesListPanel.java:67:	Parameter 'newEmployeeList' is not assigned and could be declared final
+src/view/employee/subpanel/EmployeesListPanel.java:67:	The user-supplied array 'newEmployeeList' is stored directly.
+src/view/employee/subpanel/RemoveEmployeePanel.java:27:	Private field 'employeeComboBox' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/subpanel/RemoveEmployeePanel.java:38:	Parameter 'employeeList' is not assigned and could be declared final
+src/view/employee/subpanel/RemoveEmployeePanel.java:38:	Parameter 'management' is not assigned and could be declared final
+src/view/employee/subpanel/RemoveEmployeePanel.java:38:	The user-supplied array 'employeeList' is stored directly.
+src/view/employee/subpanel/RemoveEmployeePanel.java:47:	Overridable method 'updateView' called during object construction
+src/view/employee/subpanel/RemoveEmployeePanel.java:49:	Local variable 'fireEmployee' could be declared final
+src/view/employee/subpanel/RemoveEmployeePanel.java:60:	Parameter 'newEmployeeList' is not assigned and could be declared final
+src/view/employee/subpanel/RemoveEmployeePanel.java:60:	The user-supplied array 'newEmployeeList' is stored directly.
+src/view/employee/subpanel/WorkdaySchedulePanel.java:33:	Private field 'employeeComboBox' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/subpanel/WorkdaySchedulePanel.java:34:	Private field 'monthDayComboBox' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/subpanel/WorkdaySchedulePanel.java:35:	Private field 'weekDayComboBox' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/subpanel/WorkdaySchedulePanel.java:36:	Private field 'shiftComboBox' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/subpanel/WorkdaySchedulePanel.java:39:	Private field 'management' could be made final; it is only initialized in the declaration or constructor.
+src/view/employee/subpanel/WorkdaySchedulePanel.java:48:	Parameter 'employeeList' is not assigned and could be declared final
+src/view/employee/subpanel/WorkdaySchedulePanel.java:48:	Parameter 'management' is not assigned and could be declared final
+src/view/employee/subpanel/WorkdaySchedulePanel.java:66:	An empty statement (semicolon) not part of a loop
+src/view/employee/subpanel/WorkdaySchedulePanel.java:79:	Local variable 'month' could be declared final
+src/view/employee/subpanel/WorkdaySchedulePanel.java:82:	An empty statement (semicolon) not part of a loop
+src/view/employee/subpanel/WorkdaySchedulePanel.java:85:	Local variable 'changeShift' could be declared final
+src/view/employee/subpanel/WorkdaySchedulePanel.java:88:	Local variable 'emp' could be declared final
+src/view/employee/subpanel/WorkdaySchedulePanel.java:89:	Local variable 'weekday' could be declared final
+src/view/employee/subpanel/WorkdaySchedulePanel.java:90:	Local variable 'month' could be declared final
+src/view/employee/subpanel/WorkdaySchedulePanel.java:91:	Local variable 'shift' could be declared final
+src/view/employee/subpanel/WorkdaySchedulePanel.java:93:	Local variable 'shiftDate' could be declared final
+src/view/employee/subpanel/WorkdaySchedulePanel.java:103:	Overridable method 'updateEmployeeList' called during object construction
+src/view/employee/subpanel/WorkdaySchedulePanel.java:123:	Parameter 'employeeList' is not assigned and could be declared final
+src/view/employee/subpanel/WorkdaySchedulePanel.java:123:	The user-supplied array 'employeeList' is stored directly.
+src/view/menus/SideMenu.java:28:	Parameter 'parent' is not assigned and could be declared final
+src/view/menus/SideMenu.java:33:	Local variable 'booking' could be declared final
+src/view/menus/SideMenu.java:38:	Local variable 'workDay' could be declared final
+src/view/menus/SideMenu.java:43:	Local variable 'manageEmployee' could be declared final
+src/view/menus/SideMenu.java:48:	Local variable 'payment' could be declared final
+src/view/umbrella/EquipmentPaymentPanel.java:37:	Private field 'equipmentBooking' could be made final; it is only initialized in the declaration or constructor.
+src/view/umbrella/EquipmentPaymentPanel.java:40:	Perhaps 'totalAmount' could be replaced by a local variable.
+src/view/umbrella/EquipmentPaymentPanel.java:41:	Private field 'amountText' could be made final; it is only initialized in the declaration or constructor.
+src/view/umbrella/EquipmentPaymentPanel.java:44:	Private field 'clientName' could be made final; it is only initialized in the declaration or constructor.
+src/view/umbrella/EquipmentPaymentPanel.java:45:	Private field 'clientSurname' could be made final; it is only initialized in the declaration or constructor.
+src/view/umbrella/EquipmentPaymentPanel.java:47:	Private field 'clientBirthdate' could be made final; it is only initialized in the declaration or constructor.
+src/view/umbrella/EquipmentPaymentPanel.java:48:	Private field 'clientBirthmonth' could be made final; it is only initialized in the declaration or constructor.
+src/view/umbrella/EquipmentPaymentPanel.java:49:	Private field 'clientBirthyear' could be made final; it is only initialized in the declaration or constructor.
+src/view/umbrella/EquipmentPaymentPanel.java:52:	Private field 'bookingButton' could be made final; it is only initialized in the declaration or constructor.
+src/view/umbrella/EquipmentPaymentPanel.java:54:	Avoid using redundant field initializer for 'enableBookingButton'
+src/view/umbrella/EquipmentPaymentPanel.java:57:	This final field could be made static
+src/view/umbrella/EquipmentPaymentPanel.java:58:	This final field could be made static
+src/view/umbrella/EquipmentPaymentPanel.java:59:	This final field could be made static
+src/view/umbrella/EquipmentPaymentPanel.java:62:	Private field 'totalPanel' could be made final; it is only initialized in the declaration or constructor.
+src/view/umbrella/EquipmentPaymentPanel.java:65:	Private field 'umbrellaModel' could be made final; it is only initialized in the declaration or constructor.
+src/view/umbrella/EquipmentPaymentPanel.java:71:	Private field 'umbrellaSpinner' could be made final; it is only initialized in the declaration or constructor.
+src/view/umbrella/EquipmentPaymentPanel.java:72:	Private field 'sunbenchSpinner' could be made final; it is only initialized in the declaration or constructor.
+src/view/umbrella/EquipmentPaymentPanel.java:74:	Parameter 'booking' is not assigned and could be declared final
+src/view/umbrella/EquipmentPaymentPanel.java:95:	Parameter 'arg0' is not assigned and could be declared final
+src/view/umbrella/EquipmentPaymentPanel.java:100:	Parameter 'arg0' is not assigned and could be declared final
+src/view/umbrella/EquipmentPaymentPanel.java:105:	Parameter 'arg0' is not assigned and could be declared final
+src/view/umbrella/EquipmentPaymentPanel.java:119:	Local variable 'numUmbrellaSelected' could be declared final
+src/view/umbrella/EquipmentPaymentPanel.java:132:	Local variable 'umbrellaPanel' could be declared final
+src/view/umbrella/EquipmentPaymentPanel.java:136:	Local variable 'sunbenchPanel' could be declared final
+src/view/umbrella/EquipmentPaymentPanel.java:140:	Local variable 'clientPanel' could be declared final
+src/view/umbrella/EquipmentPaymentPanel.java:146:	Local variable 'okButton' could be declared final
+src/view/umbrella/EquipmentPaymentPanel.java:184:	Local variable 'minYear' could be declared final
+src/view/umbrella/EquipmentPaymentPanel.java:185:	Local variable 'maxYear' could be declared final
+src/view/umbrella/EquipmentPaymentPanel.java:190:	Local variable 'umbrellaValue' could be declared final
+src/view/umbrella/EquipmentPaymentPanel.java:192:	Local variable 'clientValue' could be declared final
+src/view/umbrella/EquipmentPaymentPanel.java:193:	Local variable 'surnameValue' could be declared final
+src/view/umbrella/EquipmentPaymentPanel.java:228:	Local variable 'numUmbrellas' could be declared final
+src/view/umbrella/EquipmentPaymentPanel.java:229:	Local variable 'numSunbenches' could be declared final
+src/view/umbrella/EquipmentPaymentPanel.java:231:	Local variable 'clientName' could be declared final
+src/view/umbrella/EquipmentPaymentPanel.java:232:	Local variable 'clientLastName' could be declared final
+src/view/umbrella/EquipmentPaymentPanel.java:234:	Local variable 'birthDate' could be declared final
+src/view/umbrella/EquipmentPaymentPanel.java:235:	Local variable 'birthMonth' could be declared final
+src/view/umbrella/EquipmentPaymentPanel.java:236:	Local variable 'birthYear' could be declared final
+src/view/umbrella/EquipmentPaymentPanel.java:238:	Local variable 'birthdate' could be declared final
+src/view/umbrella/EquipmentPaymentPanel.java:264:	Local variable 'clientPanel' could be declared final
+src/view/umbrella/UmbrellaButton.java:26:	Private field 'imageIcon' could be made final; it is only initialized in the declaration or constructor.
+src/view/umbrella/UmbrellaButton.java:29:	Private field 'position' could be made final; it is only initialized in the declaration or constructor.
+src/view/umbrella/UmbrellaButton.java:39:	Parameter 'column' is not assigned and could be declared final
+src/view/umbrella/UmbrellaButton.java:39:	Parameter 'manager' is not assigned and could be declared final
+src/view/umbrella/UmbrellaButton.java:39:	Parameter 'row' is not assigned and could be declared final
+src/view/umbrella/UmbrellaButton.java:39:	Parameter 'size' is not assigned and could be declared final
+src/view/umbrella/UmbrellaButton.java:42:	Local variable 'img' could be declared final
+src/view/umbrella/UmbrellaButton.java:45:	Local variable 'newImage' could be declared final
+src/view/umbrella/UmbrellaButton.java:45:	Unnecessary use of fully qualified name 'java.awt.Image.SCALE_SMOOTH' due to existing import 'java.awt.Image'
+src/view/umbrella/UmbrellaButton.java:63:	Parameter 'e' is not assigned and could be declared final
+src/view/umbrella/UmbrellaButton.java:63:	Parameter 'manager' is not assigned and could be declared final
+src/view/umbrella/UmbrellaButton.java:64:	Local variable 'component' could be declared final
+src/view/umbrella/UmbrellaButton.java:65:	Local variable 'frame' could be declared final
+src/view/umbrella/UmbrellaButton.java:67:	Local variable 'uid' could be declared final
+src/view/umbrella/UmbrellaInfoDialog.java:33:	Private field 'clientPanel' could be made final; it is only initialized in the declaration or constructor.
+src/view/umbrella/UmbrellaInfoDialog.java:41:	Parameter 'booking' is not assigned and could be declared final
+src/view/umbrella/UmbrellaInfoDialog.java:41:	Parameter 'frame' is not assigned and could be declared final
+src/view/umbrella/UmbrellaInfoDialog.java:41:	Parameter 'position' is not assigned and could be declared final
+src/view/umbrella/UmbrellaInfoDialog.java:45:	Local variable 'parentPanel' could be declared final
+src/view/umbrella/UmbrellaInfoDialog.java:46:	Local variable 'mainPanel' could be declared final
+src/view/umbrella/UmbrellaInfoDialog.java:60:	Local variable 'client' could be declared final
+src/view/umbrella/UmbrellaInfoDialog.java:68:	Local variable 'giveBackButton' could be declared final
+src/view/umbrella/UmbrellaPanel.java:32:	This final field could be made static
+src/view/umbrella/UmbrellaPanel.java:34:	Perhaps 'management' could be replaced by a local variable.
+src/view/umbrella/UmbrellaPanel.java:34:	Private field 'management' could be made final; it is only initialized in the declaration or constructor.
+src/view/umbrella/UmbrellaPanel.java:42:	Parameter 'management' is not assigned and could be declared final
+src/view/umbrella/UmbrellaPanel.java:53:	Local variable 'btn' could be declared final

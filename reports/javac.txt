@@ -1,0 +1,11 @@
+Description	Resource	Path	Location	Type
+The import controller.Booking is never used	MainView.java	/oop18-beachmanager-medici-paoloni/src/view	line 12	Java Problem
+The import controller.UserFactoryImpl is never used	EmployeeManagementPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 18	Java Problem
+The import java is never used	WorkingScheduleImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 2	Java Problem
+The import view.employee.EmployeeManagementInterface is never used	UserFactory.java	/oop18-beachmanager-medici-paoloni/src/controller	line 10	Java Problem
+The import view.employee.EmployeeManagementInterface is never used	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 15	Java Problem
+The serializable class  does not declare a static final serialVersionUID field of type long	InfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view	line 64	Java Problem
+The serializable class  does not declare a static final serialVersionUID field of type long	LoadingScreen.java	/oop18-beachmanager-medici-paoloni/src/view	line 61	Java Problem
+The value of the local variable birthdate is not used	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 231	Java Problem
+Unlikely argument type Map<Shift,Employee> for get(Object) on a Map<Date,Map<Shift,Employee>>	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 201	Java Problem
+Unlikely argument type Map<Shift,Employee> for remove(Object) on a Map<Date,Map<Shift,Employee>>	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 201	Java Problem

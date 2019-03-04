@@ -1,0 +1,636 @@
+Description	Resource	Path	Location	Type
+'->' is not followed by whitespace.	Booking.java	/oop18-beachmanager-medici-paoloni/src/controller	line 38	Checkstyle Problem
+'->' is not preceded with whitespace.	Booking.java	/oop18-beachmanager-medici-paoloni/src/controller	line 38	Checkstyle Problem
+',' is not followed by whitespace.	ClientImpl.java	/oop18-beachmanager-medici-paoloni/src/model	line 11	Checkstyle Problem
+',' is not followed by whitespace.	ClientImpl.java	/oop18-beachmanager-medici-paoloni/src/model	line 11	Checkstyle Problem
+',' is not followed by whitespace.	EmployeesListPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 37	Checkstyle Problem
+',' is not followed by whitespace.	WorkDay.java	/oop18-beachmanager-medici-paoloni/src/model	line 5	Checkstyle Problem
+',' is not followed by whitespace.	WorkDay.java	/oop18-beachmanager-medici-paoloni/src/model	line 5	Checkstyle Problem
+',' is not followed by whitespace.	WorkDay.java	/oop18-beachmanager-medici-paoloni/src/model	line 5	Checkstyle Problem
+',' is not followed by whitespace.	WorkDay.java	/oop18-beachmanager-medici-paoloni/src/model	line 5	Checkstyle Problem
+',' is not followed by whitespace.	WorkDay.java	/oop18-beachmanager-medici-paoloni/src/model	line 5	Checkstyle Problem
+',' is not followed by whitespace.	WorkDay.java	/oop18-beachmanager-medici-paoloni/src/model	line 5	Checkstyle Problem
+',' is not followed by whitespace.	WorkDay.java	/oop18-beachmanager-medici-paoloni/src/model	line 5	Checkstyle Problem
+',' is not followed by whitespace.	WorkingScheduleImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 11	Checkstyle Problem
+',' is not followed by whitespace.	WorkingScheduleImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 13	Checkstyle Problem
+'(' is preceded with whitespace.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 4	Checkstyle Problem
+'(' is preceded with whitespace.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 5	Checkstyle Problem
+'(' is preceded with whitespace.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 6	Checkstyle Problem
+'(' is preceded with whitespace.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 7	Checkstyle Problem
+'(' is preceded with whitespace.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 8	Checkstyle Problem
+'(' is preceded with whitespace.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 9	Checkstyle Problem
+'(' is preceded with whitespace.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 10	Checkstyle Problem
+'(' is preceded with whitespace.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 11	Checkstyle Problem
+'(' is preceded with whitespace.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 12	Checkstyle Problem
+'(' is preceded with whitespace.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 13	Checkstyle Problem
+'(' is preceded with whitespace.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 14	Checkstyle Problem
+'(' is preceded with whitespace.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 15	Checkstyle Problem
+'{' at column 25 should have line break after.	Shift.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 9	Checkstyle Problem
+'{' at column 29 should have line break after.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 18	Checkstyle Problem
+'{' at column 30 should have line break after.	Shift.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 10	Checkstyle Problem
+'{' at column 30 should have line break after.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 19	Checkstyle Problem
+'{' is not preceded with whitespace.	Booking.java	/oop18-beachmanager-medici-paoloni/src/controller	line 18	Checkstyle Problem
+'{' is not preceded with whitespace.	Booking.java	/oop18-beachmanager-medici-paoloni/src/controller	line 38	Checkstyle Problem
+'{' is not preceded with whitespace.	Client.java	/oop18-beachmanager-medici-paoloni/src/model	line 5	Checkstyle Problem
+'{' is not preceded with whitespace.	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model	line 11	Checkstyle Problem
+'{' is not preceded with whitespace.	WorkingScheduleImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 13	Checkstyle Problem
+'}' at column 6 should be on the same line as the next part of a multi-block statement (one that directly contains multiple blocks: if/else-if/else, do/while or try/catch/finally).	Main.java	/oop18-beachmanager-medici-paoloni/src/main	line 24	Checkstyle Problem
+'}' at column 6 should be on the same line as the next part of a multi-block statement (one that directly contains multiple blocks: if/else-if/else, do/while or try/catch/finally).	Main.java	/oop18-beachmanager-medici-paoloni/src/main	line 26	Checkstyle Problem
+'}' at column 6 should be on the same line as the next part of a multi-block statement (one that directly contains multiple blocks: if/else-if/else, do/while or try/catch/finally).	Main.java	/oop18-beachmanager-medici-paoloni/src/main	line 28	Checkstyle Problem
+'}' at column 6 should be on the same line as the next part of a multi-block statement (one that directly contains multiple blocks: if/else-if/else, do/while or try/catch/finally).	Main.java	/oop18-beachmanager-medici-paoloni/src/main	line 30	Checkstyle Problem
+'=' is not followed by whitespace.	WorkingScheduleImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 11	Checkstyle Problem
+'=' is not followed by whitespace.	WorkingScheduleImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 14	Checkstyle Problem
+'=' is not preceded with whitespace.	WorkingScheduleImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 11	Checkstyle Problem
+'=' is not preceded with whitespace.	WorkingScheduleImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 14	Checkstyle Problem
+'12' is a magic number.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 228	Checkstyle Problem
+'12' is a magic number.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 301	Checkstyle Problem
+'12' is a magic number.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 99	Checkstyle Problem
+'12' is a magic number.	WorkdaySchedulePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 69	Checkstyle Problem
+'13' is a magic number.	EquipmentPaymentPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 208	Checkstyle Problem
+'1939' is a magic number.	EquipmentPaymentPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 184	Checkstyle Problem
+'1970' is a magic number.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 229	Checkstyle Problem
+'1970' is a magic number.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 302	Checkstyle Problem
+'1970' is a magic number.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 100	Checkstyle Problem
+'200' is a magic number.	EmployeeManagementPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 97	Checkstyle Problem
+'200' is a magic number.	EmployeesListPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 38	Checkstyle Problem
+'2001' is a magic number.	EquipmentPaymentPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 185	Checkstyle Problem
+'30' is a magic number.	AddEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 38	Checkstyle Problem
+'30' is a magic number.	AddEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 39	Checkstyle Problem
+'30' is a magic number.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 229	Checkstyle Problem
+'30' is a magic number.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 302	Checkstyle Problem
+'30' is a magic number.	EquipmentPaymentPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 44	Checkstyle Problem
+'30' is a magic number.	EquipmentPaymentPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 45	Checkstyle Problem
+'30' is a magic number.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 100	Checkstyle Problem
+'400' is a magic number.	InfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view	line 38	Checkstyle Problem
+'400' is a magic number.	InfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view	line 39	Checkstyle Problem
+'400' is a magic number.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 205	Checkstyle Problem
+'50' is a magic number.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 237	Checkstyle Problem
+'6' is a magic number.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 251	Checkstyle Problem
+'6' is a magic number.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 53	Checkstyle Problem
+'6' is a magic number.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 146	Checkstyle Problem
+'6' is a magic number.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 191	Checkstyle Problem
+'7' is a magic number.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 53	Checkstyle Problem
+'7' is a magic number.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 135	Checkstyle Problem
+'7' is a magic number.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 135	Checkstyle Problem
+'7' is a magic number.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 147	Checkstyle Problem
+'7' is a magic number.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 183	Checkstyle Problem
+'7' is a magic number.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 184	Checkstyle Problem
+'7' is a magic number.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 191	Checkstyle Problem
+'7' is a magic number.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 192	Checkstyle Problem
+'7' is a magic number.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 192	Checkstyle Problem
+'7' is a magic number.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 193	Checkstyle Problem
+'7' is a magic number.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 193	Checkstyle Problem
+'if' is not followed by whitespace.	Booking.java	/oop18-beachmanager-medici-paoloni/src/controller	line 29	Checkstyle Problem
+'typecast' is not followed by whitespace.	ClientImpl.java	/oop18-beachmanager-medici-paoloni/src/model	line 25	Checkstyle Problem
+'typecast' is not followed by whitespace.	SimpleUser.java	/oop18-beachmanager-medici-paoloni/src/model	line 29	Checkstyle Problem
+Array brackets at illegal position.	Main.java	/oop18-beachmanager-medici-paoloni/src/main	line 15	Checkstyle Problem
+Array brackets at illegal position.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 55	Checkstyle Problem
+Array brackets at illegal position.	WorkdaySchedulePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 41	Checkstyle Problem
+Class 'BeachManagement' looks like designed for extension (can be subclassed), but the method 'addEmployee' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'BeachManagement' final or making the method 'addEmployee' static/final/abstract/empty, or adding allowed annotation for the method.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 208	Checkstyle Problem
+Class 'BeachManagement' looks like designed for extension (can be subclassed), but the method 'getCotNumber' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'BeachManagement' final or making the method 'getCotNumber' static/final/abstract/empty, or adding allowed annotation for the method.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 57	Checkstyle Problem
+Class 'BeachManagement' looks like designed for extension (can be subclassed), but the method 'getShiftInfo' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'BeachManagement' final or making the method 'getShiftInfo' static/final/abstract/empty, or adding allowed annotation for the method.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 147	Checkstyle Problem
+Class 'BeachManagement' looks like designed for extension (can be subclassed), but the method 'getUmbrellaInfo' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'BeachManagement' final or making the method 'getUmbrellaInfo' static/final/abstract/empty, or adding allowed annotation for the method.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 44	Checkstyle Problem
+Class 'BeachManagement' looks like designed for extension (can be subclassed), but the method 'giveBack' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'BeachManagement' final or making the method 'giveBack' static/final/abstract/empty, or adding allowed annotation for the method.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 107	Checkstyle Problem
+Class 'BeachManagement' looks like designed for extension (can be subclassed), but the method 'isUmbrellaAlreadyRent' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'BeachManagement' final or making the method 'isUmbrellaAlreadyRent' static/final/abstract/empty, or adding allowed annotation for the method.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 173	Checkstyle Problem
+Class 'BeachManagement' looks like designed for extension (can be subclassed), but the method 'removeEmployee' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'BeachManagement' final or making the method 'removeEmployee' static/final/abstract/empty, or adding allowed annotation for the method.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 195	Checkstyle Problem
+Class 'BeachManagement' looks like designed for extension (can be subclassed), but the method 'rentEquipment' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'BeachManagement' final or making the method 'rentEquipment' static/final/abstract/empty, or adding allowed annotation for the method.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 69	Checkstyle Problem
+Class 'BeachManagement' looks like designed for extension (can be subclassed), but the method 'setEmployeeInterface' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'BeachManagement' final or making the method 'setEmployeeInterface' static/final/abstract/empty, or adding allowed annotation for the method.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 190	Checkstyle Problem
+Class 'BeachManagement' looks like designed for extension (can be subclassed), but the method 'setShift' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'BeachManagement' final or making the method 'setShift' static/final/abstract/empty, or adding allowed annotation for the method.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 126	Checkstyle Problem
+Class 'Booking' looks like designed for extension (can be subclassed), but the method 'addEquipment' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'Booking' final or making the method 'addEquipment' static/final/abstract/empty, or adding allowed annotation for the method.	Booking.java	/oop18-beachmanager-medici-paoloni/src/controller	line 21	Checkstyle Problem
+Class 'Booking' looks like designed for extension (can be subclassed), but the method 'calculateCost' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'Booking' final or making the method 'calculateCost' static/final/abstract/empty, or adding allowed annotation for the method.	Booking.java	/oop18-beachmanager-medici-paoloni/src/controller	line 35	Checkstyle Problem
+Class 'Booking' looks like designed for extension (can be subclassed), but the method 'getAllEquipments' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'Booking' final or making the method 'getAllEquipments' static/final/abstract/empty, or adding allowed annotation for the method.	Booking.java	/oop18-beachmanager-medici-paoloni/src/controller	line 18	Checkstyle Problem
+Class 'Booking' looks like designed for extension (can be subclassed), but the method 'removeEquipment' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'Booking' final or making the method 'removeEquipment' static/final/abstract/empty, or adding allowed annotation for the method.	Booking.java	/oop18-beachmanager-medici-paoloni/src/controller	line 27	Checkstyle Problem
+Class 'ClientImpl' looks like designed for extension (can be subclassed), but the method 'getId' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'ClientImpl' final or making the method 'getId' static/final/abstract/empty, or adding allowed annotation for the method.	ClientImpl.java	/oop18-beachmanager-medici-paoloni/src/model	line 18	Checkstyle Problem
+Class 'ClientImpl' looks like designed for extension (can be subclassed), but the method 'getRegistrationDate' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'ClientImpl' final or making the method 'getRegistrationDate' static/final/abstract/empty, or adding allowed annotation for the method.	ClientImpl.java	/oop18-beachmanager-medici-paoloni/src/model	line 23	Checkstyle Problem
+Class 'Employee' looks like designed for extension (can be subclassed), but the method 'setBirthday' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'Employee' final or making the method 'setBirthday' static/final/abstract/empty, or adding allowed annotation for the method.	Employee.java	/oop18-beachmanager-medici-paoloni/src/model	line 65	Checkstyle Problem
+Class 'EmployeeManagementPanel' looks like designed for extension (can be subclassed), but the method 'updateEmployeeList' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'EmployeeManagementPanel' final or making the method 'updateEmployeeList' static/final/abstract/empty, or adding allowed annotation for the method.	EmployeeManagementPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 199	Checkstyle Problem
+Class 'EmployeesListPanel' looks like designed for extension (can be subclassed), but the method 'updateEmployeeList' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'EmployeesListPanel' final or making the method 'updateEmployeeList' static/final/abstract/empty, or adding allowed annotation for the method.	EmployeesListPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 66	Checkstyle Problem
+Class 'Pair' looks like designed for extension (can be subclassed), but the method 'getSecond' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'Pair' final or making the method 'getSecond' static/final/abstract/empty, or adding allowed annotation for the method.	Pair.java	/oop18-beachmanager-medici-paoloni/src/utils	line 34	Checkstyle Problem
+Class 'Pair' looks like designed for extension (can be subclassed), but the method 'setFirst' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'Pair' final or making the method 'setFirst' static/final/abstract/empty, or adding allowed annotation for the method.	Pair.java	/oop18-beachmanager-medici-paoloni/src/utils	line 31	Checkstyle Problem
+Class 'Pair' looks like designed for extension (can be subclassed), but the method 'setSecond' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'Pair' final or making the method 'setSecond' static/final/abstract/empty, or adding allowed annotation for the method.	Pair.java	/oop18-beachmanager-medici-paoloni/src/utils	line 37	Checkstyle Problem
+Class 'RemoveEmployeePanel' looks like designed for extension (can be subclassed), but the method 'updateEmployeeList' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'RemoveEmployeePanel' final or making the method 'updateEmployeeList' static/final/abstract/empty, or adding allowed annotation for the method.	RemoveEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 59	Checkstyle Problem
+Class 'SimpleUser' looks like designed for extension (can be subclassed), but the method 'getBirthDate' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'SimpleUser' final or making the method 'getBirthDate' static/final/abstract/empty, or adding allowed annotation for the method.	SimpleUser.java	/oop18-beachmanager-medici-paoloni/src/model	line 27	Checkstyle Problem
+Class 'SimpleUser' looks like designed for extension (can be subclassed), but the method 'getLastname' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'SimpleUser' final or making the method 'getLastname' static/final/abstract/empty, or adding allowed annotation for the method.	SimpleUser.java	/oop18-beachmanager-medici-paoloni/src/model	line 22	Checkstyle Problem
+Class 'SimpleUser' looks like designed for extension (can be subclassed), but the method 'getName' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'SimpleUser' final or making the method 'getName' static/final/abstract/empty, or adding allowed annotation for the method.	SimpleUser.java	/oop18-beachmanager-medici-paoloni/src/model	line 17	Checkstyle Problem
+Class 'SunBench' looks like designed for extension (can be subclassed), but the method 'getCost' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'SunBench' final or making the method 'getCost' static/final/abstract/empty, or adding allowed annotation for the method.	SunBench.java	/oop18-beachmanager-medici-paoloni/src/model	line 26	Checkstyle Problem
+Class 'SunBench' looks like designed for extension (can be subclassed), but the method 'getPosition' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'SunBench' final or making the method 'getPosition' static/final/abstract/empty, or adding allowed annotation for the method.	SunBench.java	/oop18-beachmanager-medici-paoloni/src/model	line 31	Checkstyle Problem
+Class 'SunBench' looks like designed for extension (can be subclassed), but the method 'giveBack' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'SunBench' final or making the method 'giveBack' static/final/abstract/empty, or adding allowed annotation for the method.	SunBench.java	/oop18-beachmanager-medici-paoloni/src/model	line 47	Checkstyle Problem
+Class 'SunBench' looks like designed for extension (can be subclassed), but the method 'isAlreadyOccupied' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'SunBench' final or making the method 'isAlreadyOccupied' static/final/abstract/empty, or adding allowed annotation for the method.	SunBench.java	/oop18-beachmanager-medici-paoloni/src/model	line 36	Checkstyle Problem
+Class 'SunBench' looks like designed for extension (can be subclassed), but the method 'rent' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'SunBench' final or making the method 'rent' static/final/abstract/empty, or adding allowed annotation for the method.	SunBench.java	/oop18-beachmanager-medici-paoloni/src/model	line 41	Checkstyle Problem
+Class 'Umbrella' looks like designed for extension (can be subclassed), but the method 'getCost' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'Umbrella' final or making the method 'getCost' static/final/abstract/empty, or adding allowed annotation for the method.	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model	line 28	Checkstyle Problem
+Class 'Umbrella' looks like designed for extension (can be subclassed), but the method 'getCost' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'Umbrella' final or making the method 'getCost' static/final/abstract/empty, or adding allowed annotation for the method.	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model/equipment	line 30	Checkstyle Problem
+Class 'Umbrella' looks like designed for extension (can be subclassed), but the method 'getPosition' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'Umbrella' final or making the method 'getPosition' static/final/abstract/empty, or adding allowed annotation for the method.	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model	line 33	Checkstyle Problem
+Class 'Umbrella' looks like designed for extension (can be subclassed), but the method 'getPosition' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'Umbrella' final or making the method 'getPosition' static/final/abstract/empty, or adding allowed annotation for the method.	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model/equipment	line 35	Checkstyle Problem
+Class 'Umbrella' looks like designed for extension (can be subclassed), but the method 'giveBack' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'Umbrella' final or making the method 'giveBack' static/final/abstract/empty, or adding allowed annotation for the method.	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model	line 49	Checkstyle Problem
+Class 'Umbrella' looks like designed for extension (can be subclassed), but the method 'giveBack' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'Umbrella' final or making the method 'giveBack' static/final/abstract/empty, or adding allowed annotation for the method.	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model/equipment	line 51	Checkstyle Problem
+Class 'Umbrella' looks like designed for extension (can be subclassed), but the method 'isAlreadyOccupied' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'Umbrella' final or making the method 'isAlreadyOccupied' static/final/abstract/empty, or adding allowed annotation for the method.	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model	line 38	Checkstyle Problem
+Class 'Umbrella' looks like designed for extension (can be subclassed), but the method 'isAlreadyOccupied' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'Umbrella' final or making the method 'isAlreadyOccupied' static/final/abstract/empty, or adding allowed annotation for the method.	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model/equipment	line 40	Checkstyle Problem
+Class 'Umbrella' looks like designed for extension (can be subclassed), but the method 'rent' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'Umbrella' final or making the method 'rent' static/final/abstract/empty, or adding allowed annotation for the method.	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model	line 43	Checkstyle Problem
+Class 'Umbrella' looks like designed for extension (can be subclassed), but the method 'rent' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'Umbrella' final or making the method 'rent' static/final/abstract/empty, or adding allowed annotation for the method.	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model/equipment	line 45	Checkstyle Problem
+Class 'UserFactoryImpl' looks like designed for extension (can be subclassed), but the method 'addEmployee' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'UserFactoryImpl' final or making the method 'addEmployee' static/final/abstract/empty, or adding allowed annotation for the method.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 109	Checkstyle Problem
+Class 'UserFactoryImpl' looks like designed for extension (can be subclassed), but the method 'getAllClients' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'UserFactoryImpl' final or making the method 'getAllClients' static/final/abstract/empty, or adding allowed annotation for the method.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 54	Checkstyle Problem
+Class 'UserFactoryImpl' looks like designed for extension (can be subclassed), but the method 'getAllEmployes' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'UserFactoryImpl' final or making the method 'getAllEmployes' static/final/abstract/empty, or adding allowed annotation for the method.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 59	Checkstyle Problem
+Class 'UserFactoryImpl' looks like designed for extension (can be subclassed), but the method 'getAllSimpleUser' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'UserFactoryImpl' final or making the method 'getAllSimpleUser' static/final/abstract/empty, or adding allowed annotation for the method.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 49	Checkstyle Problem
+Class 'UserFactoryImpl' looks like designed for extension (can be subclassed), but the method 'getClient' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'UserFactoryImpl' final or making the method 'getClient' static/final/abstract/empty, or adding allowed annotation for the method.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 37	Checkstyle Problem
+Class 'UserFactoryImpl' looks like designed for extension (can be subclassed), but the method 'getEmployee' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'UserFactoryImpl' final or making the method 'getEmployee' static/final/abstract/empty, or adding allowed annotation for the method.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 43	Checkstyle Problem
+Class 'UserFactoryImpl' looks like designed for extension (can be subclassed), but the method 'getSimpleUser' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'UserFactoryImpl' final or making the method 'getSimpleUser' static/final/abstract/empty, or adding allowed annotation for the method.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 31	Checkstyle Problem
+Class 'UserFactoryImpl' looks like designed for extension (can be subclassed), but the method 'removeClient' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'UserFactoryImpl' final or making the method 'removeClient' static/final/abstract/empty, or adding allowed annotation for the method.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 71	Checkstyle Problem
+Class 'UserFactoryImpl' looks like designed for extension (can be subclassed), but the method 'removeEmployee' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'UserFactoryImpl' final or making the method 'removeEmployee' static/final/abstract/empty, or adding allowed annotation for the method.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 78	Checkstyle Problem
+Class 'UserFactoryImpl' looks like designed for extension (can be subclassed), but the method 'removeSimpleUser' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'UserFactoryImpl' final or making the method 'removeSimpleUser' static/final/abstract/empty, or adding allowed annotation for the method.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 64	Checkstyle Problem
+Class 'WorkDayPanel' looks like designed for extension (can be subclassed), but the method 'openWorkDayInfoDialog' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'WorkDayPanel' final or making the method 'openWorkDayInfoDialog' static/final/abstract/empty, or adding allowed annotation for the method.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 208	Checkstyle Problem
+Class 'WorkdaySchedulePanel' looks like designed for extension (can be subclassed), but the method 'updateEmployeeList' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'WorkdaySchedulePanel' final or making the method 'updateEmployeeList' static/final/abstract/empty, or adding allowed annotation for the method.	WorkdaySchedulePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 122	Checkstyle Problem
+Class 'WorkingScheduleImpl' looks like designed for extension (can be subclassed), but the method 'getWeek' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'WorkingScheduleImpl' final or making the method 'getWeek' static/final/abstract/empty, or adding allowed annotation for the method.	WorkingScheduleImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 16	Checkstyle Problem
+Comment matches to-do format 'TODO:'.	UmbrellaButton.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 44	Checkstyle Problem
+Conditional logic can be removed.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 179	Checkstyle Problem
+Do not use @author in Javadoc, prefer the DVCS to track authors.	AddEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 22	Checkstyle Problem
+Do not use @author in Javadoc, prefer the DVCS to track authors.	EmployeeManagementPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 28	Checkstyle Problem
+Do not use @author in Javadoc, prefer the DVCS to track authors.	EmployeesListPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 18	Checkstyle Problem
+Do not use @author in Javadoc, prefer the DVCS to track authors.	EquipmentPaymentInterface.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 6	Checkstyle Problem
+Do not use @author in Javadoc, prefer the DVCS to track authors.	EquipmentPaymentPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 26	Checkstyle Problem
+Do not use @author in Javadoc, prefer the DVCS to track authors.	ErrorInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view	line 11	Checkstyle Problem
+Do not use @author in Javadoc, prefer the DVCS to track authors.	InfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view	line 17	Checkstyle Problem
+Do not use @author in Javadoc, prefer the DVCS to track authors.	LoadingScreen.java	/oop18-beachmanager-medici-paoloni/src/view	line 16	Checkstyle Problem
+Do not use @author in Javadoc, prefer the DVCS to track authors.	Main.java	/oop18-beachmanager-medici-paoloni/src/main	line 10	Checkstyle Problem
+Do not use @author in Javadoc, prefer the DVCS to track authors.	MainView.java	/oop18-beachmanager-medici-paoloni/src/view	line 22	Checkstyle Problem
+Do not use @author in Javadoc, prefer the DVCS to track authors.	Pair.java	/oop18-beachmanager-medici-paoloni/src/utils	line 5	Checkstyle Problem
+Do not use @author in Javadoc, prefer the DVCS to track authors.	Position.java	/oop18-beachmanager-medici-paoloni/src/utils	line 5	Checkstyle Problem
+Do not use @author in Javadoc, prefer the DVCS to track authors.	RemoveEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 16	Checkstyle Problem
+Do not use @author in Javadoc, prefer the DVCS to track authors.	SideMenu.java	/oop18-beachmanager-medici-paoloni/src/view/menus	line 9	Checkstyle Problem
+Do not use @author in Javadoc, prefer the DVCS to track authors.	SunBench.java	/oop18-beachmanager-medici-paoloni/src/model	line 7	Checkstyle Problem
+Do not use @author in Javadoc, prefer the DVCS to track authors.	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model	line 7	Checkstyle Problem
+Do not use @author in Javadoc, prefer the DVCS to track authors.	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model/equipment	line 7	Checkstyle Problem
+Do not use @author in Javadoc, prefer the DVCS to track authors.	UmbrellaButton.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 18	Checkstyle Problem
+Do not use @author in Javadoc, prefer the DVCS to track authors.	UmbrellaConstants.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 5	Checkstyle Problem
+Do not use @author in Javadoc, prefer the DVCS to track authors.	UmbrellaInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 20	Checkstyle Problem
+Do not use @author in Javadoc, prefer the DVCS to track authors.	UmbrellaInterface.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 5	Checkstyle Problem
+Do not use @author in Javadoc, prefer the DVCS to track authors.	UmbrellaPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 12	Checkstyle Problem
+Do not use @author in Javadoc, prefer the DVCS to track authors.	WorkDayInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 21	Checkstyle Problem
+Do not use @author in Javadoc, prefer the DVCS to track authors.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 22	Checkstyle Problem
+Do not use @author in Javadoc, prefer the DVCS to track authors.	WorkdaySchedulePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 21	Checkstyle Problem
+Empty statement.	WorkdaySchedulePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 66	Checkstyle Problem
+Empty statement.	WorkdaySchedulePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 82	Checkstyle Problem
+Expected @param tag for 'column'.	UmbrellaButton.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 39	Checkstyle Problem
+Expected @param tag for 'cost'.	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model/equipment	line 23	Checkstyle Problem
+Expected @param tag for 'first'.	Pair.java	/oop18-beachmanager-medici-paoloni/src/utils	line 20	Checkstyle Problem
+Expected @param tag for 'management'.	RemoveEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 38	Checkstyle Problem
+Expected @param tag for 'management'.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 63	Checkstyle Problem
+Expected @param tag for 'manager'.	UmbrellaButton.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 39	Checkstyle Problem
+Expected @param tag for 'number'.	Position.java	/oop18-beachmanager-medici-paoloni/src/utils	line 27	Checkstyle Problem
+Expected @param tag for 'parent'.	SideMenu.java	/oop18-beachmanager-medici-paoloni/src/view/menus	line 28	Checkstyle Problem
+Expected @param tag for 'position'.	Position.java	/oop18-beachmanager-medici-paoloni/src/utils	line 38	Checkstyle Problem
+Expected @param tag for 'position'.	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model	line 23	Checkstyle Problem
+Expected @param tag for 'position'.	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model/equipment	line 23	Checkstyle Problem
+Expected @param tag for 'row'.	Position.java	/oop18-beachmanager-medici-paoloni/src/utils	line 27	Checkstyle Problem
+Expected @param tag for 'row'.	UmbrellaButton.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 39	Checkstyle Problem
+Expected @param tag for 'second'.	Pair.java	/oop18-beachmanager-medici-paoloni/src/utils	line 20	Checkstyle Problem
+Expected @param tag for 'size'.	UmbrellaButton.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 39	Checkstyle Problem
+Expected @return tag.	Employee.java	/oop18-beachmanager-medici-paoloni/src/model	line 61	Checkstyle Problem
+Expected @return tag.	InfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view	line 57	Checkstyle Problem
+File contains tab characters (this is the first instance).	AddEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 27	Checkstyle Problem
+File contains tab characters (this is the first instance).	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 28	Checkstyle Problem
+File contains tab characters (this is the first instance).	BeachManagerManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 13	Checkstyle Problem
+File contains tab characters (this is the first instance).	Booking.java	/oop18-beachmanager-medici-paoloni/src/controller	line 10	Checkstyle Problem
+File contains tab characters (this is the first instance).	Client.java	/oop18-beachmanager-medici-paoloni/src/model	line 6	Checkstyle Problem
+File contains tab characters (this is the first instance).	ClientImpl.java	/oop18-beachmanager-medici-paoloni/src/model	line 7	Checkstyle Problem
+File contains tab characters (this is the first instance).	Employee.java	/oop18-beachmanager-medici-paoloni/src/model	line 7	Checkstyle Problem
+File contains tab characters (this is the first instance).	EmployeeInterface.java	/oop18-beachmanager-medici-paoloni/src/model	line 10	Checkstyle Problem
+File contains tab characters (this is the first instance).	EmployeeListConsumer.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 7	Checkstyle Problem
+File contains tab characters (this is the first instance).	EmployeeManagementInterface.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 7	Checkstyle Problem
+File contains tab characters (this is the first instance).	EmployeeManagementPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 34	Checkstyle Problem
+File contains tab characters (this is the first instance).	EmployeesListPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 24	Checkstyle Problem
+File contains tab characters (this is the first instance).	Equipment.java	/oop18-beachmanager-medici-paoloni/src/model	line 7	Checkstyle Problem
+File contains tab characters (this is the first instance).	Equipment.java	/oop18-beachmanager-medici-paoloni/src/model/equipment	line 7	Checkstyle Problem
+File contains tab characters (this is the first instance).	EquipmentPaymentInterface.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 10	Checkstyle Problem
+File contains tab characters (this is the first instance).	EquipmentPaymentPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 31	Checkstyle Problem
+File contains tab characters (this is the first instance).	ErrorInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view	line 16	Checkstyle Problem
+File contains tab characters (this is the first instance).	InfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view	line 22	Checkstyle Problem
+File contains tab characters (this is the first instance).	LoadingScreen.java	/oop18-beachmanager-medici-paoloni/src/view	line 21	Checkstyle Problem
+File contains tab characters (this is the first instance).	Main.java	/oop18-beachmanager-medici-paoloni/src/main	line 14	Checkstyle Problem
+File contains tab characters (this is the first instance).	MainView.java	/oop18-beachmanager-medici-paoloni/src/view	line 29	Checkstyle Problem
+File contains tab characters (this is the first instance).	Pair.java	/oop18-beachmanager-medici-paoloni/src/utils	line 11	Checkstyle Problem
+File contains tab characters (this is the first instance).	Person.java	/oop18-beachmanager-medici-paoloni/src/model	line 7	Checkstyle Problem
+File contains tab characters (this is the first instance).	Position.java	/oop18-beachmanager-medici-paoloni/src/utils	line 11	Checkstyle Problem
+File contains tab characters (this is the first instance).	RemoveEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 21	Checkstyle Problem
+File contains tab characters (this is the first instance).	RentalEquipmentBooking.java	/oop18-beachmanager-medici-paoloni/src/controller	line 6	Checkstyle Problem
+File contains tab characters (this is the first instance).	Shift.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 4	Checkstyle Problem
+File contains tab characters (this is the first instance).	SideMenu.java	/oop18-beachmanager-medici-paoloni/src/view/menus	line 14	Checkstyle Problem
+File contains tab characters (this is the first instance).	SimpleUser.java	/oop18-beachmanager-medici-paoloni/src/model	line 7	Checkstyle Problem
+File contains tab characters (this is the first instance).	SunBench.java	/oop18-beachmanager-medici-paoloni/src/model	line 13	Checkstyle Problem
+File contains tab characters (this is the first instance).	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model	line 13	Checkstyle Problem
+File contains tab characters (this is the first instance).	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model/equipment	line 13	Checkstyle Problem
+File contains tab characters (this is the first instance).	UmbrellaButton.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 23	Checkstyle Problem
+File contains tab characters (this is the first instance).	UmbrellaConstants.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 9	Checkstyle Problem
+File contains tab characters (this is the first instance).	UmbrellaInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 27	Checkstyle Problem
+File contains tab characters (this is the first instance).	UmbrellaInterface.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 11	Checkstyle Problem
+File contains tab characters (this is the first instance).	UmbrellaPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 17	Checkstyle Problem
+File contains tab characters (this is the first instance).	UserFactory.java	/oop18-beachmanager-medici-paoloni/src/controller	line 14	Checkstyle Problem
+File contains tab characters (this is the first instance).	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 19	Checkstyle Problem
+File contains tab characters (this is the first instance).	WorkDay.java	/oop18-beachmanager-medici-paoloni/src/model	line 5	Checkstyle Problem
+File contains tab characters (this is the first instance).	WorkDayInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 26	Checkstyle Problem
+File contains tab characters (this is the first instance).	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 27	Checkstyle Problem
+File contains tab characters (this is the first instance).	Workday.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 4	Checkstyle Problem
+File contains tab characters (this is the first instance).	WorkdaySchedulePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 26	Checkstyle Problem
+File contains tab characters (this is the first instance).	WorkingDay.java	/oop18-beachmanager-medici-paoloni/src/controller	line 7	Checkstyle Problem
+File contains tab characters (this is the first instance).	WorkingSchedule.java	/oop18-beachmanager-medici-paoloni/src/controller	line 9	Checkstyle Problem
+File contains tab characters (this is the first instance).	WorkingScheduleImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 10	Checkstyle Problem
+File contains tab characters (this is the first instance).	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 4	Checkstyle Problem
+File does not end with a newline.	Workday.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 0	Checkstyle Problem
+First sentence should end with a period.	AddEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 19	Checkstyle Problem
+First sentence should end with a period.	AddEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 52	Checkstyle Problem
+First sentence should end with a period.	AddEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 82	Checkstyle Problem
+First sentence should end with a period.	AddEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 104	Checkstyle Problem
+First sentence should end with a period.	AddEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 179	Checkstyle Problem
+First sentence should end with a period.	AddEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 218	Checkstyle Problem
+First sentence should end with a period.	AddEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 256	Checkstyle Problem
+First sentence should end with a period.	Employee.java	/oop18-beachmanager-medici-paoloni/src/model	line 12	Checkstyle Problem
+First sentence should end with a period.	Employee.java	/oop18-beachmanager-medici-paoloni/src/model	line 26	Checkstyle Problem
+First sentence should end with a period.	Employee.java	/oop18-beachmanager-medici-paoloni/src/model	line 34	Checkstyle Problem
+First sentence should end with a period.	Employee.java	/oop18-beachmanager-medici-paoloni/src/model	line 41	Checkstyle Problem
+First sentence should end with a period.	Employee.java	/oop18-beachmanager-medici-paoloni/src/model	line 49	Checkstyle Problem
+First sentence should end with a period.	Employee.java	/oop18-beachmanager-medici-paoloni/src/model	line 57	Checkstyle Problem
+First sentence should end with a period.	Employee.java	/oop18-beachmanager-medici-paoloni/src/model	line 69	Checkstyle Problem
+First sentence should end with a period.	EmployeeListConsumer.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 7	Checkstyle Problem
+First sentence should end with a period.	EmployeeManagementInterface.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 7	Checkstyle Problem
+First sentence should end with a period.	EmployeeManagementPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 25	Checkstyle Problem
+First sentence should end with a period.	EmployeeManagementPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 72	Checkstyle Problem
+First sentence should end with a period.	EmployeeManagementPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 114	Checkstyle Problem
+First sentence should end with a period.	EmployeeManagementPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 163	Checkstyle Problem
+First sentence should end with a period.	EmployeeManagementPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 172	Checkstyle Problem
+First sentence should end with a period.	EmployeeManagementPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 181	Checkstyle Problem
+First sentence should end with a period.	EmployeeManagementPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 190	Checkstyle Problem
+First sentence should end with a period.	EmployeesListPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 15	Checkstyle Problem
+First sentence should end with a period.	EmployeesListPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 31	Checkstyle Problem
+First sentence should end with a period.	EmployeesListPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 45	Checkstyle Problem
+First sentence should end with a period.	EmployeesListPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 72	Checkstyle Problem
+First sentence should end with a period.	Equipment.java	/oop18-beachmanager-medici-paoloni/src/model	line 7	Checkstyle Problem
+First sentence should end with a period.	Equipment.java	/oop18-beachmanager-medici-paoloni/src/model	line 27	Checkstyle Problem
+First sentence should end with a period.	Equipment.java	/oop18-beachmanager-medici-paoloni/src/model	line 32	Checkstyle Problem
+First sentence should end with a period.	Equipment.java	/oop18-beachmanager-medici-paoloni/src/model/equipment	line 27	Checkstyle Problem
+First sentence should end with a period.	Equipment.java	/oop18-beachmanager-medici-paoloni/src/model/equipment	line 32	Checkstyle Problem
+First sentence should end with a period.	EquipmentPaymentInterface.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 3	Checkstyle Problem
+First sentence should end with a period.	EquipmentPaymentPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 22	Checkstyle Problem
+First sentence should end with a period.	EquipmentPaymentPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 31	Checkstyle Problem
+First sentence should end with a period.	EquipmentPaymentPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 165	Checkstyle Problem
+First sentence should end with a period.	EquipmentPaymentPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 180	Checkstyle Problem
+First sentence should end with a period.	EquipmentPaymentPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 223	Checkstyle Problem
+First sentence should end with a period.	EquipmentPaymentPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 257	Checkstyle Problem
+First sentence should end with a period.	ErrorInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view	line 9	Checkstyle Problem
+First sentence should end with a period.	ErrorInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view	line 17	Checkstyle Problem
+First sentence should end with a period.	InfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view	line 15	Checkstyle Problem
+First sentence should end with a period.	InfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view	line 46	Checkstyle Problem
+First sentence should end with a period.	InfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view	line 54	Checkstyle Problem
+First sentence should end with a period.	LoadingScreen.java	/oop18-beachmanager-medici-paoloni/src/view	line 13	Checkstyle Problem
+First sentence should end with a period.	Main.java	/oop18-beachmanager-medici-paoloni/src/main	line 8	Checkstyle Problem
+First sentence should end with a period.	MainView.java	/oop18-beachmanager-medici-paoloni/src/view	line 103	Checkstyle Problem
+First sentence should end with a period.	MainView.java	/oop18-beachmanager-medici-paoloni/src/view	line 112	Checkstyle Problem
+First sentence should end with a period.	MainView.java	/oop18-beachmanager-medici-paoloni/src/view	line 121	Checkstyle Problem
+First sentence should end with a period.	MainView.java	/oop18-beachmanager-medici-paoloni/src/view	line 130	Checkstyle Problem
+First sentence should end with a period.	MainView.java	/oop18-beachmanager-medici-paoloni/src/view	line 139	Checkstyle Problem
+First sentence should end with a period.	Pair.java	/oop18-beachmanager-medici-paoloni/src/utils	line 14	Checkstyle Problem
+First sentence should end with a period.	Position.java	/oop18-beachmanager-medici-paoloni/src/utils	line 11	Checkstyle Problem
+First sentence should end with a period.	Position.java	/oop18-beachmanager-medici-paoloni/src/utils	line 16	Checkstyle Problem
+First sentence should end with a period.	Position.java	/oop18-beachmanager-medici-paoloni/src/utils	line 21	Checkstyle Problem
+First sentence should end with a period.	Position.java	/oop18-beachmanager-medici-paoloni/src/utils	line 32	Checkstyle Problem
+First sentence should end with a period.	Position.java	/oop18-beachmanager-medici-paoloni/src/utils	line 66	Checkstyle Problem
+First sentence should end with a period.	RemoveEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 13	Checkstyle Problem
+First sentence should end with a period.	RemoveEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 32	Checkstyle Problem
+First sentence should end with a period.	RemoveEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 65	Checkstyle Problem
+First sentence should end with a period.	SideMenu.java	/oop18-beachmanager-medici-paoloni/src/view/menus	line 7	Checkstyle Problem
+First sentence should end with a period.	SideMenu.java	/oop18-beachmanager-medici-paoloni/src/view/menus	line 25	Checkstyle Problem
+First sentence should end with a period.	SunBench.java	/oop18-beachmanager-medici-paoloni/src/model	line 17	Checkstyle Problem
+First sentence should end with a period.	UmbrellaButton.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 16	Checkstyle Problem
+First sentence should end with a period.	UmbrellaButton.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 31	Checkstyle Problem
+First sentence should end with a period.	UmbrellaButton.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 58	Checkstyle Problem
+First sentence should end with a period.	UmbrellaInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 17	Checkstyle Problem
+First sentence should end with a period.	UmbrellaInterface.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 11	Checkstyle Problem
+First sentence should end with a period.	UmbrellaPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 9	Checkstyle Problem
+First sentence should end with a period.	UmbrellaPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 22	Checkstyle Problem
+First sentence should end with a period.	UmbrellaPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 29	Checkstyle Problem
+First sentence should end with a period.	UmbrellaPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 35	Checkstyle Problem
+First sentence should end with a period.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 87	Checkstyle Problem
+First sentence should end with a period.	WorkDayInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 18	Checkstyle Problem
+First sentence should end with a period.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 19	Checkstyle Problem
+First sentence should end with a period.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 27	Checkstyle Problem
+First sentence should end with a period.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 60	Checkstyle Problem
+First sentence should end with a period.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 156	Checkstyle Problem
+First sentence should end with a period.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 198	Checkstyle Problem
+First sentence should end with a period.	WorkdaySchedulePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 18	Checkstyle Problem
+First sentence should end with a period.	WorkdaySchedulePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 108	Checkstyle Problem
+First sentence should end with a period.	WorkdaySchedulePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 128	Checkstyle Problem
+Inner assignments should be avoided.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 148	Checkstyle Problem
+Line has trailing spaces.	Booking.java	/oop18-beachmanager-medici-paoloni/src/controller	line 39	Checkstyle Problem
+Line has trailing spaces.	EmployeeManagementPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 79	Checkstyle Problem
+Line has trailing spaces.	EmployeeManagementPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 83	Checkstyle Problem
+Line has trailing spaces.	EmployeesListPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 42	Checkstyle Problem
+Line has trailing spaces.	EmployeesListPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 59	Checkstyle Problem
+Line has trailing spaces.	EmployeesListPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 82	Checkstyle Problem
+Line has trailing spaces.	Equipment.java	/oop18-beachmanager-medici-paoloni/src/model	line 22	Checkstyle Problem
+Line has trailing spaces.	Equipment.java	/oop18-beachmanager-medici-paoloni/src/model/equipment	line 22	Checkstyle Problem
+Line has trailing spaces.	EquipmentPaymentPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 123	Checkstyle Problem
+Line has trailing spaces.	EquipmentPaymentPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 251	Checkstyle Problem
+Line has trailing spaces.	EquipmentPaymentPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 254	Checkstyle Problem
+Line has trailing spaces.	ErrorInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view	line 28	Checkstyle Problem
+Line has trailing spaces.	LoadingScreen.java	/oop18-beachmanager-medici-paoloni/src/view	line 37	Checkstyle Problem
+Line has trailing spaces.	Main.java	/oop18-beachmanager-medici-paoloni/src/main	line 16	Checkstyle Problem
+Line has trailing spaces.	Main.java	/oop18-beachmanager-medici-paoloni/src/main	line 36	Checkstyle Problem
+Line has trailing spaces.	RemoveEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 50	Checkstyle Problem
+Line has trailing spaces.	RentalEquipmentBooking.java	/oop18-beachmanager-medici-paoloni/src/controller	line 6	Checkstyle Problem
+Line has trailing spaces.	RentalEquipmentBooking.java	/oop18-beachmanager-medici-paoloni/src/controller	line 12	Checkstyle Problem
+Line has trailing spaces.	Shift.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 11	Checkstyle Problem
+Line has trailing spaces.	SideMenu.java	/oop18-beachmanager-medici-paoloni/src/view/menus	line 30	Checkstyle Problem
+Line has trailing spaces.	SideMenu.java	/oop18-beachmanager-medici-paoloni/src/view/menus	line 37	Checkstyle Problem
+Line has trailing spaces.	SideMenu.java	/oop18-beachmanager-medici-paoloni/src/view/menus	line 42	Checkstyle Problem
+Line has trailing spaces.	SideMenu.java	/oop18-beachmanager-medici-paoloni/src/view/menus	line 47	Checkstyle Problem
+Line has trailing spaces.	SideMenu.java	/oop18-beachmanager-medici-paoloni/src/view/menus	line 52	Checkstyle Problem
+Line has trailing spaces.	SideMenu.java	/oop18-beachmanager-medici-paoloni/src/view/menus	line 55	Checkstyle Problem
+Line has trailing spaces.	SideMenu.java	/oop18-beachmanager-medici-paoloni/src/view/menus	line 58	Checkstyle Problem
+Line has trailing spaces.	SideMenu.java	/oop18-beachmanager-medici-paoloni/src/view/menus	line 61	Checkstyle Problem
+Line has trailing spaces.	SideMenu.java	/oop18-beachmanager-medici-paoloni/src/view/menus	line 63	Checkstyle Problem
+Line has trailing spaces.	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model	line 46	Checkstyle Problem
+Line has trailing spaces.	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model	line 52	Checkstyle Problem
+Line has trailing spaces.	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model/equipment	line 48	Checkstyle Problem
+Line has trailing spaces.	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model/equipment	line 54	Checkstyle Problem
+Line has trailing spaces.	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model/equipment	line 57	Checkstyle Problem
+Line has trailing spaces.	UmbrellaInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 43	Checkstyle Problem
+Line has trailing spaces.	UmbrellaInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 48	Checkstyle Problem
+Line has trailing spaces.	UmbrellaInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 52	Checkstyle Problem
+Line has trailing spaces.	UmbrellaInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 56	Checkstyle Problem
+Line has trailing spaces.	UmbrellaInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 63	Checkstyle Problem
+Line has trailing spaces.	UmbrellaInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 66	Checkstyle Problem
+Line has trailing spaces.	UmbrellaInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 75	Checkstyle Problem
+Line has trailing spaces.	UmbrellaInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 77	Checkstyle Problem
+Line has trailing spaces.	UmbrellaPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 27	Checkstyle Problem
+Line has trailing spaces.	UmbrellaPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 45	Checkstyle Problem
+Line has trailing spaces.	UserFactory.java	/oop18-beachmanager-medici-paoloni/src/controller	line 33	Checkstyle Problem
+Line has trailing spaces.	WorkDayInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 68	Checkstyle Problem
+Line has trailing spaces.	WorkdaySchedulePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 67	Checkstyle Problem
+Line has trailing spaces.	WorkdaySchedulePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 72	Checkstyle Problem
+Line has trailing spaces.	WorkdaySchedulePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 76	Checkstyle Problem
+Line has trailing spaces.	WorkdaySchedulePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 92	Checkstyle Problem
+Line has trailing spaces.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 20	Checkstyle Problem
+Missing a Javadoc comment.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 26	Checkstyle Problem
+Missing a Javadoc comment.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 36	Checkstyle Problem
+Missing a Javadoc comment.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 126	Checkstyle Problem
+Missing a Javadoc comment.	BeachManagerManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 12	Checkstyle Problem
+Missing a Javadoc comment.	BeachManagerManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 14	Checkstyle Problem
+Missing a Javadoc comment.	BeachManagerManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 16	Checkstyle Problem
+Missing a Javadoc comment.	BeachManagerManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 18	Checkstyle Problem
+Missing a Javadoc comment.	BeachManagerManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 20	Checkstyle Problem
+Missing a Javadoc comment.	BeachManagerManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 22	Checkstyle Problem
+Missing a Javadoc comment.	BeachManagerManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 24	Checkstyle Problem
+Missing a Javadoc comment.	BeachManagerManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 26	Checkstyle Problem
+Missing a Javadoc comment.	BeachManagerManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 28	Checkstyle Problem
+Missing a Javadoc comment.	BeachManagerManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 30	Checkstyle Problem
+Missing a Javadoc comment.	BeachManagerManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 32	Checkstyle Problem
+Missing a Javadoc comment.	Booking.java	/oop18-beachmanager-medici-paoloni/src/controller	line 8	Checkstyle Problem
+Missing a Javadoc comment.	Booking.java	/oop18-beachmanager-medici-paoloni/src/controller	line 13	Checkstyle Problem
+Missing a Javadoc comment.	Booking.java	/oop18-beachmanager-medici-paoloni/src/controller	line 18	Checkstyle Problem
+Missing a Javadoc comment.	Client.java	/oop18-beachmanager-medici-paoloni/src/model	line 5	Checkstyle Problem
+Missing a Javadoc comment.	Client.java	/oop18-beachmanager-medici-paoloni/src/model	line 7	Checkstyle Problem
+Missing a Javadoc comment.	Client.java	/oop18-beachmanager-medici-paoloni/src/model	line 9	Checkstyle Problem
+Missing a Javadoc comment.	ClientImpl.java	/oop18-beachmanager-medici-paoloni/src/model	line 5	Checkstyle Problem
+Missing a Javadoc comment.	ClientImpl.java	/oop18-beachmanager-medici-paoloni/src/model	line 11	Checkstyle Problem
+Missing a Javadoc comment.	Employee.java	/oop18-beachmanager-medici-paoloni/src/model	line 5	Checkstyle Problem
+Missing a Javadoc comment.	Employee.java	/oop18-beachmanager-medici-paoloni/src/model	line 65	Checkstyle Problem
+Missing a Javadoc comment.	EmployeeConstants.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 3	Checkstyle Problem
+Missing a Javadoc comment.	EmployeeInterface.java	/oop18-beachmanager-medici-paoloni/src/model	line 8	Checkstyle Problem
+Missing a Javadoc comment.	EmployeeInterface.java	/oop18-beachmanager-medici-paoloni/src/model	line 10	Checkstyle Problem
+Missing a Javadoc comment.	EmployeeInterface.java	/oop18-beachmanager-medici-paoloni/src/model	line 12	Checkstyle Problem
+Missing a Javadoc comment.	EmployeeInterface.java	/oop18-beachmanager-medici-paoloni/src/model	line 14	Checkstyle Problem
+Missing a Javadoc comment.	EmployeeListConsumer.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 5	Checkstyle Problem
+Missing a Javadoc comment.	EmployeeManagementInterface.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 5	Checkstyle Problem
+Missing a Javadoc comment.	Equipment.java	/oop18-beachmanager-medici-paoloni/src/model	line 5	Checkstyle Problem
+Missing a Javadoc comment.	Equipment.java	/oop18-beachmanager-medici-paoloni/src/model/equipment	line 5	Checkstyle Problem
+Missing a Javadoc comment.	EquipmentPaymentPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 74	Checkstyle Problem
+Missing a Javadoc comment.	ErrorInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view	line 22	Checkstyle Problem
+Missing a Javadoc comment.	LoadingScreen.java	/oop18-beachmanager-medici-paoloni/src/view	line 31	Checkstyle Problem
+Missing a Javadoc comment.	Main.java	/oop18-beachmanager-medici-paoloni/src/main	line 15	Checkstyle Problem
+Missing a Javadoc comment.	MainView.java	/oop18-beachmanager-medici-paoloni/src/view	line 64	Checkstyle Problem
+Missing a Javadoc comment.	Pair.java	/oop18-beachmanager-medici-paoloni/src/utils	line 31	Checkstyle Problem
+Missing a Javadoc comment.	Pair.java	/oop18-beachmanager-medici-paoloni/src/utils	line 34	Checkstyle Problem
+Missing a Javadoc comment.	Pair.java	/oop18-beachmanager-medici-paoloni/src/utils	line 37	Checkstyle Problem
+Missing a Javadoc comment.	Person.java	/oop18-beachmanager-medici-paoloni/src/model	line 5	Checkstyle Problem
+Missing a Javadoc comment.	Person.java	/oop18-beachmanager-medici-paoloni/src/model	line 7	Checkstyle Problem
+Missing a Javadoc comment.	Person.java	/oop18-beachmanager-medici-paoloni/src/model	line 9	Checkstyle Problem
+Missing a Javadoc comment.	Person.java	/oop18-beachmanager-medici-paoloni/src/model	line 11	Checkstyle Problem
+Missing a Javadoc comment.	RentalEquipmentBooking.java	/oop18-beachmanager-medici-paoloni/src/controller	line 5	Checkstyle Problem
+Missing a Javadoc comment.	RentalEquipmentBooking.java	/oop18-beachmanager-medici-paoloni/src/controller	line 7	Checkstyle Problem
+Missing a Javadoc comment.	RentalEquipmentBooking.java	/oop18-beachmanager-medici-paoloni/src/controller	line 9	Checkstyle Problem
+Missing a Javadoc comment.	RentalEquipmentBooking.java	/oop18-beachmanager-medici-paoloni/src/controller	line 11	Checkstyle Problem
+Missing a Javadoc comment.	Shift.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 3	Checkstyle Problem
+Missing a Javadoc comment.	Shift.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 4	Checkstyle Problem
+Missing a Javadoc comment.	Shift.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 5	Checkstyle Problem
+Missing a Javadoc comment.	SimpleUser.java	/oop18-beachmanager-medici-paoloni/src/model	line 5	Checkstyle Problem
+Missing a Javadoc comment.	SimpleUser.java	/oop18-beachmanager-medici-paoloni/src/model	line 11	Checkstyle Problem
+Missing a Javadoc comment.	UmbrellaConstants.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 11	Checkstyle Problem
+Missing a Javadoc comment.	UmbrellaConstants.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 12	Checkstyle Problem
+Missing a Javadoc comment.	UmbrellaConstants.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 13	Checkstyle Problem
+Missing a Javadoc comment.	UmbrellaConstants.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 16	Checkstyle Problem
+Missing a Javadoc comment.	UserFactory.java	/oop18-beachmanager-medici-paoloni/src/controller	line 12	Checkstyle Problem
+Missing a Javadoc comment.	UserFactory.java	/oop18-beachmanager-medici-paoloni/src/controller	line 14	Checkstyle Problem
+Missing a Javadoc comment.	UserFactory.java	/oop18-beachmanager-medici-paoloni/src/controller	line 16	Checkstyle Problem
+Missing a Javadoc comment.	UserFactory.java	/oop18-beachmanager-medici-paoloni/src/controller	line 18	Checkstyle Problem
+Missing a Javadoc comment.	UserFactory.java	/oop18-beachmanager-medici-paoloni/src/controller	line 20	Checkstyle Problem
+Missing a Javadoc comment.	UserFactory.java	/oop18-beachmanager-medici-paoloni/src/controller	line 22	Checkstyle Problem
+Missing a Javadoc comment.	UserFactory.java	/oop18-beachmanager-medici-paoloni/src/controller	line 24	Checkstyle Problem
+Missing a Javadoc comment.	UserFactory.java	/oop18-beachmanager-medici-paoloni/src/controller	line 26	Checkstyle Problem
+Missing a Javadoc comment.	UserFactory.java	/oop18-beachmanager-medici-paoloni/src/controller	line 28	Checkstyle Problem
+Missing a Javadoc comment.	UserFactory.java	/oop18-beachmanager-medici-paoloni/src/controller	line 30	Checkstyle Problem
+Missing a Javadoc comment.	UserFactory.java	/oop18-beachmanager-medici-paoloni/src/controller	line 32	Checkstyle Problem
+Missing a Javadoc comment.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 17	Checkstyle Problem
+Missing a Javadoc comment.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 23	Checkstyle Problem
+Missing a Javadoc comment.	WorkDay.java	/oop18-beachmanager-medici-paoloni/src/model	line 3	Checkstyle Problem
+Missing a Javadoc comment.	WorkDay.java	/oop18-beachmanager-medici-paoloni/src/model	line 5	Checkstyle Problem
+Missing a Javadoc comment.	WorkDay.java	/oop18-beachmanager-medici-paoloni/src/model	line 5	Checkstyle Problem
+Missing a Javadoc comment.	WorkDay.java	/oop18-beachmanager-medici-paoloni/src/model	line 5	Checkstyle Problem
+Missing a Javadoc comment.	WorkDay.java	/oop18-beachmanager-medici-paoloni/src/model	line 5	Checkstyle Problem
+Missing a Javadoc comment.	WorkDay.java	/oop18-beachmanager-medici-paoloni/src/model	line 5	Checkstyle Problem
+Missing a Javadoc comment.	WorkDay.java	/oop18-beachmanager-medici-paoloni/src/model	line 5	Checkstyle Problem
+Missing a Javadoc comment.	WorkDay.java	/oop18-beachmanager-medici-paoloni/src/model	line 5	Checkstyle Problem
+Missing a Javadoc comment.	WorkDay.java	/oop18-beachmanager-medici-paoloni/src/model	line 5	Checkstyle Problem
+Missing a Javadoc comment.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 208	Checkstyle Problem
+Missing a Javadoc comment.	Workday.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 3	Checkstyle Problem
+Missing a Javadoc comment.	Workday.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 4	Checkstyle Problem
+Missing a Javadoc comment.	Workday.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 5	Checkstyle Problem
+Missing a Javadoc comment.	Workday.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 6	Checkstyle Problem
+Missing a Javadoc comment.	Workday.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 7	Checkstyle Problem
+Missing a Javadoc comment.	Workday.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 8	Checkstyle Problem
+Missing a Javadoc comment.	Workday.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 9	Checkstyle Problem
+Missing a Javadoc comment.	Workday.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 10	Checkstyle Problem
+Missing a Javadoc comment.	WorkdaySchedulePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 48	Checkstyle Problem
+Missing a Javadoc comment.	WorkingDay.java	/oop18-beachmanager-medici-paoloni/src/controller	line 6	Checkstyle Problem
+Missing a Javadoc comment.	WorkingDay.java	/oop18-beachmanager-medici-paoloni/src/controller	line 8	Checkstyle Problem
+Missing a Javadoc comment.	WorkingDay.java	/oop18-beachmanager-medici-paoloni/src/controller	line 10	Checkstyle Problem
+Missing a Javadoc comment.	WorkingDay.java	/oop18-beachmanager-medici-paoloni/src/controller	line 12	Checkstyle Problem
+Missing a Javadoc comment.	WorkingDay.java	/oop18-beachmanager-medici-paoloni/src/controller	line 14	Checkstyle Problem
+Missing a Javadoc comment.	WorkingDay.java	/oop18-beachmanager-medici-paoloni/src/controller	line 16	Checkstyle Problem
+Missing a Javadoc comment.	WorkingSchedule.java	/oop18-beachmanager-medici-paoloni/src/controller	line 7	Checkstyle Problem
+Missing a Javadoc comment.	WorkingSchedule.java	/oop18-beachmanager-medici-paoloni/src/controller	line 9	Checkstyle Problem
+Missing a Javadoc comment.	WorkingScheduleImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 9	Checkstyle Problem
+Missing a Javadoc comment.	WorkingScheduleImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 13	Checkstyle Problem
+Missing a Javadoc comment.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 3	Checkstyle Problem
+Missing a Javadoc comment.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 4	Checkstyle Problem
+Missing a Javadoc comment.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 5	Checkstyle Problem
+Missing a Javadoc comment.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 6	Checkstyle Problem
+Missing a Javadoc comment.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 7	Checkstyle Problem
+Missing a Javadoc comment.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 8	Checkstyle Problem
+Missing a Javadoc comment.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 9	Checkstyle Problem
+Missing a Javadoc comment.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 10	Checkstyle Problem
+Missing a Javadoc comment.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 11	Checkstyle Problem
+Missing a Javadoc comment.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 12	Checkstyle Problem
+Missing a Javadoc comment.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 13	Checkstyle Problem
+Missing a Javadoc comment.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 14	Checkstyle Problem
+Missing a Javadoc comment.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 15	Checkstyle Problem
+Parameter actionEvent should be final.	InfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view	line 65	Checkstyle Problem
+Parameter arg0 should be final.	EquipmentPaymentPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 95	Checkstyle Problem
+Parameter arg0 should be final.	EquipmentPaymentPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 100	Checkstyle Problem
+Parameter arg0 should be final.	EquipmentPaymentPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 105	Checkstyle Problem
+Parameter args should be final.	Main.java	/oop18-beachmanager-medici-paoloni/src/main	line 15	Checkstyle Problem
+Parameter birthdate should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 209	Checkstyle Problem
+Parameter birthdate should be final.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 110	Checkstyle Problem
+Parameter birthDate should be final.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 32	Checkstyle Problem
+Parameter birthDate should be final.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 38	Checkstyle Problem
+Parameter birthDate should be final.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 44	Checkstyle Problem
+Parameter birthday should be final.	Employee.java	/oop18-beachmanager-medici-paoloni/src/model	line 18	Checkstyle Problem
+Parameter birthday should be final.	Employee.java	/oop18-beachmanager-medici-paoloni/src/model	line 65	Checkstyle Problem
+Parameter booking should be final.	EquipmentPaymentPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 74	Checkstyle Problem
+Parameter booking should be final.	UmbrellaInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 41	Checkstyle Problem
+Parameter client should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 70	Checkstyle Problem
+Parameter client should be final.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 72	Checkstyle Problem
+Parameter column should be final.	UmbrellaButton.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 39	Checkstyle Problem
+Parameter cost should be final.	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model/equipment	line 23	Checkstyle Problem
+Parameter date should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 126	Checkstyle Problem
+Parameter date should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 148	Checkstyle Problem
+Parameter e should be final.	AddEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 191	Checkstyle Problem
+Parameter e should be final.	AddEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 197	Checkstyle Problem
+Parameter e should be final.	AddEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 203	Checkstyle Problem
+Parameter e should be final.	AddEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 229	Checkstyle Problem
+Parameter e should be final.	AddEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 235	Checkstyle Problem
+Parameter e should be final.	AddEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 241	Checkstyle Problem
+Parameter e should be final.	LoadingScreen.java	/oop18-beachmanager-medici-paoloni/src/view	line 40	Checkstyle Problem
+Parameter e should be final.	UmbrellaButton.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 63	Checkstyle Problem
+Parameter e should be final.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 138	Checkstyle Problem
+Parameter e should be final.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 208	Checkstyle Problem
+Parameter emi should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 191	Checkstyle Problem
+Parameter emp should be final.	EmployeesListPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 50	Checkstyle Problem
+Parameter employee should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 126	Checkstyle Problem
+Parameter employee should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 196	Checkstyle Problem
+Parameter employee should be final.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 79	Checkstyle Problem
+Parameter employeeList should be final.	EmployeeManagementPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 200	Checkstyle Problem
+Parameter employeeList should be final.	RemoveEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 38	Checkstyle Problem
+Parameter employeeList should be final.	WorkdaySchedulePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 48	Checkstyle Problem
+Parameter employeeList should be final.	WorkdaySchedulePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 123	Checkstyle Problem
+Parameter employeesList should be final.	EmployeesListPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 35	Checkstyle Problem
+Parameter equipment should be final.	Booking.java	/oop18-beachmanager-medici-paoloni/src/controller	line 22	Checkstyle Problem
+Parameter equipment should be final.	Booking.java	/oop18-beachmanager-medici-paoloni/src/controller	line 28	Checkstyle Problem
+Parameter first should be final.	Pair.java	/oop18-beachmanager-medici-paoloni/src/utils	line 20	Checkstyle Problem
+Parameter first should be final.	Pair.java	/oop18-beachmanager-medici-paoloni/src/utils	line 31	Checkstyle Problem
+Parameter frame should be final.	UmbrellaInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 41	Checkstyle Problem
+Parameter g should be final.	LoadingScreen.java	/oop18-beachmanager-medici-paoloni/src/view	line 63	Checkstyle Problem
+Parameter i should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 284	Checkstyle Problem
+Parameter i should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 288	Checkstyle Problem
+Parameter id should be final.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 38	Checkstyle Problem
+Parameter isVisibile should be final.	InfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view	line 50	Checkstyle Problem
+Parameter j should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 284	Checkstyle Problem
+Parameter j should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 288	Checkstyle Problem
+Parameter lastName should be final.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 32	Checkstyle Problem
+Parameter lastName should be final.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 38	Checkstyle Problem
+Parameter lastName should be final.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 44	Checkstyle Problem
+Parameter management should be final.	AddEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 56	Checkstyle Problem
+Parameter management should be final.	EmployeeManagementPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 77	Checkstyle Problem
+Parameter management should be final.	RemoveEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 38	Checkstyle Problem
+Parameter management should be final.	UmbrellaPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 42	Checkstyle Problem
+Parameter management should be final.	WorkDayInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 37	Checkstyle Problem
+Parameter management should be final.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 63	Checkstyle Problem
+Parameter management should be final.	WorkdaySchedulePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 48	Checkstyle Problem
+Parameter manager should be final.	UmbrellaButton.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 39	Checkstyle Problem
+Parameter manager should be final.	UmbrellaButton.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 63	Checkstyle Problem
+Parameter map should be final.	WorkingScheduleImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 13	Checkstyle Problem
+Parameter month should be final.	Workmonth.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 18	Checkstyle Problem
+Parameter name should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 209	Checkstyle Problem
+Parameter name should be final.	Employee.java	/oop18-beachmanager-medici-paoloni/src/model	line 18	Checkstyle Problem
+Parameter name should be final.	Employee.java	/oop18-beachmanager-medici-paoloni/src/model	line 38	Checkstyle Problem
+Parameter name should be final.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 32	Checkstyle Problem
+Parameter name should be final.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 38	Checkstyle Problem
+Parameter name should be final.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 44	Checkstyle Problem
+Parameter name should be final.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 110	Checkstyle Problem
+Parameter names should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 225	Checkstyle Problem
+Parameter names should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 250	Checkstyle Problem
+Parameter names should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 296	Checkstyle Problem
+Parameter newEmployeeList should be final.	EmployeesListPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 67	Checkstyle Problem
+Parameter newEmployeeList should be final.	RemoveEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 60	Checkstyle Problem
+Parameter numSunBench should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 70	Checkstyle Problem
+Parameter numUmbrellas should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 70	Checkstyle Problem
+Parameter parent should be final.	ErrorInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view	line 22	Checkstyle Problem
+Parameter parent should be final.	InfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view	line 34	Checkstyle Problem
+Parameter parent should be final.	SideMenu.java	/oop18-beachmanager-medici-paoloni/src/view/menus	line 28	Checkstyle Problem
+Parameter parent should be final.	WorkDayInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 36	Checkstyle Problem
+Parameter person should be final.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 65	Checkstyle Problem
+Parameter pos should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 45	Checkstyle Problem
+Parameter pos should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 58	Checkstyle Problem
+Parameter pos should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 108	Checkstyle Problem
+Parameter pos should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 174	Checkstyle Problem
+Parameter pos should be final.	Position.java	/oop18-beachmanager-medici-paoloni/src/utils	line 71	Checkstyle Problem
+Parameter position should be final.	Position.java	/oop18-beachmanager-medici-paoloni/src/utils	line 38	Checkstyle Problem
+Parameter position should be final.	SunBench.java	/oop18-beachmanager-medici-paoloni/src/model	line 22	Checkstyle Problem
+Parameter position should be final.	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model	line 23	Checkstyle Problem
+Parameter position should be final.	Umbrella.java	/oop18-beachmanager-medici-paoloni/src/model/equipment	line 23	Checkstyle Problem
+Parameter position should be final.	UmbrellaInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 41	Checkstyle Problem
+Parameter r should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 225	Checkstyle Problem
+Parameter r should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 250	Checkstyle Problem
+Parameter r should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 296	Checkstyle Problem
+Parameter registrationDate should be final.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 38	Checkstyle Problem
+Parameter rent should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 288	Checkstyle Problem
+Parameter row should be final.	UmbrellaButton.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 39	Checkstyle Problem
+Parameter second should be final.	Pair.java	/oop18-beachmanager-medici-paoloni/src/utils	line 20	Checkstyle Problem
+Parameter second should be final.	Pair.java	/oop18-beachmanager-medici-paoloni/src/utils	line 37	Checkstyle Problem
+Parameter selectedDay should be final.	WorkDayInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 36	Checkstyle Problem
+Parameter selectedDay should be final.	WorkDayPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 208	Checkstyle Problem
+Parameter selectedMonth should be final.	WorkDayInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 36	Checkstyle Problem
+Parameter selectedYear should be final.	WorkDayInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 36	Checkstyle Problem
+Parameter shift should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 126	Checkstyle Problem
+Parameter shift should be final.	Shift.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 9	Checkstyle Problem
+Parameter size should be final.	UmbrellaButton.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 39	Checkstyle Problem
+Parameter surname should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 209	Checkstyle Problem
+Parameter surname should be final.	Employee.java	/oop18-beachmanager-medici-paoloni/src/model	line 18	Checkstyle Problem
+Parameter surname should be final.	Employee.java	/oop18-beachmanager-medici-paoloni/src/model	line 53	Checkstyle Problem
+Parameter surname should be final.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 110	Checkstyle Problem
+Parameter surnames should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 225	Checkstyle Problem
+Parameter surnames should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 250	Checkstyle Problem
+Parameter surnames should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 296	Checkstyle Problem
+Parameter textToShow should be final.	ErrorInfoDialog.java	/oop18-beachmanager-medici-paoloni/src/view	line 22	Checkstyle Problem
+Parameter userFactory should be final.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 36	Checkstyle Problem
+Parameter userFactory should be final.	EmployeeManagementPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 77	Checkstyle Problem
+Redundant 'final' modifier.	EmployeeInterface.java	/oop18-beachmanager-medici-paoloni/src/model	line 10	Checkstyle Problem
+Redundant 'final' modifier.	EmployeeInterface.java	/oop18-beachmanager-medici-paoloni/src/model	line 10	Checkstyle Problem
+Redundant 'final' modifier.	EmployeeInterface.java	/oop18-beachmanager-medici-paoloni/src/model	line 12	Checkstyle Problem
+Redundant 'public' modifier.	BeachManagerManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 14	Checkstyle Problem
+Redundant 'public' modifier.	BeachManagerManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 16	Checkstyle Problem
+Redundant 'public' modifier.	BeachManagerManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 18	Checkstyle Problem
+Redundant 'public' modifier.	BeachManagerManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 20	Checkstyle Problem
+Redundant 'public' modifier.	BeachManagerManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 22	Checkstyle Problem
+Redundant 'public' modifier.	BeachManagerManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 24	Checkstyle Problem
+Redundant 'public' modifier.	BeachManagerManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 26	Checkstyle Problem
+Unused @param tag for 'birthday'.	Employee.java	/oop18-beachmanager-medici-paoloni/src/model	line 59	Checkstyle Problem
+Unused @param tag for 'booking:'.	UmbrellaButton.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 37	Checkstyle Problem
+Unused @param tag for 'column:'.	UmbrellaButton.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 35	Checkstyle Problem
+Unused @param tag for 'row:'.	UmbrellaButton.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 34	Checkstyle Problem
+Unused @param tag for 'screenHeight'.	UmbrellaPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 39	Checkstyle Problem
+Unused @param tag for 'screenWidth'.	UmbrellaPanel.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 38	Checkstyle Problem
+Unused @param tag for 'size:'.	UmbrellaButton.java	/oop18-beachmanager-medici-paoloni/src/view/umbrella	line 36	Checkstyle Problem
+Unused @param tag for 'userFactory'.	RemoveEmployeePanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee/subpanel	line 36	Checkstyle Problem
+Unused import - controller.Booking.	MainView.java	/oop18-beachmanager-medici-paoloni/src/view	line 12	Checkstyle Problem
+Unused import - controller.UserFactoryImpl.	EmployeeManagementPanel.java	/oop18-beachmanager-medici-paoloni/src/view/employee	line 18	Checkstyle Problem
+Unused import - view.employee.EmployeeManagementInterface.	UserFactory.java	/oop18-beachmanager-medici-paoloni/src/controller	line 10	Checkstyle Problem
+Unused import - view.employee.EmployeeManagementInterface.	UserFactoryImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 15	Checkstyle Problem
+Using the '.*' form of import should be avoided - java.*.	WorkingScheduleImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 2	Checkstyle Problem
+Using the '.*' form of import should be avoided - java.util.*.	WorkingScheduleImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 7	Checkstyle Problem
+Utility classes should not have a public or default constructor.	Main.java	/oop18-beachmanager-medici-paoloni/src/main	line 13	Checkstyle Problem
+Utility classes should not have a public or default constructor.	UmbrellaConstants.java	/oop18-beachmanager-medici-paoloni/src/utils/constants	line 8	Checkstyle Problem
+Variable 'cardLayout' must be private and have accessor methods.	MainView.java	/oop18-beachmanager-medici-paoloni/src/view	line 59	Checkstyle Problem
+Variable 'employesShift' must be private and have accessor methods.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 30	Checkstyle Problem
+Variable 'mainFrame' must be private and have accessor methods.	MainView.java	/oop18-beachmanager-medici-paoloni/src/view	line 53	Checkstyle Problem
+Variable 'mainPanel' must be private and have accessor methods.	MainView.java	/oop18-beachmanager-medici-paoloni/src/view	line 56	Checkstyle Problem
+Variable 'map' must be private and have accessor methods.	WorkingScheduleImpl.java	/oop18-beachmanager-medici-paoloni/src/controller	line 11	Checkstyle Problem
+Variable 'menuBar' must be private and have accessor methods.	MainView.java	/oop18-beachmanager-medici-paoloni/src/view	line 62	Checkstyle Problem
+Variable 'umbrellaClient' must be private and have accessor methods.	BeachManagement.java	/oop18-beachmanager-medici-paoloni/src/controller	line 28	Checkstyle Problem

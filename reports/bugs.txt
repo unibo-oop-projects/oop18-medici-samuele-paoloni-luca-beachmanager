@@ -1,0 +1,5 @@
+utils/Position.java:72 utils.Position defines equals(Position) method and uses Object.equals(Object) [Scary(8), Normal confidence]
+utils/Position.java:72 utils.Position defines equals and uses Object.hashCode() [Of Concern(16), Normal confidence]
+controller/BeachManagement.java:201 java.util.Map<utils.constants.Shift,model.Employee> is incompatible with expected argument type java.util.Date in controller.BeachManagement.removeEmployee(Employee) [Scariest(1), High confidence]
+controller/BeachManagement.java:201 java.util.Map<utils.constants.Shift,model.Employee> is incompatible with expected argument type java.util.Date in controller.BeachManagement.removeEmployee(Employee) [Scariest(1), High confidence]
+model/ClientImpl.java:20 Unwritten field: model.ClientImpl.id [Troubling(12), Normal confidence]

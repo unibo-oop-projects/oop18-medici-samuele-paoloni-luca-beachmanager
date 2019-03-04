@@ -1,0 +1,132 @@
+Found a 14 line (139 tokens) duplication in the following files: 
+Starting at line 127 of /home/danysk/git/oop18-medici-samuele-paoloni-luca-beachmanager/src/controller/BeachManagement.java
+Starting at line 152 of /home/danysk/git/oop18-medici-samuele-paoloni-luca-beachmanager/src/controller/BeachManagement.java
+
+		Date[] dates = this.employesShift.keySet().toArray(new Date[this.employesShift.size()]);
+
+		Calendar cal = Calendar.getInstance();
+		cal.setTime(date);
+		int turnDay = cal.get(Calendar.DAY_OF_MONTH);
+		int turnMonth = cal.get(Calendar.MONTH);
+
+		for (int i = 0; i < dates.length; i++) {
+			cal.setTime(dates[i]);
+			int mapDay = cal.get(Calendar.DAY_OF_MONTH);
+			int mapMonth = cal.get(Calendar.MONTH);
+
+			if (mapDay == turnDay && turnMonth == mapMonth) {
+				Map<Shift, Employee> shiftMap = this.employesShift.get(dates[i]);
+=====================================================================
+Found a 33 line (86 tokens) duplication in the following files: 
+Starting at line 25 of /home/danysk/git/oop18-medici-samuele-paoloni-luca-beachmanager/src/model/Umbrella.java
+Starting at line 26 of /home/danysk/git/oop18-medici-samuele-paoloni-luca-beachmanager/src/model/equipment/Umbrella.java
+
+		this.isOccupied = false;
+	}
+	
+	@Override
+	public double getCost() {
+		return new Double(this.cost);
+	}
+
+	@Override
+	public Position getPosition() {
+		return new Position(this.position);
+	}
+
+	@Override
+	public boolean isAlreadyOccupied() {
+		return new Boolean(this.isOccupied);
+	}
+
+	@Override
+	public void rent() {
+		this.isOccupied = true;
+		
+	}
+
+	@Override
+	public void giveBack() {
+		this.isOccupied = false;
+		
+	}
+ 
+
+
+}
+=====================================================================
+Found a 30 line (81 tokens) duplication in the following files: 
+Starting at line 24 of /home/danysk/git/oop18-medici-samuele-paoloni-luca-beachmanager/src/model/SunBench.java
+Starting at line 26 of /home/danysk/git/oop18-medici-samuele-paoloni-luca-beachmanager/src/model/Umbrella.java
+Starting at line 27 of /home/danysk/git/oop18-medici-samuele-paoloni-luca-beachmanager/src/model/equipment/Umbrella.java
+
+	}
+
+	@Override
+	public double getCost() {
+		return new Double(this.cost);
+	}
+
+	@Override
+	public Position getPosition() {
+		return new Position(this.position);
+	}
+
+	@Override
+	public boolean isAlreadyOccupied() {
+		return new Boolean(this.isOccupied);
+	}
+
+	@Override
+	public void rent() {
+		this.isOccupied = true;
+
+	}
+
+	@Override
+	public void giveBack() {
+		this.isOccupied = false;
+
+	}
+
+}
+=====================================================================
+Found a 8 line (79 tokens) duplication in the following files: 
+Starting at line 297 of /home/danysk/git/oop18-medici-samuele-paoloni-luca-beachmanager/src/controller/BeachManagement.java
+Starting at line 96 of /home/danysk/git/oop18-medici-samuele-paoloni-luca-beachmanager/src/controller/UserFactoryImpl.java
+
+		String name = names[r.nextInt(names.length)];
+		String surname = surnames[r.nextInt(surnames.length)];
+
+		int birthDay = r.nextInt(32) + 1;
+		int birthMonth = r.nextInt(12) + 1;
+		int birthYear = r.nextInt(30 + 1) + 1970;
+
+		Date birthdate = new GregorianCalendar(birthYear, birthMonth, birthDay).getTime();
+=====================================================================
+Found a 3 line (53 tokens) duplication in the following files: 
+Starting at line 47 of /home/danysk/git/oop18-medici-samuele-paoloni-luca-beachmanager/src/controller/BeachManagement.java
+Starting at line 74 of /home/danysk/git/oop18-medici-samuele-paoloni-luca-beachmanager/src/controller/BeachManagement.java
+
+		for (Entry<Map<Umbrella, List<SunBench>>, Client> entry : this.umbrellaClient.entrySet()) {
+			for (Entry<Umbrella, List<SunBench>> umbrellaEntry : entry.getKey().entrySet()) {
+				if (umbrellaEntry.getKey().getPosition().equals(pos)) {
+=====================================================================
+Found a 2 line (51 tokens) duplication in the following files: 
+Starting at line 47 of /home/danysk/git/oop18-medici-samuele-paoloni-luca-beachmanager/src/controller/BeachManagement.java
+Starting at line 74 of /home/danysk/git/oop18-medici-samuele-paoloni-luca-beachmanager/src/controller/BeachManagement.java
+Starting at line 85 of /home/danysk/git/oop18-medici-samuele-paoloni-luca-beachmanager/src/controller/BeachManagement.java
+
+		for (Entry<Map<Umbrella, List<SunBench>>, Client> entry : this.umbrellaClient.entrySet()) {
+			for (Entry<Umbrella, List<SunBench>> umbrellaEntry : entry.getKey().entrySet()) {
+=====================================================================
+Found a 5 line (51 tokens) duplication in the following files: 
+Starting at line 227 of /home/danysk/git/oop18-medici-samuele-paoloni-luca-beachmanager/src/controller/BeachManagement.java
+Starting at line 300 of /home/danysk/git/oop18-medici-samuele-paoloni-luca-beachmanager/src/controller/BeachManagement.java
+Starting at line 98 of /home/danysk/git/oop18-medici-samuele-paoloni-luca-beachmanager/src/controller/UserFactoryImpl.java
+
+		int birthDay = r.nextInt(32) + 1;
+		int birthMonth = r.nextInt(12) + 1;
+		int birthYear = r.nextInt(30 + 1) + 1970;
+
+		Date birthdate = new GregorianCalendar(birthYear, birthMonth, birthDay).getTime();
